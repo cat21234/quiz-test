@@ -1,0 +1,1352 @@
+1. "Dori" ning yunoncha so'zi:
+pharmaco
+fractura
+coxa
+medicamentum
+1
+
+2. Tarkibida o'nta element bor vitaminni aniqlang.
+Decavitum
+Undevitum
+Hexavitum
+Polyvitaminum
+1
+
+3. Tarkibida olti element bor vitaminni aniqlang.
+Hexavitum
+Polyvitaminum
+Monovitaminum
+Decavitum
+1
+
+4. To'ldiring. Kasalliklar haqidagi fan. ...logia
+Patho
+Pathia
+Algia
+Plegia
+1
+
+5. To'ldiring. Zamburug'li kasallanish. myc...
+-osis
+-itis
+-oma
+-is
+1
+
+6. To'ldiring. Burun bo'shlig'ining yallig'lanishi. rhin...
+-itis
+-oma
+-osis
+-pathia
+1
+
+7. To'ldiring. Terining zamburug'li kasallanishi. dermato...osis
+Myco
+Myelo
+Myo
+Metro
+1
+
+8. To'ldiring. Rangli ko'rishning buzilishi dis........opsia
+Chromat
+Cheilia
+Chloro
+Chylo
+1
+
+9. "Yallig'lanish" ma'nosidagi terminni toping.
+Pneumonia
+Lithiasis
+Neuralgia
+Spondylosis
+1
+
+10. "Sezuvchanlikni yo'qolishi" ma'nosidagi atamani toping
+Anaesthesia
+Hypaesthesia
+Hyperaesthesia
+Anaesthesiologia
+1
+
+11. Tarjima qiling. Suyaklarni suyak to'qimasi yordamida birikishi.
+Synostosis
+Synchondrosis
+Syndesmosis
+Osteogenus
+1
+
+12. Ma'nosini bering. Ko'p oziqlanish.
+Hypertrophia
+Hypotrophia
+Atrophia
+Dystrophia
+1
+
+13. Juftini (tarjimasini) toping. Hysterodynia
+bachadondagi og'riq
+bachadonning kasallanishi
+bachadonni kesish
+to'qimaning yallig'lanishi
+1
+
+14. "Bo'g'imlarning surunkali kasallanishi" - jumlasini hosil qiling. arthr...
+-osis
+-pathia
+-oma
+-asis
+1
+
+15. "Nerv tolasidan hosil bo'lgan shish" -jumlasini hosil qiling. Neur...
+-oma
+-osis
+-pathia
+-itis
+1
+
+16. To'ldiring. Tish og'rishi.  ...algia.
+Odont
+Stomat
+Dens
+Dent
+1
+
+17. Qaysi qatorda "barmoqlarning qo'shilib ketishi" to'g'ri yozilgan ?
+Syndactylia
+Sindactelia
+Syndakyilia
+Syndactilija
+1
+
+18. "Oziqlanish faoliyatining buzilishi" klinik terminining tarjimasini toping
+Dystrophia
+Dyschromatopsia
+Anuria
+Dysenteria
+1
+
+19. "Eurythmia" so'zining tarjimasini toping.
+ritmning to'g'ri bo'lishi
+nafasning tez bo'lishi
+yurak signallarining to'g'ri bo'lishi
+ritm yo'qligi
+1
+
+20. "Oshqozonning yuqori qismi " - terminini toping
+epigastrium
+mesogastrium
+gastrium
+hypogastrium
+1
+
+21. "Intracellularis" terminining antonimini toping
+extracellularis
+intercellularis
+infracellularis
+supracellularis
+1
+
+22. "Yuqori jag' orqasi " - terminining tarjimasini toping
+retromaxillaris
+retronaslis
+retrosternalis
+retromandibularis
+1
+
+23. "Yurakning ichki pardasi" - terminining tarjimasini toping
+endocardium
+pericardium
+myocardium
+epicardium
+1
+
+24. "Pastki jag' orqasi " - terminining tarjimasini toping
+retromandibularis
+retronaslis
+retrosternalis
+retrognotia
+1
+
+25. "Intraabdominalis" - terminining tarjimasini toping
+qorin ichidagi
+qorin ustiga oid
+qorin orqali
+qorin ostiga oid
+1
+
+26. "Abductio" - terminining tarjimasini toping.
+uzoqlashtiruvchi
+yaqinlashtiruvchi
+tashqariga aylantiruvchi
+ichkariga bukuvchi
+1
+
+27. "Perinephritis" - terminining tarjimasini toping
+buyrak atrofi kletchatkalarining yallig'lanishi;
+buyrak fibroz kapsulasining  yallig'lanishi;
+buyrak parenximalarining yallig'lanishi
+buyrak jomining yallig'lanishi
+1
+
+28. "Ichki organlarning pastga tushishi, pasayishi" - terminining tarjimasini toping
+splanchnoptosis
+ectopia
+retroscapularis
+infrascapularis
+1
+
+29. "To'sh atrofi" - terminining tarjimasini topining
+parasternalis
+episternalis
+suprasternalis
+praesternalis
+1
+
+30. Stomatomycosis iborasining to`g`ri tarjimasini toping:
+og`iz bo`shlig`i zamburug` kasalligi
+og`iz bo`shlig`ini tekshirish
+tishdagi tosh
+og`iz bo`shlig`i kasalligi
+1
+
+31. Buyrakda tosh paydo bo`lsa klinikada qanday nomlanadi?
+nephrolithiasis
+nephropexia
+cardiosclerosis
+nephroscopia
+1
+
+32. Trichatrophia klinik atamasini to`gri tarjima qiling:
+sochning oziqlanmasligi
+mushaklarning ovqatlanishi buzilishi
+soch o`sishining tezlashuvi
+oziqlanish normada bo`lishi
+1
+
+33. Yurakning tez urishi klinik atamasini to`g`ri tarjima qiling:
+tachycardia
+bradycardia
+brachycephalia
+brachydactylia
+1
+
+34. Ectomia atamasiga to`g`ri keladigan atamani toping :
+olib tashlash, kesish
+bo`lim, operatsiya
+organlar kengayishi
+ko`rish, eshitish
+1
+
+35. Thyroidectomia klinik terminining to'g'ri tarjimasini toping
+qalqonsimon bezni olib tashlash
+bachadonni ochish
+sut bezini olib tashlash
+oshqozonni kesish
+1
+
+36. Bemor stajyor-talabaga ko`zlaridan yiring oqishi shikoyati bilan murojaat qildi. Talaba qanday sinov natijasini topshirishi kerak?
+Blepharopyorrhoea
+Dacryorrhoea
+Ophtalmoblennorrhoea
+Ophtalmorrhagia
+1
+
+37. Myelographia- termini to`g`ri tarjima qilingan qatorni toping:
+orqa miya tekshiruvi
+bosh miya tekshiruvi
+yurak tekshiruvi
+tananing reaktivligini pasayishi
+1
+
+38. Puls yo`qolishi - terminining to`g`ri tarjima qilingan qatorni toping:
+Asphygmia
+Anosmia
+Akinesia
+Ageusia
+1
+
+39. Brachydactylia- termini to`g`ri tarjima qilingan qatorni toping:
+kalta barmoqlilik
+kalta bosh
+barmoqlarning kengayishi
+barmoqsizlik
+1
+
+40. Yurakning tez urishi klinik atamasini to`g`ri tarjima qiling:
+Tachycardia
+Bradycardia
+Brachycephalia
+Brachydactylia
+1
+
+41. Hyposmia klinik terminini to`g`ri tarjima qiling:
+hid bilishning pasayishi
+ko'rishning pasayishi
+ta`m bilishning yetishmasligi
+vaznning pasayib ketishi
+1
+
+42. Tomirlarni grafik tasvirlash iborasini tarjima qiling.
+angiographia
+cardiographia
+sphygmographia
+spondylographia
+1
+
+43. Qon oqishi terminining lotincha analogini toping.
+haemorrhagia
+haematuria
+haematoma
+haemolysis
+1
+
+44. Sut bezining kasallanishi -terminining tarjimasini toping.
+Mastopathia
+Mastotherapia
+Mastectomia
+Mastoptosis
+1
+
+45. "Buyrakning pastga siljishi" yunonchada qanday aytiladi.
+nephroptosis
+splanchnoptosis
+nephrolithiasis
+nephritis
+1
+
+46. "Quloqdan qon oqishi" iborasining lotincha analogini toping.
+Otorrhagia
+Otorhino
+Omphalorrhagia
+Ophthalmorrhagia
+1
+
+47. Bemorni tekshirgan vrach 12 barmoqli ichaklarda yara tashxisini qo'ydi. Lotincha analogini toping.
+ulcus duodeni
+ulcus gastricum
+ulcus oesophagi
+ulcus pancreaticum
+1
+
+48. "Qon tomirlarining yorilishi" klinik terminining lotincha analogini ayting:
+angiorrhexis
+vasotomia
+phlebectasia
+phlebotomia
+1
+
+49. Qaysi qatorda oshqozon spazmasi klinik termini to`g`ri tarjima qilingan:
+Gastrospasmus
+Typhlospasmus
+Neuroblastus
+Colospasmus
+1
+
+50. Cytopenia klinik terminining to`g`ri tarjimasini toping.
+normaga nisbatdan hujayra tarkibining pasayishi
+qo`l og`rig`i
+barmoq uchi
+hujayra haqida fan
+1
+
+51. Sekin nafas olish klinik atamasini tanlang.
+Bradypnoл
+Polyuria
+Oncopathia
+Dysphagia
+1
+
+52. Encephalomalacia klinik atamasining to`g`ri tarjimasini toping:
+bosh miya yumshashi
+bosh miyani tekshirish
+bosh miya yallig`lanishi
+orqa miya umumiy nuqtasi
+1
+
+53. Ko`rish qobiliyati buzilishi klinik terminining to`g`ri tarjima qilingan qatorni toping:
+Dysopsia
+Dyspepsia
+Dysphagia
+Syndactilia
+1
+
+54. Aden- yunoncha terminining to`g`ri tarjimasini toping:
+Bez
+Sabab
+Ko`z Yoshi
+Ayol
+1
+
+55. Siydikda yiring bo'lishi bilan bog`liq iboraning to`g`ri tarjimasini tanlang:
+Pyuria
+Pyorrhea
+Urinotherapia
+Toxaemia
+1
+
+56. Buyrakda tosh paydo bo`lsa klinikada qanday nomlanadi?
+Nephrolithiasis
+Nephropexia
+Cardiosclerosis
+Nephroscopia
+1
+
+57. Isitma tushiruvchi dori moddasini toping:
+Dipyrinum
+Nephrimidum
+Cerebrolysinum
+Analginum
+1
+
+58. Oshqozon-ichak trakti kasalliklari bilan bog'liq bo'lgan atama-element:
+gastr-
+hyster-
+nephr-
+colp-
+1
+
+59. "Colon" atama-elementining ma'nosi:
+chambar ichak
+ko'r ichak
+yo'g'on ichak
+12-barmoqli ichak
+1
+
+60. splen- atama-elementining ma'nosi:
+taloq
+buyrak
+Jigar
+ichki a'zolar
+1
+
+61. Phlebo- atama-elementining ma'nosi:
+vena qon tomiri
+taloq
+orqa miya
+nomsiz barmoq
+1
+
+62. "Tog'ay hujayrasi" ma'nosi bo'lgan atama:
+Chondrocytus
+Myeloctus
+Hepatocytes
+Osteomyelocytus
+1
+
+63. "Orqa miya hujayrasi" ma'nosi bo'lgan atama:
+Myelocytus
+Chondrocytes
+Hepatocytus
+Osteomyelocytus
+1
+
+64. "Jigar hujayrasi" ma'nosi bo'lgan atama:
+Hepatocytus
+Chondrocytes
+Myelocytus
+Osteomyelocytus
+1
+
+65. "Bez hujayrasi" ma'nosi bo'lgan atama:
+Adenocytus
+Chondrocytes
+Hepatocytes
+Myelocytus
+1
+
+66. Klinik terminologiyada bo'g'im so'zi qaysi atama-element bilan belgilanadi:
+arthr-
+cyt-
+cyst-
+proct-
+1
+
+67. Klinik terminologiyada suyak so'zi qaysi atama-element bilan belgilanadi:
+oste-
+cyt-
+cyst-
+proct-
+1
+
+68. Proct - atama-elementining ma'nosi:
+to'g'ri ichak
+yo'g'on ichak
+orqa chiqaruv teshigi
+chambar ichak
+1
+
+69. Siydik pufagi ma'nosi bo'lgan atama:
+cyst-
+cholecyst-
+proct-
+nephr-
+1
+
+70. "Ko'z yosh bezi" ma'nosi bo'lgan atama:
+dacryocyst-
+cholecyst-
+cyst-
+hist-
+1
+
+71. "Ko'r ichak" ma'nosi bo'lgan atama:
+typhl-
+col-
+proct-
+enter-
+1
+
+72. "Tish" ma'nosi bo'lgan atama:
+odont-
+stomat-
+acro
+gloss-
+1
+
+73. "Orqa miya kulrang moddasi hujayrasi" ma'nosi bo'lgan atamani grammatik to'g'ri berilgan qatorni toping:
+Poliomyelocytus
+Myeloosteocytus
+Poliamyelitis
+Ostmyelocyst
+1
+
+74. "Oshqozon-ichak traktining" o'rganadigan fan ma'nosi bo'lgan atamani grammatik to'g'ri berilgan qatorni toping:
+Gastroenterologia
+Gastroenterologus
+Gasthoenter
+Gasthro
+1
+
+75. Kasal oshqozon iborasiniing to'g'ri tarjimasini toping.
+gaster aegrota
+gastris aegrota
+gaster aegrotum
+gastris aegrotus
+1
+
+76. "Buyrakning yiringli yallig'lanishi" iborasining tarjimasini toping.
+Pyonephritis
+Nephrolithiasis
+Nephroptosis
+Nephropathia
+1
+
+77. "Buyrakdan qon oqishi" iborasini qanday tarjima qilasiz.
+Nephrorrhagia
+Nephropathia
+Nephritis
+Nephroptosis
+1
+
+78. Kasallikning yuzaga kelish sabablarini o'rgatuvchi fan qaysi qatorda berilgan.
+Aetheologia
+Nosologia
+Pathologia
+Aesthesiologia
+1
+
+79. Bemorda ovqat hazm qilish faoliyati buzilgan. Lotincha analogini toping.
+Dyspepsia
+Dysplasia
+Dysphagia
+Dystrophia
+1
+
+80. -ectomia atamasining to'g'ri tarjimasini toping.
+organning ma'lum qismini jarrohlik yo'li bilan olib tashlash
+organlarda sun'iy teshik ochish
+organni tikish
+organni ochish
+1
+
+81. Qo'shimchaning ma'nosini aniqlang. -barb
+Uxlatuvchi
+Angdrogen
+Og'riq qoldiruvchi
+Qon bosimini tushiruvchi
+1
+
+82. Ushbu qo'shimchaning ma'nosini aniqlang. -sed
+tinchlantiruvchi
+o't suruvchi
+ayollar garmoni
+erkaklar garmoni
+1
+
+83. Ushbu qo'shimchaning ma'nosini aniqlang. -chole
+o't suruvchi
+isitmani tushiruvchi
+garmonal
+ayollarning jinsiy garmoni
+1
+
+84. Quyidagi qo'shimchaning ma'nosini aniqlang. -thyr
+qalqonsimon bezga ta'sir qiladi
+uxlatuvchi
+mikroblarga qarshi
+mahalliy og'riq qoldiruvchi
+1
+
+85. Quyidagi qo'shimchaning ma'nosini bering. -oestr
+ayollar garmoni
+garmonal
+erkaklar garmoni
+antiseptic
+1
+
+86. Ushbu element qo'shimcha ma'nosini ajrating. -test, -vir
+erkaklar garmoni
+antibiotiklar
+ayollar garmoni
+isitmani tushiruvchi
+1
+
+87. "Kasallik tarixi" termini to'g'ri berilgan javobni toping
+Anamnesis morbi
+Anamnesis morbus
+Anamnesis morbis
+Anamnes
+1
+
+88. Atamaning ma'nosini ko'rsating. -sept-
+zararsizlantiruvchi
+qon tomirini kengaytiruvchi
+mikroblarga qarshi
+spazmolitik
+1
+
+89. Umumiy ma'no beradigan so'zni toping.
+Tabuletta
+Tefracyclinum
+Dimedrolum
+Penicillinum
+1
+
+90. Dori nomlari yasalishida qanday so'z yasovchi qo'shimchalar qo'llaniladi?
+-in+um, -ol+um
+-in+us, -ol+us
+-ol+a, -in+ol
+-pyr+um, -pyon+us
+1
+
+91. Dorilar nomlanishida nimalarga e'tibor beriladi?
+Dorining kimyoviy tarkibi, davolash ta'siri yoki farmokologik tavsifi haqida
+ ma'lumot beriladi.
+Dorining qattiq yoki yumshoq moddadan tuzilganligiga e'tibor beriladi.
+Dorilarning nomi dorini kashf etgan kishining ixtiyori bilan nomlanaveradi.
+Dorining nomlanishida shifokor va dorixona xodimining kelishuviga katta e'tibor
+ beriladi.
+1
+
+92. Mentol dorisi lotin tilida qanday yoziladi?
+Mentholum
+Mentolum
+Menhtolum
+Mhenhtholum
+1
+
+93. Erythromycinum dorisi o'zbek tilida qanday ataladi?
+Eritromitsin
+Erythromycinum
+Eruthromukin
+Eritromikin
+1
+
+94. Glitserin dorisi lotin tilida qanday yoziladi?
+Glycerinum
+Glicerinum
+Gliserin
+Clikerinum
+1
+
+95. "Dori-darmon" so'zining lotincha-yunoncha muqobilini toping.
+medicamentum-pharmacon
+rectum-proct
+ligamentum-desma
+venenum-toxicon
+1
+
+96. Antipyrinum qaysi farmakologik guruhga kiradi?
+isitma pasaytiruvchi
+qon to'xtatuvchi
+og'riq qoldiruvchi
+qon bosimini pasaytiruvchi
+1
+
+97. Promedolum qaysi farmakologik guruhga tegishli?
+Og'riq qoldiruvchi
+Tinchlantiruvchi
+Mahalliy og'riqsizlantiruvchi
+Siydik haydovchi
+1
+
+98. O'simlik va hayvonot a'zolaridan tayyorlanadigan dori mahsulotlarini o'rganadigan fan - bu ..?
+Pharmacognosia
+Farmacologia
+Pharmacenta
+Pharmacopaea
+1
+
+99. Moslashtiring: "Vitaminli to'plam". species ...
+Vitaminosae
+Vitaminosa
+Vitaminosum
+Avitaminosus
+1
+
+100. Gapni to'ldiring: "Shunday dozalarda berilsin". ... tales doses
+Dentur
+Da
+Dare
+Datur
+1
+
+101. Aralashtirmoq fe'lini buyruq maylida toping.
+Misce
+Misceatur
+Miscere
+Miscetur
+1
+
+102. "Kukun hosil bo'lguncha aralashtir" iborasining to'g'ri javobini toping.
+Misce, fiat pulvis
+Miscetur, fiat pulvis
+Miscete fiat pulveratus
+Miscet fiat pulvis
+1
+
+103. Tarjima qiling: "Aralashtir suyuq surtma (liminent) hosil bo'lsin".
+misce, fiat linimentum
+misce, ut fiat unguentum fluidum
+misce, fiat mucilage
+misce, ut fiant species
+1
+
+104. Qattiq va sochiluvchan moddalar ... yoziladi?
+Grammlarda
+Kilogrammlarda
+Tomchilarda
+Millilitrlarda
+1
+
+105. "Moychechak gullari" iborasi retseptda qanday yoziladi
+Rp: Florum Chamomillae
+Rp: Floris Chamomillae
+Rp: Florencia Chamomillae
+Rp: Floria Chamomillae
+1
+
+106. Retseptda suyuq dorilar miqdori qanday ko'rsatiladi?
+millilitr va tomchilarda
+grammlarda
+kilogrammlarda
+ko'rsatilmaydi
+1
+
+107. Retsepturada ko'proq qaysi kelishik qo'llaniladi?
+Genetivus
+Nominativus
+Ablativus
+Accusativus
+1
+
+108. Retseptura - bu ...?
+dorilarni yozish va tayyorlash qoidalarini o'rganish
+dorilarni o'rganish va ichish qoidalarini o'zlashtirish
+dorilarni yozish, tahlil qilish va bemorlarga sotish
+dorilarni tajribada sinash uchun bemorda qo'llash qoidalari
+1
+
+109. Retsept nima?
+Shifokorning dori tayyorlash, tayyorlangan dorini berish usullari ko'rsatmasi va bemorga berish kerakligi to'g'risidagi dorixona xodimiga xat orqali murojaati.
+Shifokorning bemorga tashxis qo'yish va tashxisning to'g'riligini tekshirib, davolashga qabul qilish to'g'risida shifoxonaga xat orqali murojaati.
+Dorixona xodimining shifokorga dori turlari haqida ko'rsatmalari yozilgan xati.
+Dorilarning sifatini belgilovchi hujjat.
+1
+
+110. Retsept qaysi so'z bilan boshlanib qaysi so'z bilan tugaydi?
+Recipe, Signa
+Misce, Da
+Recipe, Repete
+Signa, Polyclinica
+1
+
+111. Oddiy retsept nima?
+Bir doridan iborat retsept.
+Bir necha dorilardan iborat retsept.
+"Recipe" deb yozilgan retsept.
+Kam miqdorli retsept.
+1
+
+112. Murakkab retsept nima?
+Bir necha dori moddasidan iborat retsept.
+Birgina dori moddasidan iborat retsept.
+Qattiq moddadan iborat retsept.
+100 grammdan ortiq miqdordagi retsept.
+1
+
+113. Retsept asosan necha qismdan iborat?
+9
+8
+7
+6
+1
+
+114. Qo'shimchasini to'ldiring: "Gulhayri ildizining damlamasi". Infus... Radic... Althae...
+-i, -is, -ae
+-o, -is, -a
+-i, -i, -ae
+-is, -i, -o
+1
+
+115. Qo'shimchasini yozing: "5 tomchidan novshadil spirtidan". Solution... Ammon... caustic... gutt... V
+-is, -ii, -i, -as
+-um, -i, -i, -am
+-es, -um, -i, -as
+-i, -ibus, -ii, -as
+1
+
+116. Retseptda ikki dori miqdori teng bo'lsa qanday yoziladi?
+Ikkinchi dori nomidan so'ng "ana" deb yoziladi.
+Har bir dori miqdori alohida ko'rsatiladi.
+Birinchi dori nomidan so'ng "verte" deb yoziladi.
+Dori miqdori faqat tomchilarda ko'rsatiladi.
+1
+
+117. Moslashtiring: Infusum radic... Valerian... .
+-is/-ae
+-is/-um
+-is/-is
+-ae/-i
+1
+
+118. Qo'shimchasini yozing. Rp: Tabulett... Sulfadimedizini 0,5 numero 12
+-as
+-arum
+-am
+-um
+1
+
+119. Qo'shimchasini yozing. Rp: Suppositoria "Anuzol..." numero 6.
+-um
+-i
+-ae
+-a
+1
+
+120. To'ldiring. Recipe: Suppositori... "Anusolum". Da tales doses numero
+-a
+-i
+-as
+-um
+1
+
+121. To'ldiring. Rp: Tabulett... Anapyrini numero 6
+-as
+-a
+-ae
+-is
+1
+
+122. Qo'shimchasini yozing. Sulfadimezinum in tabulet... .
+-is
+-as
+-a
+-um
+1
+
+123. To'ldirib yozing. Tetracyclin... cum Syntamycin...
+-um, -o
+-o, -um
+-i, -o
+-is, -ae
+1
+
+124. Qo'shimchasini yozing. Rp.: Tabulett... Digoxini 0,0001. Da tales doses numero 12
+-as
+-am
+-i
+-um
+1
+
+125. Almashtiring. Rp.: Aetheris /narkoz uchun/ 100 ml. /qora shisha idishda/
+pro narcosi; in vitro nigro
+in vitro nigro; pro narcosi
+pos nortem in vitro nigro
+contra tussim, ad decubitum
+1
+
+126. Qo'shimchasini yozing. Rp: Tabulett... "Theophyllin..." numero 10 Detur.Signetur:
+-as, -um
+-a, -as
+-ia, -ium
+-as, -a
+1
+
+127. Qo'shimchalarini yozing. Recipe: Tabulett... "Microiod..." cum Phenobarbital... obduct... numer... 40
+-as, -um, -o, -as, -o
+-am, -i, -o, -am, -o
+-arum, -um, -o, -as, -a
+-is, -i, -is, -as, -a
+1
+
+128. Tarjima qiling: "Tirik organizmda".
+in vivo
+in vitro nigro
+in vitro
+in vitrum
+1
+
+129. So'zlarni to'g'ri joylashtiring: numero 20, obductae, Pentoxyli, Tabulettae, 0.2
+Tabulettae Pentoxyli obductae 0.2 numero 20.
+Pentoxyli tabulettas obductas numero, 02
+Tabulettas obductas Pentoxyli numero 20,  02.
+Tabulettas Pentoxyli 0.2 numero 20
+1
+
+130. So'zlarni to'g'ri joylashtiring. in, doses, numero 20, tales, da, capsulis
+da tales doses numero 20 in capsulis
+da in capsules tales doses numero 20
+da numero 20 in capsules tales doses
+in capsules tales doses da numero 20
+1
+
+131. Anionning nomini qo'ying. Solutionis Platyphyllini ...
+Hydrotartaratis
+Natrii
+Borici
+Oxydi
+1
+
+132. Quyidagi retseptni to'ldiring? Rp.: ... borici.
+Acidi
+Acidum
+Argentum
+Arsenicis
+1
+
+133. Rux oksidi so'zi qaysi javobda to'g'ri berilgan?
+Zinci oxydum
+Allumimi oxydi
+Hydrogenii oxydum
+Nitrogeni peroxydum
+1
+
+134. Mis moddasi nomi qaysi javobda berilgan?
+Cuprum
+Cremnium
+Calcium
+Carbonum
+1
+
+135. Sut kislotasi -bu ... deyiladi.
+Acidum lacticum
+Acidum lactiosum
+Acidum hydrolactidum
+Acidum lastas
+1
+
+136. Retsept iborasiga quyidagilardan mosini qo'ying: Rp.: Coffeini natrii ...
+Benzoatis
+Benzoas
+Benzoantis
+Benzoate
+1
+
+137. Tarjima qiling: "Tozalangan oltingugurt". Sulfur ...
+Depuratum
+Rectificatum
+Dilutum
+Dilum
+1
+
+138. To'ldiring: "Tozalangan spirt". Spiritus ...
+Rectificatus
+Causticus
+Depuratus
+Dilutes
+1
+
+139. Juftini toping: "Limon kislotasi".
+Acidum citricum
+Acidum aceticum
+Acidum nitricum
+Acidum carbonicum
+1
+
+140. Asosiy tuzlardagi anionlarning old qo'shimchasini toping.
+sub-
+yl-
+hydro-
+-meth-
+1
+
+141. Tuzni toping.
+Plumbi acetas
+Zinci oxydum
+Magnesii peroxydum
+Acidum lipoicum
+1
+
+142. Oksidni toping.
+Aluminii peroxydum
+Kalii iodiudum
+Acidum lacticum
+Argenti nitras
+1
+
+143. Tuzni toping.
+Calcii sulfas
+Hydrargyri oxydum
+Aluminii hydroxydum
+Acidum nitrosum
+1
+
+144. Vodorod peroksidini toping.
+Hydrogenii peroxydum
+Hydrogenium oxydum
+Hydrargyri peroxydi
+Nitrogeni peroxydum
+1
+
+145. Oksidni toping.
+Hydrogenii oxydum
+Kalii jodidum
+Cupri citras
+Codeini phosphas
+1
+
+146. Ma'nosini toping: "Oltingugurt kislotasi".
+Acidum sulfuricum
+Acidum nitricum
+Acidum citricum
+Acidum aceticum
+1
+
+147. Tarjima qiling: "Tozalangan oltingugurt". ... depuratum
+Sulfur
+Carbo
+Sulfas
+Calcium
+1
+
+148. Kislotaning nomini qo'ying. Recipe: Tabulettas Acidi ... obductas
+Phosphatis
+Glutaminici
+Hydrocartisoni
+Hydrogenii
+1
+
+149. Qo'shimchasini yozing. Rp: Solutionis Synoestroli oleos...
+-ae
+-a
+-um
+-i
+1
+
+150. in caps. gel. retseptura qisqartmasining to'liq shaklini va tarjimasini toping.
+in capsulis gelatinosis -yelimli kapsulalarda
+in capsuli gelatinosi -yelimli kapsulalardan
+in capsula gelatinosa -yelimli kapsulaga
+in capsulam gelatinosam -yelimli kapsulani
+1
+
+151. in vitro fusco -qoramtir shishachada retseptura iborasining qisqartma shaklining to'g'ri javobini toping.
+in vitr. fusc.
+in vit. fus.
+in vitro. fusco.
+in vitrum. fuscum.
+1
+
+152. ad us. ext. retseptura qisqartmasining to'liq shaklini va tarjimasini toping.
+ad usum externum -tashqariga qo'llash uchun
+ad uso externo -tashqarida qo'llash bilan
+ad usuu externuu -tashqariga qo'llash orqali
+ad usus externus -tashqarini qo'llash kerak
+1
+
+153. "Yodning 3 foizli spirtli eritmasi'' iborasini tarjima qiling.
+Solutio Iodi Spituosa 3%
+Solutio Iodum Spituosa 3%
+Solutio Iodi Spituosae 3%
+Solutio Iodi Spituosi 3%
+1
+
+154. "Kungaboqar moyi" jumlasini toping.
+Oleum Helianthi
+Oleum Haelianti
+Oleum Helianti
+Oleum Gelianthi
+1
+
+155. Klinik termin ifodalovchi birlikning to'g'ri tarjimasini toping. Terining sarg'ayishi.
+Xantodermia
+Erytrodermia
+Leucodermia
+Cyanosis
+1
+
+156. Tomirlarni grafik tasvirlash iborasini tarjima qiling.
+angiographia
+cardiographia
+sphygmographia
+spondylographia
+1
+
+157. Juftini toping. Sekin nafas olish.
+Hypopnoл
+Hypotrophia
+Hypotonia
+Hypertonia
+1
+
+158. Juftini toping. Stomatitis
+og'iz bo'shlig'ining yallig'lanishi
+tishning yallig'lanishi
+tananing yallig'lanishi
+umurtqalarning yallig'lanishi
+1
+
+159. Stomatologiya so'zining ma'nosi nima?
+Og'iz bo'shlig'i kasalliklari haqidagi fan
+Tish kasalliklari haqidagi fan
+Tish yasash va davolashni o'rgatuvchi fan
+Tish va tilning kasalliklari haqidagi fan
+1
+
+160. Misni kimyoda qanday nomlashadi?
+Cuprum
+Calcium
+Aurum
+Arsenicum
+1
+
+161. Xronik so'zining to'g'ri tarjimasi nima?
+Surunkali, qo'zg'aluvchan
+Yuqimli, juda zararli
+Tuzalgan, qaytarilmaydigan
+To'xtovsiz, doimo davolaydigan
+1
+
+162. Kamqonlik so'zining tibbiyotdagi atamasi nima?
+anaemia
+hypertonia
+hypotonia
+analgetica
+1
+
+163. Decavitum tarjimasini toping.
+Tarkibida o'nta element bor vitamin
+Tarkibida  bitta bor vitamin
+Tarkibida ikkita bor vitamin
+Tarkibida beshta element bor vitamin
+1
+
+164. Hexavitum- tarjimasini toping.
+Tarkibida oltitta element bor vitamin
+Tarkibida  bitta bor vitamin
+Tarkibida ikkita bor vitamin
+Tarkibida beshta element bor vitamin
+1
+
+165. Pathologia- tarjimasini toping.
+Kasalliklar haqidagi fan
+Zamburug'li kasallanish
+Tarkibida elementi bor vitamin
+Burun bo'shlig'ining yallig'lanishi
+1
+
+166. Mycosis- tarjimasini toping.
+Zamburug'li kasallanish
+Kasalliklar haqidagi fan
+Tarkibida elementi bor vitamin
+Burun bo'shlig'ining yallig'lanishi
+1
+
+167. Rhinitis - tarjimasini toping.
+Burun bo'shlig'ining yallig'lanishi
+Kasalliklar haqidagi fan
+Tarkibida elementi bor vitamin
+Zamburug'li kasallanish
+1
+
+168. Dermatomycosis - tarjimasini toping.
+Terining zamburug'li kasallanishi
+Kasalliklar haqidagi fan
+Tarkibida elementi bor vitamin
+Rangli ko'rishning buzilishi
+1
+
+169. D?schromatopsia - tarjimasini toping.
+Rangli ko'rishning buzilishi
+Kasalliklar haqidagi fan
+Tarkibida elementi bor vitamin
+Burun bo'shlig'ining yallig'lanishi
+1
+
+170. Pneumonia - tarjimasini toping.
+O`pkaninig yallig'lanishi
+Kasalliklar haqidagi fan
+Tarkibida elementi bor vitamin
+Burun bo'shlig'ining yallig'lanishi
+1
+
+171. Anaesthesia - tarjimasini toping.
+Sezuvchanlikni yo'qolishi
+Kasalliklar haqidagi fan
+Tarkibida elementi bor vitamin
+Burun yallig'lanishi
+1
+
+172. Synostosis- tarjimasini toping.
+Suyaklarni suyak to'qimasi yordamida birikishi
+Kasalliklar haqidagi fan
+Tarkibida elementi bor vitamin
+Sezuvchanlikni yo'qolishi
+1
+
+173. Hypertrophia- tarjimasini toping.
+Ko'p oziqlanish
+Kasalliklar haqidagi fan
+Tarkibida elementi bor vitamin
+Sezuvchanlikni yo'qolishi
+1
+
+174. Bachadondagi og'riq - tarjimasini toping.
+Hysterodynia
+Hypotrophia
+Atrophia
+Synostosis
+1
+
+175. Arthrosis - tarjimasini toping.
+Bo'g'imlarning surunkali kasallanishi
+Suyaklarni suyak to'qimasi yordamida birikishi
+Tarkibida elementi bor vitamin
+Sezuvchanlikni yo'qolishi
+1
+
+176. Neuroma - tarjimasini toping.
+Nerv tolasidan hosil bo'lgan shish
+Suyaklarni suyak to'qimasi yordamida birikishi
+Nerv tolasi
+Bo'g'imlarning surunkali kasallanishi
+1
+
+177. Odontalgia. - tarjimasini toping.
+Tish og'rishi
+Suyak
+Nerv tolasi
+Surunkali kasallanish
+1
+
+178. Syndactylia - tarjimasini toping.
+Barmoqlarning qo'shilib ketishi
+Suyaklarni suyak to'qimasi yordamida birikishi
+Nerv tolasi
+Bo'g'imlarning surunkali kasallanishi
+1
+
+179. Dystrophia- tarjimasini toping.
+Oziqlanish faoliyatining buzilishi
+Kasalliklar haqidagi fan
+Tarkibida elementi bor vitamin
+Ko'p oziqlanish
+1
+
+180. Ritmning to'g'ri bo'lishi- tarjimasini toping.
+Eurythmia
+Hypotrophia
+Atrophia
+Synostosis
+1
+
+181. Epigastrium - tarjimasini toping.
+Oshqozonning yuqori qismi
+Kasalliklar haqidagi fan
+Tarkibida elementi bor vitamin
+Oziqlanish faoliyatining buzilishi
+1
+
+182. "Extracellularis" terminining antonimini toping
+Intracellularis
+intercellularis
+infracellularis
+supracellularis
+1
+
+183. Retromaxillaris- tarjimasini toping.
+Yuqori jag' orqasi
+Suyaklar
+Barmoqlarning qo'shilib ketishi
+Bo'g'imlarning surunkali kasallanishi
+1
+
+184. Endocardium- tarjimasini toping.
+Yurakning ichki pardasi
+Yuqori jag' orqasi
+Barmoqlarning qo'shilib ketishi
+Bo'g'imlarning surunkali kasallanishi
+1
+
+185. Retromandibularis- tarjimasini toping.
+Pastki jag' orqasi
+Yuqori jag' orqasi
+Oshqozonning yuqori qismi
+Yurakning ichki pardasi
+1
+
+186. Qorin ichidagi - tarjimasini toping.
+Intraabdominalis
+Hypotrophia
+Atrophia
+Synostosis
+1
+
+187. Uzoqlashtiruvchi- tarjimasini toping.
+Abductio
+Hypotrophia
+Trophia
+Synostosis
+1
+
+188. "Buyrak atrofi kletchatkalarining yallig'lanishi" - terminining tarjimasini topining
+Perinephritis
+Abductio
+Suprasternalis
+Hypotrophia
+1
+
+189. Splanchnoptosis- tarjimasini toping.
+Ichki organlarning pastga tushishi
+Oshqozonning yuqori qismi
+Barmoqlarning qo'shilib ketishi
+Bo'g'imlarning surunkali kasallanishi
+1
+
+190. Parasternalis - tarjimasini toping.
+To'sh atrofi
+Oshqozonning yuqori qismi
+Ichki organlarning pastga tushishi
+Bo'g'imlarning surunkali kasallanishi
+1
+
+191. Og`iz bo`shlig`i zamburug` kasalligi - tarjimasini topining
+Stomatomycosis
+Abductio
+Suprasternalis
+Hypotrophia
+1
+
+192. Hypopnoл - tarjimasini toping.
+Sekin nafas olish
+Oshqozonning yuqori qismi
+Ichki organlar
+Bo'g'imlarning kasallanishi
+1
+
+193. Chondrocytus - tarjimasini toping.
+Tog'ay hujayrasi
+Oshqozonning yuqori qismi
+Ichki organlar
+Bo'g'imlarning kasallanishi
+1

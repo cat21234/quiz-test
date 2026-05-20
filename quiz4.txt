@@ -1,0 +1,2443 @@
+1. Windows: KORZINA - bu:
+Diskdagi ixtiyoriy ma’lumotlar (fayl) to’plami
+Uni yaratish mumkin aniq bir dastur, hujjat yoki papkalarni tezda chaqirish uchun
+Aniq bir dastur, hujjat yoki papkalarni o’chirib, vaqtincha saqlanadigan joy
+Masalalarni ishga tushirish yoki biridan ikkinchisiga o’tish uchun xizmat qiladi
+3
+
+2. Microsoft Word dasturiga yo’qlangan joriy hujjatda «Ctrl+PageDown» tugmalar birikmasi bosilsa nima sodir bo’ladi?
+Hujjatning Sahifasining oxiriga o’tish
+Hujjatning Sahifasining boshiga o’tish
+Hujjatning navbatdagi Sahifasiga o’tish
+Hujjatning oxiriga o’tish
+3
+
+3. Microsoft Word dasturiga yo’qlangan joriy hujjatda «Ctrl+PageUP» tugmalar birikmasi bosilsa nima sodir bo’ladi?
+Hujjatning Sahifasining oxiriga o’tish
+Hujjatning Sahifasining boshiga o’tish
+Hujjatning oldingi Sahifasiga o’tish
+Hujjatning keyingi Sahifasiga o’tish
+3
+
+4. Microsoft Word dasturida CTRL tugmasini bosib sichqoncha gildiragi aylantirilsa nima sodir bo’ladi?
+Hujjat varaqlari almashadi
+Kursorning joylashish joyi o’zgaradi
+Matn ulchami o’zgaradi
+Hujjat masshtabi o’zgaradi
+4
+
+5. Microsoft Word dasturida kursordan o’ngdagi belgilarni o’chirish uchun qaysi tugmadan foydalaniladi?
+Insert
+Delete
+Backspace
+F8
+2
+
+6. Microsoft Word dasturida kursordan chapdagi belgilarni o’chirish uchun qaysi tugmadan foydalaniladi?
+Insert
+F8
+Backspace
+Delete
+3
+
+7. Microsoft Word dasturida sichqoncha yordamida abzasni tezkor belgilash qanday amalga oshiriladi?
+Abzasga sichqoncha o’ng tugmasini bosish va "Videlit" amalini bajarish bilan
+Kursorni kerakli abzasga urnatish va "Pravka\\Videlit vse" menyu amalini bajarish bilan
+So’zga sichqoncha chap tugmasi bilan ketma-ket uch marta bosish bilan
+Kursorni kerakli abzasga urnatish va "Format\\Abzas" menyu amalini bajarish bilan
+3
+
+8. Microsoft Word dasturida sichqoncha yordamida suzni tezkor belgilash qanday amalga oshiriladi?
+So’zga sichqoncha chap tugmasi bilan bir marta bosish bilan
+So’zga sichqoncha chap tugmasi bilan ketma-ket ikki marta bosish bilan
+So’zga sichqoncha o’ng tugmasini bosish va "Videlit" amalini bajarish bilan
+So’zga sichqoncha chap tugmasi bilan ketma-ket uch marta bosish bilan
+2
+
+9. Microsoft Word dasturida yangi hujjat yaratilganda, odatda avtomatik ravishda dastur tomonidan o’nga qanday nom beriladi?
+Kniga 1
+Listi 1
+"Dokument 1"
+Prezentasiya 1
+3
+
+10. Mirosoft Wordda bosh harflarni kiritish klavishasi qanday ataladi?
+Shift
+Ctrl
+Alt
+Caps Lock
+4
+
+11. Mirosoft Word dasturida “Maxsus belgi” (simvol)larni qaysi menyu orqali kiritish mumkin?
+Fayl
+Vstavka
+Pravka
+Vid
+2
+
+12. Axborotning eng kichik o’lchov birligi qanday ataladi?
+Kbayt
+Bayt
+Bit
+Mbayt
+3
+
+13. 2 x 2 Kbayt necha baytga teng bo’ladi?
+1024 bayt
+5012 bayt
+4096 bayt
+2048 bayt
+3
+
+14. Power point dasturining kengaytmasini aniqlang?
+pas
+dokument
+pptx
+slayd
+3
+
+15. Power Point da ALT+F4 tugmalari bosilsa nima sodir bo’ladi?
+Muxitdan chiqish
+Oldingi oynaga o’tish
+Keyingi oynaga o’tish
+Fayldagi O’zgarishni saqlash
+1
+
+16. Power Point da Shift+F12 tugmalari birga bosilsa nima sodir bo’ladi?
+Fayl ochiladi
+Fayl yopiladi
+Fayl saqlanadi
+Faylni o’chiradi
+3
+
+17. Power Pointda animasiyani sozlash qaysi menyu yordamida amalga oshiriladi?
+Glavnaya
+Slayd-shou
+Animatsiya
+Vstavka
+3
+
+18. Power Point da Ctrl+Z tugmasi qanday vazifani bajaradi?
+Fayldan nusxa ko’chiradi
+bajarilgan oxirgi amalni bekor qiladi
+Satrni o’chiradi
+Faylni belgilaydi
+2
+
+19. Power Point da Ctrl+O tugmasi qanday vazifani bajaradi?
+Faylni ochadi
+Faylni saqlaydi
+Faylni o’chiradi
+Fayldan nusxa ko’chiradi
+1
+
+20. Power Point da Ctrl+P tugmasi qanday vazifani bajaradi?
+Faylni tekshiradi
+faylni bosmaga chiqaradi
+Faylni o’chiradi
+Fayldan nusxa ko’chiradi
+2
+
+21. Power Point dasturi yordamida yaratiladigan hujjatlar nima deb yuritiladi?
+kitob
+taqdimot
+ma’lumotlar ombori
+dokument
+2
+
+22. Power Point dasturi nima uchun mo’ljallangan?
+Matnli ma’lumotlarni qayta ishlash uchun
+Prezentasiya va slaydlar tashkil etish uchun
+Foto tasvirlarni qayta ishlash uchun
+Internet xizmatini ko’rsatish uchun
+2
+
+23. Power Point dasturining asosiy vazifasi nimalardan iborat?
+Rasmlar ustida amallar bajarish
+Prezentasiya yaratish
+Jadvallar ustida amallar bajarish
+Shakllar ustida amallar bajarish
+2
+
+24. Power Point xotiraga qanday yo’qlatiladi?
+Uzi avtomatik ravishda yo’qlatiladi
+Sichqoncha ish stolidagi Power Point yorlig’i ustiga quyilib ikki marta bosiladi
+Strl+R tugmasi bosiladi
+Strl+Z tugmasi bosiladi
+2
+
+25. Power Point: Animatsiya nima?
+internet xizmatlaridan biri
+ekranda ob’yektlarning ko’rinishini formasi va o’lchamlari, xamda joylashishini multiplikasion ko’rinishda o’zgarishi
+Web-Sahifa turi
+Web-Sahifalar tuzishda ishlatiladigan Sahifalarga joylashtiruvchi dasturlash tili
+2
+
+26. PowerPoint dasturida slaydlarni ko’rsatish qaysi tugmacha yordamida amalga oshiriladi.
+F3
+F5
+F4
+F2
+2
+
+27. Microsoft Excel dasturida qatorlar qanday nomlangan?
+Faqat lotin xarflari bilan
+Faqat sonlar bilan
+Faqat kirill xarflari bilan
+Arab xarflari bilan
+2
+
+28. Microsoft Excel dasturida quyida keltirilgan ma’lumotlar turining qaysi biri mavjud emas?
+Matnli
+Grafik
+Sonli
+Vaqt va sana
+2
+
+29. Microsoft Excel dasturida quyida keltirilgan funksiyalarning qaysi biri mantiqiy hisoblanadi?
+SUMM
+MAX
+SCHYOT
+YESLI
+4
+
+30. Microsoft Excel dasturida ustunlar qanday nomlangan?
+Faqat lotin harflari bilan
+Faqat kirill harflari bilan
+Arab harflari bilan
+Lotin harflari va Rim raqamlari bilan
+1
+
+31. Microsoft Excel dasturida yaratiladigan hujjatlar qanday nomlanadi?
+Prezentasiya
+Dokument
+List
+"Kniga"
+4
+
+32. Microsoft Excel dasturida yacheykaga formula kiritish qanday belgidan boshlanadi?
+=
+f(x)
+x
++
+1
+
+33. Microsoft Excel dasturining kengaytmasini aniqlang?
+pas
+doc
+ppt
+xlsx
+4
+
+34. Matnda kursor qanday ko`rinishda bo`ladi?
+Gorizontal chiziqcha
+Ko`rsatkich
+Qum soat
+Vertikal chiziqcha
+4
+
+35. Windows muhitida oynalardan klaviaturaning qaysi tugmalarini bosish orqali chiqib ketish mumkin?
+Ctrl+Enter+ Alt;
+Shift+Enter;
+Alt+F4;
+Ctrl+Enter
+3
+
+36. “Provodnik”ning chap qismidagi “+” belgisi nimani bildiradi?
+sichqonchaning kursorini
+boshqa papkaga o`tish kerakligini bildiradi
+papka ichida yana papka borligini bildiradi
+papkalarni va fayllarni bir-biriga qo`shadi
+3
+
+37. Microsoft PowerPoint - bu:
+Matn muharriri
+Jadval muharriri
+Taqdimot muharriri
+Grafik muharrir
+3
+
+38. Microsoft PowerPoint dasturida yangi hujjat yaratilganda, odatda dastur tomonidan o’nga qanday nom beriladi?
+Kniga 1
+Dokument 1
+"Prezentasiya 1"
+Listi 1
+3
+
+39. Scan Disk dasturi quyida gi qaysi vazifa uchun mo’ljallangan?
+Diskdagi xatoliklarni va nosozliklarni tuzatish
+Disklarni formatlash
+Diskning fizikaviy yuzasini tekshirish
+Diskni tozalash
+1
+
+40. TCP - internet protokoli qanday vazifani bajaradi?
+Uzatilishi kerak bo’lgan ma’lumotlarni to’playdi va ularni kerakli joylarga uzatadi
+Uzatiladigan ma’lumot massivlarini O’zgartiradi va ularni kompyuter xotirasiga yozib, saqlash uchun taxt kilib kuyadi
+Uzatilishi lozim bo’lgan ma’lumotlarni nomerlab, IP konvertlarga solib manzilga uzatadi
+Ma’lumot uzatilish jarayonini nazorat qilib turadi
+4
+
+41. Web- Sahifa bu nima?
+Web - Portalda joylashgan fayllar to’plami
+Web - Internet tarmog’ida joylashgan fayllar to’plami
+Web - Server kompyuterda joylashgan fayllar to’plami
+Web - Internet tarmog’ida joylashgan brovuzer
+2
+
+42. Web Sahifa fayli kengaytmasini aniqlang
+for
+html
+bas
+asm
+2
+
+43. Web Sahifalari fayli qaysi tilda tuziladi
+Basic
+Fortran
+Html
+Assembler
+3
+
+44. Windows - bu...
+Tekst prosessori
+Barchasi to’g’ri
+Operasion tizim
+Kompaniyaning nomi
+3
+
+45. Windowsda qanday klaviatura tugmalari orqali yangi papka yaratiladi.
+Ctrl+N
+Ctrl+Shift+N
+Alt+Enter
+F5
+2
+
+46. Algoritm so’zi qaysi olim nomidan olingan?
+Al Forobiy
+Al Xorazmiy
+Al Beruniy
+Alisher Navoiy
+2
+
+47. Matematik amallarni va muhandislik hisob-kitoblarini bajarish uchun mo`ljallangan dasturning nomi nima?
+Microsoft Access
+Microsoft Excel
+Microsoft Word
+Microsoft Power Point
+2
+
+48. Windows: Belgilangan ob’yektni faollashtirish uchun qaysi klavisha bosiladi
+Enter
+Shift
+Alt
+Ctrl + Del
+1
+
+49. Windows: Dokument - bu:
+Uni yaratish mumkin aniq bir dastur, hujjat yoki papkalarni tezda chaqirish uchun
+Aniq bir dastur, hujjat yoki papkalarni o’chirib, vaqtincha saqlanadigan joy
+Masalalarni ishga tushirish yoki biridan ikkinchisiga o’tish uchun xizmat qiladi
+Kompyuterda berilganlar va dastur natijalarini avtomatik ravishda saqlaydigan joy
+4
+
+50. Windows: Kompyuterni asosiy menyusi ochiladi, qachonki:
+Moy kompyuter papkasi ochilganda
+Shift klavishasi bosilganda
+Ctrl klavishasi bosilganda
+<Pusk> knopkasi bosilganda
+4
+
+51. Windows: PANEL UPRAVLENIYA - bu:
+Windows ni barcha komponent va qurilmalari o’rnatadi va moslaydi (nastroyka)
+Masalalarni ishga tushirish yoki biridan ikkinchisiga o’tish uchun xizmat qiladi
+Aniq bir dastur, hujjat yoki papkalarni o’chirib, vaqtincha saqlanadigan joy
+Diskdagi ixtiyoriy ma’lumotlar (fayl) to’plami
+1
+
+52. WinRAR dasturi yordamida fayl yoki papkalarni arxivlash jarayonida ularga parol qo’yish mumkinmi?
+ha
+Yo’q
+WinRAR dasturida bunday amal mavjud emas
+Ob’yektlarni arxivlash vaqtida ularga parol o’rnatish mumkin emas
+1
+
+53. Word dasturida hujjatlarni bosmaga chiqarish ketma-ketligi?
+Vid-pechat
+Fayl-pechat
+Vstavka-pechat
+Dokument-pechat
+2
+
+54. Word dasturida barcha ma’lumotni belgilash tugmalar birikmasini ko’rsating?
+(Ctrl+V)
+(Ctrl+A)
+(Ctrl+X)
+(Ctrl+Y)
+2
+
+55. Word dasturida belgilangan ob’ektlardan yoki matnlardan nusxa olish qaysi menyu bo’limida amalga oshiriladi?
+Vstavka
+Glavnaya
+Vid
+Maket
+2
+
+56. Word dasturida Sahifa o’lchami qanday urnatiladi?
+Pravka –parametri stranisi
+Maket-parametri stranisi
+Format- Abzas
+Servis - parametri
+2
+
+57. Word dasturining kengaytmasini aniqlang?
+pas
+dokument
+docx
+pptx
+3
+
+58. Word da varaqning parametrini O’zgartirish qanday bajariladi. 1. Parametri stranisi   2. Format  3.Parametri   4.Word    5.Maket
+1,2
+2,4
+5,1
+4,2
+3
+
+59. Word da jadval qanday yaratiladi(Kak sozdayetsya tablisa v Word)
+Tablisa – Format - Vstavka tablisi
+Vstavka – Tablisa - Vstavka tablisi
+Tablisa – Vid - Vstavka tablisi
+Tablisa - Vid - Pravka
+2
+
+60. Word da <abzas>ni tugatish qaysi klavishani bosish bilan yakunlanadi
+Enter
+Esc
+Shift
+Ctrl
+1
+
+61. Word oynasida sahifaga lineyka qanday o’rnatiladi,
+Vstavka+Lineyka
+Vid+Formatirovaniye
+Vid+Standartniy
+Vid+Lineyka
+4
+
+62. Word darchasida chizgichlarni (lineyka) o’rnatishda qaysi menyudan foydalaniladi
+Vstavka
+Pravka
+Format
+Vid
+4
+
+63. WORD dasturi jadvalidagi belgilangan ma’lumotlarni o’chirish uchun qaysi klavishdan foydalaniladi.
+Delete
+Insert
+Backspace
+Enter
+1
+
+64. WORD dasturida yaratilgan fayl nomini tanlang
+Talaba.xlsx
+Tibbiyot.docx
+Institut.dok
+Informatika.mbd
+2
+
+65. WORD dasturidagi belgilangan jadvalni o’chirish uchun qaysi klavishdan foydalaniladi
+Delete
+Insert
+Backspace
+Enter
+3
+
+66. WORD dasturidagi jadval yacheykalarini birlashtirish uchun qaysi buyruqdan foydalaniladi
+Tablisa-Razbit yacheyki
+Maket tablisi-Obyedenit yacheyki
+Vstavka –Dobavit yacheyki
+Servis-Parametri
+2
+
+67. Office paketi qaysi firma tomonidan ishlab chiqilgan?
+SAMSO’NG
+Microsoft
+ADIDAS
+Intel
+2
+
+68. Word: "KOPIROVAT" buyrugiga mos keluvchi "Goryachaya klavisha" ni ko’rsating:
+Shift + Del
+Ctrl + Ins
+Shift + Ins
+Shift + Tab
+2
+
+69. Word: "Soxranit kak" buyrugi qaysi klaviatura tugmasi orqali ochiladi:
+Ctrl+S
+F12
+Alt+Shift+S
+Alt+F4
+2
+
+70. Word: Butun matnni belgilash:
+Sichqoncha chap knopkasini matn ustida bir marta bosish orqali
+Belgilash maydonida sichqoncha chap knopkasini uch marta tez-tez bosish orqali
+Belgilash maydonida sichqoncha chap knopkasini ikki marta tez-tez bosish orqali
+Belgilash maydonida sichqoncha chap knopkasini bir marta bosish orqali
+2
+
+71. Word: "FAYL" menyusiga kirmaydigan buyruqlarni ko’rsating:
+Export
+Shrift
+Sozdat
+Pechat
+2
+
+72. Word: Abzasni belgilash qanday amalga oshiriladi
+Belgilash maydonida sichqoncha chap knopkasini bir marta bosish orqali
+Belgilash maydonida sichqoncha chap knopkasini ikki marta tez-tez bosish orqali
+Belgilash maydonida sichqoncha chap knopkasini uch marta tez-tez bosish orqali
+Sichqoncha o’ng knopkasini abzas matni ustida ikki marta tez-tez bosish orqali
+2
+
+73. WWW nima?
+Butun dunyo urgimchak turi
+Xalqaro tashkilot
+Elektron pochta tizimi
+Dasturlar tizimi
+1
+
+74. www.uz bu:
+Internet-magazin
+Internet provayder kompaniyasi nomi;
+Savdo maydonchasi
+Milliy qidiruv tizimi
+4
+
+75. Word dasturida hujjat sahifalarini raqamlash?
+Parametri-nomera stranis
+Format-nomera stranis
+Okno-nomera stranis
+Vstavka - nomera stranis
+4
+
+76. ZiyoNET bu:
+Internet-magazin
+Jamoat ta’lim axborot tarmog’i
+«Internet provayder» kompaniyasi nomi;
+Savdo maydonchasi
+2
+
+77. Tarmoqlar necha turga bo’linadi?
+3 xil: Oddiy, murakkab, o’ta murakkab
+3 xil: Lokal, mintaqaviy, global
+2 xil: Lokal va global
+3 xil: Maxalliy, mintaqaviy, murakkab
+2
+
+78. Antivirus dasturlarini ko’rsating?
+WINRAR, WINZIP, WINARJ
+DRWEB, NOD32, Kaspersky
+ARJ, RAR, PKZIP, PKUNZIP
+PAK, LHA
+2
+
+79. Operasion tizim qaysi dasturiy ta’minot turiga kiradi?
+amaliy
+sistemali
+Dasturlash texnologiyasining uskunaviy vositalari
+Barchasi to’g’ri
+2
+
+80. Operasion tizim bu:
+Hujjatlar bilan amallar bajaruvchi dasturlar to’plami
+Kompyuterning barcha qurilmalarini o’zaro ishlashini va ularni ishlatishga foydalanuvchilarga ruxsat beruvchi dasturlar to’plami
+Kompyuter asosiy qurilmalarining yig’indisi
+Ma’lumotlarni defragmentlash dasturi
+2
+
+81. Operasion tizim va kompyuter funksiyalaridan foydalanish hamda ularni boshqarish bo’yicha to’liq huquqga ega bo’lgan foydalanuvchini turini ko’rsating:
+Mexmon foydalanuvchi (Gost)
+Administrator
+Oddiy foydalanuvchi (Polzovatel)
+Tinglovchi
+2
+
+82. Ochilgan hujjatda tekst kursori turgan Sahifa nima deyiladi?
+Joriy
+Maxsus
+Oddiy
+Murakkab
+1
+
+83. Printerning vazifasi?
+Kompyuterdagi ma’lumotlarni diskka o’tkazuvchi qirilma
+Kompyuterdagi ma’lumotlarni qog’ozga chiqaruvchi qirilma
+Kompyuterdagi ma’lumotlarni monitorga chiqaruvchi qirilma
+Kompyuterdagi ma’lumotlarni fleshkaga o’tkazuvchi qirilma
+2
+
+84. Proyektor vazifasi nima?
+Kompyuterda tovushlarni, musikalarni eshitish
+Kompyuter ekranidagi ma’lumotlarni katta ekranlarga chiqarish
+Kichik xajmli tasvirlarni yoki rasmga olishga mo’ljallangan
+Barchasi noto’g’ri
+2
+
+85. Rabochiy stol paneli nima vazifani bajaradi?
+Pusk menyusining bo’limi hisoblanadi
+Ko’p qo’llaniladigan dasturlarning yorliqlari turadi
+Bajarayotgan ishlarimizning mundarijasini ko’rsatib turadi
+Javoblar hammasi to’g’ri
+2
+
+86. Word dasturida hujjatga rasm qanday o’rnatiladi?
+WORD-Vstavka-Servis-Parametri
+WORD-Vstavka-Risunok
+WORD-Vstavka-nomera stranis
+To’g’ri javob yo’q
+2
+
+87. Relyasion ma’lymotlar ombori qanday ko’rinishda bo’ladi?
+Semantik
+Jadval
+Daraxtsimon.
+Hamma javoblar noto’g’ri
+2
+
+88. Sayt deganda nimani tushunasiz?
+WORD matn muharririda tuzilgan hujjatli fayl
+Internetdagi bitta nomga ega bo’lgan sahifani
+Excel ishchi kitobida tuzilgan fayl
+Access dasturida tuzilgan fayl
+2
+
+89. Sizning kompyuteringizga viruslar yoki zararlangan fayllar qanday qilib tushib qolishi mumkinligin ko’rsating:
+USB flesh qurilmasi, CD/DVD disk va boshqa axborot tashuvchi qurilmalar orqali.
+Barcha javoblar to’g’ri.
+Elektron pochta orqali.
+Tarmoq orqali tashkilotdagi boshqa xodim kompyuteridan.
+2
+
+90. Skaner - bu?
+Kog’oz chiqaradigan qurilmalarga grafik ma’lumotlarini chiqarish
+Grafik ma’lumotlarni kiritish qurilmasi
+Alfavit-raqamli va grafik ma’lumotlarni chiqarish qurilmasi
+grafik ma’lumotlarni chiqarish qurilmasi
+2
+
+91. Sonli jadval ko’rinishida berilgan axborotlarni ko’rgazmali namoyish etish nima deb aytiladi?
+Ob’yekt
+Diagramma
+Elektron jadval
+Tashki ob’yekt
+2
+
+92. Tarmoqqa ulangan kompyuterda quyidagilar bo’lishi kerak:
+Domen nomi
+IP-adres
+URL-adres
+TCP - adres
+2
+
+93. Tashkilot muassasalariga tegishli sayt domenini aniqlang
+gov
+org
+edu
+mil
+2
+
+94. Taqdimot namoyishi vaqtida klaviaturadagi Esc tugmasi bosilsa nima sodir bo’ladi?
+Slaydlar namoyishi to’xtatiladi
+Navbatdagi slaydga o’tiladi
+Oldingi slaydga o’tiladi
+Oxirgi slaydga o’tiladi
+1
+
+95. Taqdimot namoyishi vaqtida klaviaturadagi Page Down tugmasi bosilsa nima sodir bo’ladi?
+Oldingi slaydga o’tiladi
+Slaydlar namoyishi tuxtatiladi
+Oxirgi slaydga o’tiladi
+Navbatdagi slaydga o’tiladi
+4
+
+96. Taqdimot namoyishi vaqtida klaviaturadagi Page Up tugmasi bosilsa nima sodir bo’ladi?
+Slaydlar namoyishi tuxtatiladi
+Oldingi slaydga o’tiladi
+Navbatdagi slaydga o’tiladi
+Oxirgi slaydga o’tiladi
+2
+
+97. Taqdimotga (prezentasiya) yangi slayd qo’shish uchun qanday amalni bajarish kerak?
+Slayd-shou\\Vstavit menyu amalini
+"Glavnaya\\Sozdat slayd" menyu amalini
+Konstruktor\\Vstavka slayd menyu amalini
+Fayl\\Sozdat menyu amalini
+2
+
+98. Taqdimotlar yaratishda ko’pgina hollarda ob’yektlardan nusxa ko’chirishga to’g’ri keladi. Slaydlardagi ob’yektlarni nusxalash qanday amalga oshiriladi?
+Alt tugmasini bosgan holda sichqoncha ko’rsatkichi bilan ob’yektni yangi joyga o’tkazish
+"Ctrl" tugmasini bosgan xolda sichqoncha ko’rsatkichi bilan ob’yektni yangi joyga o’tkazish
+Shift tugmasini bosgan holda sichqoncha ko’rsatkichi bilan ob’yektni yangi joyga o’tkazish
+Sichqoncha yordamida ob’yektni belgilash va Insert tugmasini bosish
+2
+
+99. Tarmoq platasi (adapteri) nima uchun ishlatiladi?
+Kompyuterni modemga ulash
+Kompyuterni lokal tarmoqqa ulash
+Kompyuterni internetga ulash
+Kompyuterni global tarmoqqa ulash
+2
+
+100. Tashqi xotira xizmat qiladi ....
+ma’lumotlarni EHM ichida saqlash uchun
+kompyuter ishlayotgan yoki ishlamayotganidan qat’iy nazar malumotlarni uzoq vaqt saqlash uchun
+masalalarni yechish jarayonida tez-tez o’zgarib turadigan ma’lumotlarni xotirada saqlash uchun
+ma’lumotlarni bilan ishlash uchun
+2
+
+101. «Net» so‘zining ma’nosi nima?
+To‘r
+Manzil
+Tarmoq
+Hujjat
+3
+
+102. tarmog’iga kompyuterni ulashda ishlatiladi
+skaner
+modem
+faks
+prosessor
+2
+
+103. Taqdimot namoyishi vaqtida klaviaturadagi Esc tugmasi bosilsa nima sodir bo’ladi?
+Slaydlar namoyishi to’xtatiladi
+Navbatdagi slaydga o’tiladi
+Oldingi slaydga o’tiladi
+Oxirgi slaydga o’tiladi
+1
+
+104. Taqdimot namoyishi vaqtida klaviaturadagi Page Down tugmasi bosilsa nima sodir bo’ladi?
+Oldingi slaydga o’tiladi
+Slaydlar namoyishi tuxtatiladi
+Oxirgi slaydga o’tiladi
+Navbatdagi slaydga o’tiladi
+4
+
+105. Taqdimot namoyishi vaqtida klaviaturadagi Page Up tugmasi bosilsa nima sodir bo’ladi?
+Slaydlar namoyishi tuxtatiladi
+Oldingi slaydga o’tiladi
+Navbatdagi slaydga o’tiladi
+Oxirgi slaydga o’tiladi
+2
+
+106. Taqdimotga (prezentasiya) yangi slayd qo’shish uchun qanday amalni bajarish kerak?
+Slayd-shou\\Vstavit menyu amalini
+"Glavnaya\\Sozdat slayd" menyu amalini
+Konstruktor\\Vstavka slayd menyu amalini
+Fayl\\Sozdat menyu amalini
+2
+
+107. Taqdimotlar yaratishda ko’pgina hollarda ob’yektlardan nusxa ko’chirishga to’g’ri keladi. Slaydlardagi ob’yektlarni nusxalash qanday amalga oshiriladi?
+Alt tugmasini bosgan holda sichqoncha ko’rsatkichi bilan ob’yektni yangi joyga o’tkazish
+"Ctrl" tugmasini bosgan xolda sichqoncha ko’rsatkichi bilan ob’yektni yangi joyga o’tkazish
+Shift tugmasini bosgan holda sichqoncha ko’rsatkichi bilan ob’yektni yangi joyga o’tkazish
+Sichqoncha yordamida ob’yektni belgilash va Insert tugmasini bosish
+2
+
+108. Tarmoq platasi (adapteri) nima uchun ishlatiladi?
+Kompyuterni modemga ulash
+Kompyuterni lokal tarmoqqa ulash
+Kompyuterni internetga ulash
+Kompyuterni global tarmoqqa ulash
+2
+
+109. Tashqi xotira xizmat qiladi ....
+ma’lumotlarni EHM ichida saqlash uchun
+kompyuter ishlayotgan yoki ishlamayotganidan qat’iy nazar malumotlarni uzoq vaqt saqlash uchun
+masalalarni yechish jarayonida tez-tez o’zgarib turadigan ma’lumotlarni xotirada saqlash uchun
+ma’lumotlarni bilan ishlash uchun
+2
+
+110. tarmog’iga kompyuterni ulashda ishlatiladi
+skaner
+modem
+faks
+prosessor
+2
+
+111. Tijorat muassasalariga tegishli sayt domenini aniqlang
+gov
+com
+edu
+org
+2
+
+112. Tizimga kirish uchun har bir foydalanuvchidan qanday ma’lumotlar kiritish talab qilinadi?
+Faqat login
+Login va parol
+Faqat parol
+Tugilgan sanasi
+2
+
+113. To’g’ri yozilgan elektron pochta nomini ko’rsating?
+igor.inbox@ru
+sobirova@mail.ru
+ivanov@nn
+igor.inbox.ru
+2
+
+114. O’zbekiston Davlat organining rasmiy sayti qaysi domen zonasida joylashtirilishi kerak?
+Com
+Gov
+Biz
+Uz
+4
+
+115. O’zbekiston Respublikasi Prezidentining matbuot-xizmati veb-Sahifasini ko’rsating:
+www.edu.uz
+www.press-service.uz
+www.gov.uz
+www.aci.uz
+2
+
+116. O’zining mos belgisiga va nomiga ega, biror dastur yoki papkaga bo’lgan murojatni amalga oshiruvchi ob’yekt qanday nomlanadi?
+Yorliq
+Fayl
+Papka
+Disk
+1
+
+117. Uzoqlashgan va lokal hisoblash tizim nazoratini qo’lga olish (o’z huquqini oshirish) yoki uni turg’unligini buzish hamda xizmat qilish qobiliyatini izdan chiqarish maqsadidagi xarakatlar nima deb ataladi?
+Virus tarqatish
+Ma’lumotlarni yo’qotish
+Xakker xujumi
+Axborotlarni ko’rinishini O’zgartirish
+3
+
+118. O’chirilgan fayllar qayerga yuboriladi?
+Ishchi stolga
+Asosiy menyuga
+Savatga
+Boshqaruv paneliga
+3
+
+119. Fayl nima?
+Tezkor xotiradagi programma
+O’zida elektron shaklidagi ma’lumotlarni saqlovchi
+Ma’lumotlarni o’lchash birligi
+Doimiy xotiradagi programma
+2
+
+120. Faks-modem vazifasi nima?
+Kompyuterlarni tarmoq orqali bir-biriga bog’lashda yordam beradi
+Qogozdagi ma’lumotni boshqa joyga uzatishda yordam beradi
+Klaviatura ishini osonlashtiradi, foydalanuvchiga yordam beradi
+barchasi to’g’ri
+2
+
+121. Fayl kengaytmasi nomida taqiqlangan belgini ko’rsating.
+%
+&
++
+?
+4
+
+122. Fayl nomida qaysi belgi qatnashmaydi.
+&
+%
+|
+!
+3
+
+123. Fayl nomida taqiqlangan belgini ko’rsating.
+&
++
+%
+“
+4
+
+124. Fayl nomida taqiqlangan belgini ko’rsating.
+\\
+%
++
+=
+1
+
+125. Fayllar va papkalarni ixtiyoriy tartibda belgilash uchun klaviaturaning qaysi tugmasidan foydalaniladi?
+Alt
+Enter
+Ctrl
+Shift
+3
+
+126. HTML tili bu-
+Algoritmik til
+Ekspert tizimlarni yaratish uchun maxsus til
+Web Sahifa yaratish uchun maxsus til
+Dasturlash tili
+3
+
+127. Xabar elektron pochta orqali yuborilgandan so’ng uning nusxasi qayerga joylashtiriladi?
+Vxodyashiye bo’limida
+Savatga
+Spam bo’limiga
+"Otpravlenniye" bo’limiga
+4
+
+128. Harbiy soxaga oid domen nomi qaysi?
+Gov
+ARPAnet
+Edu
+Mil
+4
+
+129. Hujjatga Fon berish uchun qaysi menyudan foydalaniladi?
+Konstruktor
+Pravka
+Fayl
+Vstavka
+1
+
+130. Chiqarish qurilmasi -bu . . .
+skaner
+Modem
+displey va printer
+kolonka
+3
+
+131. Chop qilish qurilmasining turlari necha xil bo’ladi.
+Purkagichli, lazerli
+Matrisali, purkagichli, lazerli, ignali
+Matrisali, purkagichli, lazerli
+Purkagichli, lazerli, ignali
+3
+
+132. Shaxsiy kompyuterning asosiy qurilmalaridan birini ko’rsating:
+Kolonki
+Printer
+Sistemniy blok
+Venchester
+3
+
+133. Shaxsiy kompyuterning asosiy qurilmalaridan birini ko’rsating:
+Kolonki
+Printer
+Monitor
+Venchester
+3
+
+134. Elektron pochta xizmatini ko’rsatuvchi dasturining nomi nima?
+Microsoft Power Point
+Microsoft Outlook
+Microsoft Word
+Microsoft Access
+2
+
+135. Elektron jadvalda A1:A5 yacheykalar ajratilgan. Ajratilgan yacheykalar soni nechta.
+7
+6
+3
+5
+4
+
+136. Elektron jadvalda A1:B3 diapazon belgilangan. Ajratilgan yacheykalar soni nechta.
+6
+7
+5
+8
+1
+
+137. Elektron jadvalda A1 yacheykaga 10 soni, V1 yacheykaga =A1/2 formula, S1 yacheykaga =SUMM(A1:V1)#2 formula kiritilgan. S1 yacheyka qiymatini aniqlang.
+30
+150
+10
+60
+1
+
+138. Elektron jadvalda A1 yacheykaga 10 soni, V1 yacheykaga =A1/2 formula, S1 yacheykaga =SUMM(A1:V1) formula kiritilgan. S1 yacheyka qiymatini aniqlang.
+30
+10
+60
+15
+4
+
+139. Elektron jadvalda A1:C2 diapazon belgilangan. Bu diapazon nechta yacheykadan iborat?
+5
+4
+6
+2
+3
+
+140. Elektron jadvalda o’chirib bo’lmaydi:
+Qatorni
+Yacheyka nomini
+Ustunni
+Sarlavxani
+2
+
+141. Elektron pochta nima uchun mo’ljallangan?
+Web-Sahifa tuzish uchun
+Maxsus dastur bo’lib, uning yordamida dunyoning ixtiyoriy joyidagi elektron manzilga ma’lumotni jo’natish mumkin
+Maxsus dastur bo’lib, uning yordamida dunyoning ixtiyoriy joyidagi elektron manzilga ma’lumotni jo’natish va qabul qilish mumkin
+Internetdagi ma’lumotlarni qidirib topish uchun
+3
+
+142. Elektron hujjatdagi imzo nima deb ataladi?
+Shifrlash imzosi
+Kriptografik imzo
+Elektron raqamli imzo
+Oddiy imzo
+3
+
+143. .xlsx kengaytmaga ega bo’lgan faylni sichqonchaning chap tugmasi bilan ikki marta bosilsa nima sodir bo’ladi?
+Microsoft Word dasturi ishga tushiriladi va o’nga tanlangan hujjat ochiladi
+Microsoft Excel dasturi ishga tushiriladi va o’nga tanlangan hujjat ochiladi
+Microsoft PowerPoint dasturi ishga tushiriladi va o’nga tanlangan hujjat ochiladi
+Microsoft Access dasturi ishga tushiriladi va o’nga tanlangan hujjat ochiladi
+2
+
+144. Tarmoq nima?
+O‘zaro bog’langan kompyuterlar
+Qo‘shimcha qurilmalar ulanishi.
+Biror muxit yordamida o‘zaro bog’langan kompyuterlar va tarmoq texnologiyalari
+O‘zaro bog’langan kompyuterlar va boshqa texnologiyalar
+3
+
+145. Google ning amaliy dasturlari jumlasiga quyidagilarning qaysi birlarini kiritish mumkin:
+Google Desktop Picasa,
+Barcha javoblar to‘g‘ri
+Google Talk
+Google Chrome, Google Earth
+2
+
+146. Qaysi javobda veb resurslarning URL manzili to’g’ri ko’rsatilgan
+Http://www.mk.uz
+Http://www//.mk.uz
+Ht://tp//www.mk.uz
+Google.http://www.mk.uz
+1
+
+147. Veb sahifa tavsifini bering
+Kompyuterli texnologiyaning kontseptual asosi
+Kompyuterli texnologiyada ma’lumotlar va bilimlar bazasi
+To’g’ri javob yo’q
+Veb sahifa |Internetdagi sahifadir. Unda ma’lumotlar joylashadi. Bu matn, rasm, jadval,audio va video ma’lumotlardir
+4
+
+148. HTML, JAVA, PHP, DELPHE lar nima?
+Konstruktor dasturlar
+Instrumental dastiriy vositalar
+dasturlash tillari
+Operatsion tizim
+3
+
+149. WWW qachon va qayerda yaratilgan?
+1985 yil, Amerika xarbiy xavfsizlik shtabida
+1996 yili, BMT da
+1991 yil, CERN-Yevropaning fizika lobaratoriyasida
+1995 yil, Pensilvaniya lobaratoriyasida
+3
+
+150. Bir mantiqiy diskdagi papkadan ikkinchi bir mantiqiy diskdagi papkaga biror fayl yoki papka sichqoncha ko’rsatkichi yordamida olib o’tilsa nima sodir bo’ladi?
+Ikkinchi papkada tanlangan ob’yektning nusxasi paydo bo’ladi
+Ikkinchi papkada tanlangan ob’yektning yorlig’i paydo bo’ladi
+Birinchi diskdagi papkadan ikkinchi diskdagi papkaga ob’yekt tulik ko’chiriladi
+Har ikkala diskdagi papkalarning tarkibi birlashtiriladi
+1
+
+151. Bir Megobayt bu-
+1000 Kbayt
+221 bayt
+528 Kbayt
+1024 Kbayt
+4
+
+152. Birgalikda ishlash jarayonida o’z resurslarini boshqa kompyuterlarga taqdim etuvchi kompyuterning nomi:
+Adapter
+Kommutator
+Server
+Stansiya
+3
+
+153. Kompyuter tarmoqlarinig qanday turlari mavjud?
+4 xil, lokal, mintaqaviy, global, milliy tarmoqlar
+2 xil, lokal, milliy tarmoqlar
+3 xil: lokal, mintaqaviy, global tarmoqlar
+2 xil, lokal, global tarmoqlar
+3
+
+154. Hukumatga oid domen nomi bu..
+Edu
+Gan
+Gov
+Com
+3
+
+155. Ta’limga oid domen nomi bu..
+Gan
+Gov
+Edu
+Com
+3
+
+156. Elektron manzilni belgilovchi maxsus belgini ko‘rsating?
+@
+&
+!
+%
+1
+
+157. Elektron pochta serveriga ega bo‘lgan saytlarni ko’rsating.
+Mali., rambler., yandex.
+Mail, rabmler, word.
+Html, mail., rabmler.
+Www, mail., yandex.
+1
+
+158. O’zbekiston Respublikasi Davlat hokimiyati Portalini ko‘rsating
+Http://www.edu.uz/
+Http://www.usz.uz/
+Http://www.gov.uz/
+Http://www.edu.uz/
+3
+
+159. Internetda qaysi protokol asosiy hisoblanadi?
+TCP
+HTML
+HTTP
+TCP/IP
+4
+
+160. IP nima?
+Internet Protocol- shaxsiy qaydnoma
+Internet Protocol - kommunikatsion funksiya
+Internet Protocol-tarmoqlararo qaydnoma
+Internet Protocol - Informatsion funksiya
+3
+
+161. Sayt deganda nimani tushunasiz?
+Excel ishchi kitobida tuzilgan fayl
+WORD matn muharririda tuzilgan hujjatli
+Internetdagi bitta nomga ega bo‘lgan sahifani
+fayl
+POWER POINT taqdimot dasturida tuzilgan fayl
+3
+
+162. Antivirus dasturlarini ko‘rsating?
+Arj, rar, pkzip, pkunzip
+Winrar, winzip, winarj
+Drweb, panda, Kaspersky
+Pak, lha
+3
+
+163. Multimedia asosida global gipermatn axborot tizimi nima deb ataladi?
+Elektron manzil
+HTML
+World Wide Web(WWW)
+Portal
+3
+
+164. Geografik nomlarga berilgan domenlarni ko‘rsating?
+cf, au, mie, net
+de, com, net
+uz, fr, ru, it, ca
+com, qov, it, ru, uz
+3
+
+165. Provayder nima?
+Kompyuterlar o‘rtasidagi o‘zaro munosabatni aniqlab beradigan qoidalar majmui
+Aloqa kanali
+Internet xizmatini ko‘rsatuvchi tashkilot
+Kompyuterlarga texnik xizmat ko‘rsatuvchi tashkilot
+3
+
+166. Protokol nima?
+Internet xizmatini ko‘rsatuvchi tashkilot
+Biror yuridik shaxsga tegishli bo‘lgan tarmoq.
+Kompyuterlar o‘rtasidagi o‘zaro munosabatni(ma’lumotlarni qabul qilish va uzatish) aniqlab beradigan qoidalar majmui
+Server resurslaridan va xizmatidan foydalanuvchi kompyuter yoki dastur.
+3
+
+167. HTML hujjatlarning kengaytmasi qanday?
+.Txt yoki .doc
+.Php yoki .asp
+.Html yoki .htm
+.Doc
+3
+
+168. Modemning asosiy xarakteristikasidan biri
+Tarmoq kabeli uzunligi
+Uzatiluvchi axborot ko’rinishi
+Ma’lumotlarni uzatish tezligi
+Axborot hajmi
+3
+
+169. Kompyuterni mavjud lokal tarmoqqa ulash uchun kamida quyidagi vositalar kerak bo’ladi
+Modem, telefon va kabel
+Ovoz xaritasi, kabel
+Tarmoq xaritasi, kabel
+Video xotira, modem
+3
+
+170. Elektron pochta orqali pochta xabarini jo’natish uchun albatta nimalar ko’rsatilishi lozim?
+Fayl birikmalar
+Matn
+Pochta manzili
+Mavzu
+3
+
+171. Web-sahifa qanday kengaytmali fayl hisoblanadi?
+Doc
+Ftp
+Html
+Exe
+3
+
+172. Sayt nimalardan tashkil topadi?
+Dasturlardan
+Arxivlardan
+Web-sahifalardan
+Dasturlardan
+3
+
+173. Google ma’lumotlar qidiruv tizimidagi videosayt sifatida qaysi sayt xizmat qiladi?
+Http://www.blogger.com
+Http://www.maps.google.com
+Http://Www.Youtube.Com
+Http://books.google.com
+3
+
+174. Google ma’lumotlar qidiruv tizimidagi yer planetasining geografik xaritasi sifatida qaysi sayt xizmat qiladi?
+Http://books.google.com
+Http://www.blogger.com
+Http://www.youtube.com
+Http://Www.Maps.Google.Com
+4
+
+175. “Elektron tijorat to’g’risida”gi o’zbekiston Respublikasi qonunining asosiy maqsadi:
+Axborotlashtirish sohasidagi munosabatlarni tartibga solish
+Telekommunikastiyalarni yaratish, ishlatish va rivojlantirish sohasidagi ijtimoiy munosabatlarni tartibga solish
+Elektron tijorat sohasidagi munosabatlarni tartibga solish
+Axborot erkinligi prinstipi va kafolatlariga rioya etilishini ta’minlash
+3
+
+176. Google ma’lumotlar qidiruv tizimidagi on-layn tarjimon sifatida qaysi sayt xizmat qiladi?
+Http://books.google.com
+Http://Translate.Google.Com
+Http://www.maps.google.com
+Http://www.youtube.com
+2
+
+177. Google ma’lumotlar qidiruv tizimidagi turli xil saytlardagi yangiliklarning RSS-lentalaridagi yangiliklarni yig‘uvchi vosita sifatida qaysi sayt xizmat qiladi?
+Http://translate.google.com
+Http://www.maps.google.com
+Http://Reader.Google.Com
+Http://www.youtube.com
+3
+
+178. Davlat organining normativ-huquqiy hujjatlari ushbu organning rasmiy saytiga qaysi muddatda joylashtirilishi zarur?
+O’n kundan kechikmay
+Bir oydan kechikmay
+Ikki kundan kechikmay
+Besh ish kunidan kechikmay
+3
+
+179. Davlat axborot resurslarini hisobga olish va ro’yhatdan o’tkazish qaysi organ tomonidan amalaga oshiriladi?
+O’zbekiston Respublikasi Ichki ishlar Vazirligi
+O’zbekiston Respublikasi Vazirlar Maxkamasi
+O’zR aloqa, axborotlashtirish va telekommunikastiya texnologiyalari davlat qo’mitasi
+O’zbekiston Respublikasi Tashqi ishlar Vazirligi
+3
+
+180. Axborot resurslari bu:
+Hujjatlashtirilgan axborot
+Audiovizual va boshqa xabarlar
+Axborot tizimi tarkibidagi elektron shakldagi axborot, ma’lumotlar banki va ma’lumotlar bazasi
+Maxsus axborot
+3
+
+181. Axborot resurslarida saqlanayotgan va ishlov berilayotgan, elektron raqamli imzo bilan tasdiqlangan va qog’oz ko’rinishidagi hujjat bilan bir xil yuridik kuchga ega bo’lgan axborot nima deb ataladi?
+Axborot resursi
+Elektron hujjat
+Elektron raqamli imzo
+Axborot
+2
+
+182. Axborot texnologiyasi nima?
+Kompyuter va uning qo’shimcha qurilmalaridan foydalanish texnologiyasi
+Belgilangan maqsadga erishish uchun informasiyalarni uzatish, qayta ishlash va saqlash uchun kullaniladigan usullar, shaxslar va vositalarning uzaro boglangan majmuasi
+Axborotni bir ko’rinishdan ikkinchi, sifat jixatdan mutloq yangi ko’rinishga keltiruvchi, ma’lumotlarni to’plash, qayta ishlash va uzatishning vosita va usullari majmuasidan foydalanish jarayonidir
+Informasiyalarni yig’ish, saqlash va qayta ishlash uchun mo’ljallangan texnik vositalar jamlanmasi
+3
+
+183. Axborot tizimi tarkibidagi elektron shakldagi axborot, ma’lumotlar banki, ma’lumotlar bazasi qanday nomlanadi?
+Axborot tizimi
+Axborot texnologiyasi
+Axborot resursi
+Telekommunikasiya tizimi
+3
+
+184. Axborotlar yoki ularni qayta ishlash vositalarining to’g’riligi, ochiqligi, yaxlitligi va maxfiyligini qo’llab-quvvatlashga erishish bilan bog’lik bo’lgan aspektlar qanday nomlanadi?
+Xavfsizlik siyosati
+Aloqa kanallarini ximoyalash
+Axborot xavfsizligi
+Tizim xavfsizligini boshkarish
+3
+
+185. Axborotlarni quyida keltirilgan usullardan qaysi biri yordamida bir kompyuterdan ikkinchisiga uzatib bo’lmaydi?
+Elektr manbaa simlari orqali
+Axborotni USB-flesh qurilmasiga yozish orqali
+Axborotni elektron pochtaga yuborish orqali (Internetga ulangan xolda)
+Axborotni CD-diskka yozish orqali
+1
+
+186. Axborotni vizual tasvirlash uchun mo’ljallangan qurilma qanday nomlanadi?
+Planshet kompyuter
+Yoritkichli klaviatura
+Monitor (displey)
+Kurgazmali stend
+3
+
+187. Axborotni doimiy saqlovchi qurulmani ko’rsating.
+Vinchester
+Klaviatura
+Operativ xotira
+Printer
+1
+
+188. Axborotni doimiy saqlovchi qurilmani ko’rsating
+Operativ xotira
+To’g’ri javob yo’q
+Klaviatura
+Printer
+2
+
+189. Axborotni kiritish qurilmasini ko’rsating .
+Strimmer
+Printer
+Plotter
+Skaner
+4
+
+190. Axborotni kompyuterga kirituvchi qurilmalar ko’rsatilgan qatorni tanlang
+Diskovod, operativ xotira, kuller, qattiq disk
+Proyektor, kamera, tovush kartasi, modem
+Skaner, mikrofon, klaviatura,
+Printer, skaner, kuller, ona plata
+3
+
+191. Axborotni to’plash, saqlash, izlash, unga ishlov berish hamda undan foydalanish imkonini beradigan, tashkiliy jixatdan tartibga solingan jami axborot resurslari, axborot texnologiyalari va aloqa vositalari qanday nomlanadi?
+Axborot resursi
+Axborot texnologiyasi
+Axborot tizimi
+Telekommunikasiya tizimi
+3
+
+192. Axborotni chop qilish qurilmasini ko’rsating .
+Skaner
+Trekbol
+Printer
+To’g’ri javob yo’q.
+3
+
+193. Axborotni eng kichik o’lchov birligini ko’rsating
+Mbit
+Tbayt
+Bit
+Bayt
+3
+
+194. Berilgan tillarning qaysi biri mantiqan "oshiqcha"?
+C
+Basic
+Ispan
+Fortran
+3
+
+195. Berilgan formulalar orasida elektron jadval uchun mo’jallanga formulani ko’rsating:
+3AV8+12
+AZV8+12A
+AZV8+A12
+A3V8+12
+3
+
+196. Bir bayt necha bitga teng?
+8
+2
+4
+10
+1
+
+197. Bir binoda yoki bir-biriga yaqin binolarda joylashgan kompyuterlarda o’zaro axborot almashish imkonini beruvchi tarmoq qanday nomlanadi?
+Lokal tarmoq
+Mintaqaviy tarmoq
+Global tarmoq
+Ichki tarmoq
+1
+
+198. Bir guruh fayllar va papkalarni ketma-ket belgilash uchun klaviaturaning qaysi tugmasidan foydalaniladi?
+Shift
+Alt
+Esc
+Ctrl
+1
+
+199. Bir kilobayt necha baytga teng?
+512
+1000
+768
+1024
+4
+
+200. Kiritish qurilmasi nima?
+Faksmodem
+Disketa
+Klaviatura
+Strimer
+3
+
+201. Klaviatura: "End" klavishasi funksiyasi:
+Kursorni qator boshiga keltirish
+Kursorni satr oxiriga keltirish
+Almashtirish va quyish holatlariga o’tish
+Kursorni bet boshiga keltirish
+2
+
+202. Biror tuman, viloyat yoki respublika miqyosidagi kompyuterlarni o’zida mujassamlashtirgan tarmoq qanday nomlanadi?
+Global tarmoq
+Mintaqaviy tarmoq
+Lokal tarmoq
+Tashki tarmoq
+2
+
+203. Bit - bu ...
+Axborotning eng katta bulagi
+Axborotning eng kichik birligi
+Mantiqiy element
+Dasturlash tilining konstantasi
+2
+
+204. Bitta disk doirasida sichqoncha ko’rsatkichi bilan tutgan holda biror fayl yoki papka bir papkadan ikkinchisiga olib o’tilsa nima sodir bo’ladi?
+Ikkinchi papkada ob’yekt nusxasi paydo bo’ladi
+Har ikkala papka tarkibi birlashtiriladi
+Birinchi papkadan ikkinchi papkaga ob’yekt to’liq ko’chiriladi
+Ikkinchi papkada ob’yekt yorlig’i paydo bo’ladi
+3
+
+205. Brauzer dasturining vazifasi.
+Web Sahifalarni ko’rish
+Fayllarni va Sahifalarni ko’rish
+Web fayllarni va Sahifalarni ko’rish
+Fayllar yaratish
+3
+
+206. Brauzer nima?
+Elektron pochta xizmatini ko’rsatuvchi dastur
+Aloqa xizmati
+Internetda ma’lumotlarni izlab topish, ko’rish va qabul qilishni yengillashtiruvchi dastur
+Amaliy dasturlar majmuasi
+3
+
+207. Vaqtinchalik xatlar qaysi papkada saqlanadi?
+<Otpravlenniye>
+<Vxodyashiye>
+<Chernoviki>
+<Udalyonniye>
+3
+
+208. Veb-hujjatning asosiy belgisi nima?
+Matn tarkibida turli rasmlarning mavjudligi
+Matn tarkibida gipermatn o’tishlari mavjudligi
+Hujjatni ko’rsatishning aniq bir formati yo’qligi
+Barchasi to’g’ri
+2
+
+209. Veb-kamera vazifasi nima?
+Kompyuter ekranidagi ma’lumotlarni katta ekranlarga chiqarish
+Kompyuterda tovushlarni, musiqalarni eshitish
+Kichik xajmli tasvirlarni yoki rasmga olishga mo’ljallangan
+barchasi noto’g’ri
+3
+
+210. Veb resursi manzili to’g’ri yozilgan javobni ko’rsating:
+isoftgov.uz
+isoft.govuz
+http://www.gov.uz
+www://http.gov.uz
+3
+
+211. Gipertekst - bu ...
+Oldindan aniqlangan belgiga o’tishni ta’minlovchi matn
+Juda katta matn
+Kompyuterda terilgan matn
+Xammasi to’g’ri
+1
+
+212. Global kompyuter tarmog’i - bu ...
+xost-kompyuterlar va fayl-serverlar to’plami
+biror-bir mavzu bo’yicha ma’lumot almashinish tizimi
+Uzoq masofada joylashgan lokal tarmoqlar va kompyuterlarning aloqa kanallari orqali yagona tizimga qo’shilgan birlashmasi
+Bir bino yoki xona hududida joylashgan va axborot uzatish tarmoqlari orqali bog’langan kompyuterlar jamlanmasi
+3
+
+213. Grafik muxarirlariga quyidagilarning qaysi biri kiradi
+Excel
+FoxPro
+Paint
+Access
+3
+
+214. Grafik redaktor - bu ...
+Rasmlarni qayta ishlash uchun mo’ljallangan dastur
+Animatsiya yaratish va qayta ishlash uchun mo’ljallangan dastur
+Rasm chizish maqsadida kompyuter resurslarini boshqaradigan dastur
+Grafik chizma chizishga mutaxassislashgan rassom
+1
+
+215. Katta o’lxhamdagi grafik axborotlarni bosmaga chiqarish qurilmasini ko’rsating.
+Modem
+Displey
+Plotter
+To’g’ri javob yo’q .
+3
+
+216. DEL/0! – Microsoft Excelda nimani bildiradi?
+Formulada ishlatilgan nomni tushunmadi
+Operatorlar matematik xato bergan
+Formulada nolga bo’lish sodir etilgan
+Formulada yo’q yacheykaga ssilka berilgan
+3
+
+217. Diapazon - bu:
+1 ustunni barcha yacheykalari
+mumkin bo’lgan qiymatlar to’plami
+jadvalda to’g’ri turtburchak shaklini hosil qiluvchi barcha yacheykalar to’plami
+1 ta qatorni hamma yacheykalari
+3
+
+218. Diskda o’z nomiga ega bo’lgan va o’zida turli fayl ob’yektlarini va yorliqlarni jamlagan ob’yekt qanday nomlanadi?
+Dastur
+Fayl
+Papka
+Disk
+3
+
+219. Diskdagi axborotlar bu
+Algoritm
+Programma
+Fayl
+Kod
+3
+
+220. Domen - bu ...
+Axborot o’lchash birligi
+Kompyuterlar o’rtasida aloqa o’rnatuvchi dastur nomi
+Foydalanuvchi kompyuterining tarmoqda joylashishini aniqlovchi manzil qismi
+Kompyuterlar o’rtasida aloqa o’rnatuvchi qurilma nomi
+3
+
+221. Domen turlari qaysi qatorda to’g’ri ko’rsatilgan?
+Statistik
+Matematik
+Tematik va Geografik
+Finansoviy
+3
+
+222. Dunyoning ixtiyoriy davlatidagi kompyuterlarni o’zida birlashtirish imkoniga ega bo’lgan tarmoq nima deb ataladi?
+Lokal tarmoq
+Mintaqaviy tarmoq
+Global tarmoq
+To’g’ri javob yo’q
+3
+
+223. Jadvalning eng kichik bo’lagining nomi - ...
+Katakcha
+Formula
+Yacheyka
+Kitob
+3
+
+224. Jo’natilgan xatlar qaysi papkada saqlanadi?
+<Udaleniye>
+<Vxodyashiye>
+<Korzina>
+<Otpravleniye>
+4
+
+225. Iyearxik ma’lumotlar ombori qanday ko’rinishda bo’ladi.
+formylalardan tashkil topgan bo’ladi..
+A vaS javoblar to’g’ri
+Daraxtsimon, matnlardan tashkil topgan.
+sxema ko’rinishda
+3
+
+226. IMYA? – Microsoft Excelda nimani bildiradi?
+Formulada nolga bo’lish sodir etilgan
+Operatorlar matematik xato bergan
+Formulada ishlatilgan nomni tushunmadi
+Formulada yo’q yacheykaga ssilka berilgan
+3
+
+227. Internet qaysi tarmoq turiga kiradi?
+Global
+Lokal
+Mintaqaviy
+Mintaqaviy-global
+1
+
+228. Internet tarmog’iga ajratilgan liniya orqali ulanish usulini ko’rsating:
+WiFi
+Dial-up
+WiMAX
+ADSL
+4
+
+229. Internet tarmog’iga oddiy modem yordamida, telefon liniyasi orqali telefon raqamini terish yo’li bilan ulanish usulini ko’rsating:
+ADSL
+Dial-up
+WiFi
+WiMAX
+2
+
+230. Internet tarmog’ida real vaqtda axborotlar (xabarlar) almashish xizmati qanday ataladi?
+Elektron pochta
+Chat
+Forum
+Proksi
+2
+
+231. Internetda WEB-Sahifani kurish uchun qaysi dastur kerak bo’ladi?
+Matn muharriri
+Grafik muharriri
+Elektron jadval
+Brauzer
+4
+
+232. Internetda qaysi protokol asosiy hisoblanadi?
+HTTP
+TCP/IP
+HTML
+WWW
+2
+
+233. Informatsion tizimning asosiy maqsadi?
+Kompyuterlar, kompyuter tarmoqlari, odamlar
+Ma’lumotlarni qayta ishlash
+Ma’lumotlarni yaratish, yigish, qayta ishlash va masofaga uzatish
+Maxsulot ishlab chiqarish
+3
+
+234. Qaysi dastur bmp kengaytmali fayl tashkil qiladi?
+Excel
+Word
+Access
+Paint
+4
+
+235. Qaysi ilova Web-Sahifalar yaratishga maxsus mo’ljallangan
+Pront Page
+Excel
+Word
+Access
+1
+
+236. Qaysi qator dagi mintaqaviy bog’lanish turiga kiradi?
+10 m gacha masofada joylashgan kompyuterlarni bog’lash
+1000km va undan ortiq masofada joylashgan kompyuterlarni bog’lash
+1500 km va undan ortiq masofada joylashgan kompyuterlarni bog’lash
+10 km va undan ortiq masofada joylashgan kompyuterlarni bog’lash
+4
+
+237. Qaysi programma antivirus programmasi emas?
+AVP
+Norton Antivirus
+Defrag
+Dr Web
+3
+
+238. Qaysi sanoq sistemasi kompyuterning arifmetik asosini tashkil etadi
+16 lik sanoq sistemasi
+8 lik sanoq sistemasi
+3 lik sanoq sistemasi
+2 lik sanoq sistemasi
+4
+
+239. Qaysi tugmalar birikmasi hujjat matnidagi so’z yoki so’z birikmasini qidirish buyrug’i?
+Ctrl-A
+Ctrl+V
+Ctrl+F
+(Ctrl-Y)
+3
+
+240. Qaysi tugmachalarni baravar bosganda kompyuter qayta ishga tushadi?
+Ctrl+R
+Ctrl+Del
+Ctrl+Alt
+Ctrl+Alt+Del
+4
+
+241. Qattiq disk bu-
+grafik ma’lumotlarni kiritish qurilmasi
+alfavit-raqamli ma’lumotlarni chiqarish qurilmasi
+istalgan formadagi ma’lumotlarni saqlash qurilmasi
+ma’lumotlarni lazer disklarda saqlash qurilmasi
+3
+
+242. Kelgan xatlar qaysi papkada saqlanadi?
+<Otpravleniye>
+<Vxodyashiye>
+<Udaleniye>
+<Chernoviki>
+2
+
+243. Qaysi qurilma bir vaqtda kirituvchi-chiqaruvchi bo’ladi.
+Displey
+Disk yurituvchi
+Printer
+Klaviatura
+2
+
+244. Qaysi ob’yekt foydalanuvchining operasion tizim bilan muloqotini ta’minlab beruvchi asosiy interfeys xisoblanadi?
+Boshqaruv paneli
+Topshiriqlar paneli
+Ish stoli
+Moy kompyuter ob’yekti
+3
+
+245. Qaysi tugmalar birikmasi yordamida almashish buferiga ob’yektlarning nusxasi olinadi?
+Ctrl+V
+Ctrl+X
+Alt+C
+Ctrl+C
+4
+
+246. Qaysi tugmalar birikmasi yordamida ob’yektlarning nusxasi almashish buferidan tanlangan papkaga qo’yiladi?
+Ctrl+V
+Ctrl+C
+Ctrl+X
+Alt+C
+1
+
+247. Qanday amal yordamida biror fayl yoki papkani savatga (korzinaga) jo’natmasdan butunlay o’chirish mumkin?
+Delete
+Shift+Delete
+Backspace
+Ctrl+Delete
+2
+
+248. Qanday qurilmalar foydalanuvchi tomonidan axborotlarni kompyuterga kirituvchi asosiy qurilmalar hisoblanadi?
+Tizim bloki va klaviatura
+Klaviatura va sichqon
+Monitor (displey) va qattiq disk
+Sichqon va elektr manbaa simi
+2
+
+249. Qattiq disk bu?
+Mikroprosessor
+Kompyuterning bosh xotirasi
+RW diski
+MK diski
+2
+
+250. Klaviatura: "Home" klavishasi funksiyasi:
+Almashtirish va quyish holatlariga o’tish
+Kursorni satr oxiriga keltirish
+Kursorni bet oxiriga keltirish
+Kursorni qator boshiga keltirish
+4
+
+251. Klaviatura: Klaviaturaning sonli qismi sonli rejimda ishlaydi, qachonki:
+Caps Lock lampasi yoniq holatda
+Num Lock lampasi yoniq holatda
+Caps Lock lampasi uchik holatda
+Scroll Lock lampasi yoniq holatda
+2
+
+252. Klaviatura: Matnni katta harflarda yozish uchun:
+Num Lock klavishasi bosiladi Num Lock lampasi yoniq holatda
+Scroll Lock klavishasi bosiladi va Scroll Lock lampasi yoniq holatda
+Caps Lock klavishasi bosiladi va Caps Lock lampasi uchik holatda
+Caps Lock klavishasi bosiladi va Caps Lock lampasi yoniq holatda
+4
+
+253. Klaviatura: Mattni mayda shriftlar bilan teriladi, qachonki:
+Caps Lock lampasi uchik holatda
+Caps Lock lampasi yoniq holatda
+Num Lock lampasi yoniq holatda
+Num Lock lampasi uchik holatda
+1
+
+254. Klaviaturaning qaysi tugmasi yordamida ob’yektlarni o’chirish mumkin?
+Delete
+Backspace
+F8
+Enter
+1
+
+255. Kompyuter virusi bu -?
+Kompyuter kasalligi
+To’g’ri javob yo’q
+O’lchami katta bo’lmagan maxsus yozilgan dastur
+Mikrob
+3
+
+256. Kompyuter virusi nima?
+Mikrob
+Zararli ma’lumot tashuvchi sayt
+Maxsus yozilgan dastur
+Matnli fayl
+3
+
+257. Kompyuter viruslari va zarar yetkazuvchi dasturlarni topish hamda zarar yetkazilgan fayllarni tiklovchi, fayl va dasturlarni profilaktika qiluvchi dastur qanday nomlanadi?
+To’siqlovchi
+Tarmoqlararo ekran
+Nazoratchi
+Antivirus
+4
+
+258. Kompyuter viruslari xavf darajasiga ko’ra qanday turlarga bo’linadi?
+rezidentli va norezidentli
+parazitli, repliqatorli, ko’rinmas, Troyan usulidagi
+tarmoqli, faylli, yo’qlanuvchi
+xavfsiz, xavfli va o’ta xavfli
+4
+
+259. Kompyuter yoki dasturni ish qobiliyatini tekshirish.
+Testlash
+Ifodalash
+To’g’ri javob yo’q
+Utayo’qlani sh
+1
+
+260. Kompyuter klaviaturasi - bu?
+Grafik ma’lumotlarni kiritish qurilmasi
+Alfavit-raqamli va grafik ma’lumotlarni chiqarish qurilmasi
+Alfavit-raqamli va grafik ma’lumotlarni chiqarish qurilmasi
+Alfavit-raqamli ma’lumotlarni kiritish qurilmasi
+4
+
+261. Kompyuter qurilmalariga xizmat ko’rsatuvchi darsturlar qanday nomlanadi?
+Drayver
+Yuklovchi
+Translyator
+Arxivator
+1
+
+262. Kompyuter kutish rejimiga o’tganda qanday jarayon sodir bo’ladi?
+Kompyuterning xotirasiga dasturlarning joriy xolati yozib olinadi, ventilyatorlar o’chiriladi va kompyuter elektr manbani tejash rejimiga o’tadi
+Kompyuterning xotirasidagi barcha ma’lumotlar o’chiriladi va kompyuter elektr manbaini tejash rejimiga o’tadi
+Faqatgina kompyuterning monitori (ekran) va ventilyatorlari o’chiriladi
+Barcha javoblar to’g’ri
+1
+
+263. Kompyuter prosessori qanday vazifani bajaradi?
+Asosiy mantiqiy va arifmetik amallarni bajaradi
+Ma’lumotlarning xotiradan olgan joyini tekshiradi
+Operativ xotirani tashkil etish
+Ma’lumotlarni boshqa qurilmaga uzatadi
+1
+
+264. Kompyuter sistemasining qo’shimcha qurilmalari ko’rsatilgan qatorni tanlang.
+Printer, skaner, kuller, ona plata
+Proyektor, kamera, tovush kartasi, modem
+Plotter, proyektor, modem, printer
+Mikroprosessor, operativ xotira, strimmer, tizimli bloki
+3
+
+265. Kompyuter tarmoqlarinig qanday turlari mavjud?
+4 xil, lokal, mintaqaviy, global, milliy tarmoqlar
+2 xil, lokal, mintaqaviy
+3 xil, lokal, mintaqaviy, global tarmoqlar
+2 xil, lokal, global tarmoqlar
+3
+
+266. Kompyuter o’chirilganda hamma ma’lumotlar o’chib ketadi ...
+Yumshoq diskdan
+Qattiq diskdan
+Diskdan
+Tezkor xotiradan
+4
+
+267. Kompyuter xotirasi uchun xarakterli bo’lgan parametrni ko’rsating:
+Ishlov berish tezligi
+Takt chastotasi
+Uzatish tezligi
+Hajm
+4
+
+268. Kompyuterga zarar yetkazuvchi hamda o’z-o’zidan ko’payish xususiyatiga ega bo’lgan kompyuter dasturlari qanday nomlanadi?
+Tizim xatoligi
+Makros
+Kompyuter virusi
+Dastur kodi
+3
+
+269. Kompyuterda virus paydo bo’lganligini qanday aniqlash mumkin?
+Internet orqali xabar keladi
+Fayl ma’lumotlari o’zgaradi, ekranga notanish belgilar chiqadi,
+Aniqlab bo’lmaydi
+Barcha javoblar noto’g’ri
+2
+
+270. Kompyuterlarda ma’lumotlarni saqlovchi asosiy qurilma qanday nomlanadi?
+Qattiq disk
+Prosessor
+Tizim bloki
+Manbaa bloki
+1
+
+271. Kompyuterni telefon tarmog’iga ulovchi qurilmani ko’rsating.
+Strimmer
+To’g’ri javob yo’q
+Modem
+Plotter
+3
+
+272. Kompyuter - bu ...
+Matnlar bilan ishlash, saqlash va chop etish uchun mo’ljallangan elektron qurilma
+Sonlarni qayta ishlash uchun mo’ljallangan elektron qurilma
+Axborotni qayta ishlovchi ko’p funksiyali elektron qurilma
+Grafik chizish uchun mo’ljallangan elektron qurilma
+3
+
+273. Kompyuter asosida qaysi sanoq tizimi yotadi?
+O’nlik
+Sakkizlik
+Ikkilik
+O’ttizikkilik
+3
+
+274. Kompyuter asosiy qurilmalari?
+Monitor, cichqoncha, sistema bloki
+Sichqoncha, monitor, klaviatura, sistemali blok
+Monitor, klaviatura, sistema bloki, cichqoncha
+Venchester, monitor, klaviatura, sichqoncha
+3
+
+275. Kompyuter virusini diskdan yo’qotish uchun nima qilish kerak?
+Virusni yo’qotishning imkoni yo’q
+Papka menyusidagi "pokazat skritiye fayli" (berkitilgan fayllarni ko’rsatish buyrug’i yordamida)
+Maxsus dastur yordamida
+Kompyuterni qayta ishga tushirish kerak
+3
+
+276. Kompyuter viruslari ...
+Odamlar tomonidan kompyuterlar ishiga zarar etkazish maqsadida yoziladi.
+Kompyuterning dastur qismini buzilishi natijasida yuzaga keladi
+Kompyuterning apparat qismini buzilishi natijasida yuzaga keladi
+Noto’g’ri yozilgan dastur maxsulotlarining ishlashi natijasida paydo bo’ladi
+1
+
+277. Kompyuter tarmoqlarining ma’lumotlar uzatish tezligi qanday o’lchanadi?
+bayt/min , kilobit /soat, megabit/soat
+bit/soat , kilobit /soat, megabit/soat
+chastotalarda
+bit/sek , kilobit/sek, megabit/sek
+4
+
+278. Kompyuter arifmetik-mantiqiy qurilmasi bu-
+Modem
+Protsessor
+Plotter
+Materinskaya plata
+2
+
+279. Kompyuter ishlash tezligi nimaga bog’liq?
+Operatsion sistemaga
+Prosessor xajmiga
+Protsessor chastotasiga va tezkor xotiraga
+Sistema blokining kattaligiga
+3
+
+280. Kompyuter klaviaturasi -bu
+Alfavit va raqamli ma’lumotlarni kiritish qurilmasi;
+Grafik ma’lumotlarni kiritish qurilmasi
+Alfavit raqamli ma’lumotlarni chiqarish qurilmasi
+Grafik ma’lumotlarni chiqarish qurilmasi
+1
+
+281. Kompyuter prosessori qanday vazifani bajaradi?
+Asosiy xotirani tashkil kilib, ma’lumotlarni saqlaydi
+Tezkor xotirani tashkil kilib, ma’lumotlarni saqlaydi
+Asosiy mantiqiy va arifmetik amallarni bajaradi
+Ma’lumotlarning xotiradan olgan joyini tekshiradi
+3
+
+282. Quyida berilgan operatorlarning sikl operatorlari qatoriga kiradiganini ko’rsating:
+REPEAT, WHILE
+DATA, READ
+READ, READLN
+LOAD, WRITE
+1
+
+283. Quyidagilardan qaysi biri axborotga misol bo’ladi?
+Vaqt va raqam
+Matn va vaqt
+Matn va belgi
+Belgi
+3
+
+284. Quyida keltirilgan yozuvlarning qaysi biri pochta manzili xisoblanadi?
+@Epson.com
+halikovaci@mail.uz
+www.aci.uz
+www.ict.gov.uz
+2
+
+285. Quyida keltirilgan qaysi qurilmalar kiritish qurilmalari hisoblanadi?
+Tizim bloki
+Klaviatura
+Printer
+Monitor
+2
+
+286. Quyidagi dasturlardan qaysi biri yordamida Web Sahifa tuzish mumkin?
+Chat
+FrontPage Express
+Power Point
+MS Excel
+2
+
+287. Microsoft PowerPoint dasturida joriy slaydni ekranga chiqarish usuli qaysi javobda ko’rsatilgan?
+Slayd-shou – S nachala
+Slayd-shou – S tekushego slayda
+Animatsiya - prosmotr
+Vid - obichniy
+2
+
+288. Ko’p qo’llaniladigan dasturlarning yorliqlari turadigan bo’limning nomi nima?
+Tezkor ishga tushirish paneli
+Rabochiy stol
+Pusk menyusi
+Provodnik
+2
+
+289. Ko’p sonli qabul qiluvchilarga tarqatiladigan, keraksiz elektron xabarlar odatda nima deb ataladi?
+Shovqin
+Spam
+Virus
+To’g’ri javob yo’q
+2
+
+290. Ko’pgina axborotlarni o’zida jamlagan Internet sahifalari yig’indisi qanday nomlanadi?
+Veb sayt
+Veb portal
+Gipermatn
+HTML
+1
+
+291. Ko’pgina kompyuter tarmoqlaridan iborat global kompyuter tarmog’i qanday ataladi?
+Intranet
+Internet
+Mintaqaviy tarmoq
+Ekstranet
+2
+
+292. Lokal tarmoqda katta xajmdagi ma’lumotni o’zida saqlovchi, ma’lum dastur bilan ta’minlangan, asosiy boshqaruvchi kompyuter nima deb ataladi?
+Domen
+Server
+Sistema
+Dastur
+2
+
+293. Ofis dasturlarida mavjud hujjatni boshqa nom bilan saqlash qanday amalga oshiriladi?
+fayl-soxranit
+fayl-soxranit kak
+vid-soxranit
+Vstavka-soxranit
+2
+
+294. Ma’lumotlar bazasini boshqarish tizimi qaysi dastur turiga mansub?
+Dastur tizimlari
+Amaliy dastur ta’minoti
+Tizim dastur ta’minoti
+Barchasi to’g’ri
+2
+
+295. Matn sahifasi o’lchamlari qanday o’rnatiladi?
+Maket—Razmer
+Konstruktor—Granisi stranis
+Format—Granisi i zalivka
+Vid-Nomer stranisi
+1
+
+296. Matn sahifasiga varaq nomeri qanday qo’yiladi?
+Maket—Parametri stranisi
+Konstruktor—Granisi stranis
+Vstavka—nomer stranisi
+Vid-Nomer stranisi
+3
+
+297. Matnli fayl kengaytmasini ko’rsating.
+.bas
+.asm
+.txt
+.sys
+3
+
+298. Modem bu-
+Alfavit-raqamli ma’lumotlarni chiqarish qurilmasi
+Istalgan formada ma’lumotlarni saqlash qurilmasi
+Grafik ma’lumotlarni chiqarish qurilmasi
+Kompyuterni global kompyuter tarmog’iga aloqa vositasi orqali ulash qurilmasi
+4
+
+299. Modem qaysi texnologiyaga kerakli texnik qurilma?
+Ma’lumotlar bazasi texnologiyasi
+Ofis texnologiyasi
+Axborot texnologiyasi
+Telekommunikasiya texnologiyasi
+4
+
+300. Microsoft Excel dasturida ish kitobini ochish mumkin bo’lgan to’g’ri variantni ko’rsating:
+"Fayl\\Otkrit"
+Fayl\\Otkrit kak
+Format\\Zagruzit
+Pravka\\Zagruzit
+1
+
+301. Modem nima?
+Analogli signallarni diskret signallarga o’tkazib beruvchi va aksincha amal bajaruvchi texnik qurilma
+Pochta dasturi
+Tarmoq protokoli
+Elektron pochta
+1
+
+302. “ETOT KOMPYUTER” yorligining vazifasi nima?
+Disklar bilan ishlash, disklarni tanlash, operativ xotira haqida ma’lumot olish va x.k.
+Disklar bilan ishlash, disklarni tanlash, o’chirilgan fayllarni tiklash va x.k.
+O’chirilgan fayllarni vaqtincha saqlash
+Operativ xotira haqida ma’lumot olish va x.k.
+1
+
+303. Multimedia asosida global gipermatn axborot tizimi nima deb ataladi?
+World Wide Web(WWW)
+Elektron manzil
+Html
+Http
+1
+
+304. Nomi, kengaytmasi va xajmiga ega bo’lgan u yoki bu turdagi axborotlarni o’zida jamlagan ob’yekt qanday nomlanadi?
+Yorliq
+Papka
+Disk
+Fayl
+4
+
+305. Excel dasturida ustunlar soni qancha?
+1048576
+16384
+1024
+256
+2
+
+306. Excel dasturida oxirgi ustun nomi nima?
+ZZZ
+AZ
+XFD
+Z
+3
+
+307. Excel dasturida A2:D10 diapazonida nechta yacheyka mavjud?
+40
+8
+28
+36
+4
+
+308. Excel dasturida C2:O2 diapazonida joylashgan “5”lar sonini hisoblash usuli qaysi qatorda to’g’ri ko’rsatilgan?
+=SCHYOTESLI(C2:O2; “=5”)
+=SCHYOTESLI(C2:O2)=5
+=SCHYOT(C2:O2; “=5”)
+=SUMMESLI(C2:O2;5)
+1
+
+309. Excel dasturida qatorlar soni qancha?
+16384
+1048576
+1024
+256
+2
+
+310. Qaysi qatorda statistik funksiyalar ko’rsatilgan?
+SUMM, SUMMESLI, ESLI, SIN
+ESLI, ILI, TEKST, MIN
+MIN, MAKS, SRZNACH, SCHYOT
+COS, SIN, LN, ABS
+3
+
+311. MS Access dasturi nima uchun mo'ljallangan?
+Matn yozish
+Grafik chizish
+Internetda ishlash
+Ma’lumotlar bazasi yaratish va boshqarish
+4
+
+312. MS Access dasturida quyidagilardan qaysi biri asosiy obyekt hisoblanadi?
+Forma
+Slayd
+Grafika
+Jadval va diagramma
+1
+
+313. MS Access dasturida Form obyektining vazifasi nima?
+Ma’lumotlarni tahlil qilish
+Ma’lumotlarni qulay kiritish va ko'rish
+Jadval chizish
+Jadvalni chop etish
+2
+
+314. MS Access dasturida Report obyektining vazifasi nima?
+So‘rov yuborish
+Jadval yaratish
+Hisobotlarni chiqarish
+Ma’lumotni o'chirish
+3
+
+315. MS Access dasturida forma qanday ishlatiladi?
+So‘ rov yaratish uchun
+Jadvalni ? ‘ chiris h uchun
+Hisobot chop etish uchun
+Ma’lumotni tahrirlash va ko‘rsatish uchun
+4
+
+316. MS Accessda so‘rovlar qaysi tilda yoziladi?
+SQL
+CSS
+HTML
+XML
+1
+
+317. MS Access dasturida qanday obyektlar mavjud?
+Form, Query, Sheet, Chart
+Table, Form, Query, Report
+Table, Slide, Animation, Video
+Document, Layout, Filter, Code
+2
+
+318. Quyidagilardan qaysi biri qidiruv tizimi emas?
+www.yahoo.com
+www.google.com
+www.ok.ru
+www.yandex.ru
+3
+
+319. "Axborot" tushunchasiga berilgan ta’rifni ko’rsating:
+Identifikasiyalash mumkin bo’lgan, rekvizitlari ko’rsatilgan va axborot tashuvchi qurilmalarga joylashtirilgan istalgan ma’lumotlar.
+Istalgan manbalardan keladigan ma’lumotlardan foydalanish, ishlov berish va yaratish bilan bogliq bo’lgan subyektlarning faoliyat sohasi.
+Manbalari va taqdim etilish shaklidan qat’iy nazar shaxslar, predmetlar, faktlar, voqealar, xodisalar va jarayonlar to’g’risidagi ma’lumotlar
+Cheklanmagan shaxslar doirasiga mo’ljallangan bosma, audio va boshqa xabar va materiallar.
+3
+
+320. SPAM nima?
+Maqbul bo’lmagan xatlar.
+Axborotlarni so’ralmagan xollarda anonim tarzda tarqatilishi.
+Reklamalarni so’ralmagan xollarda tarqatilishi.
+Barcha javoblar to’g’ri.
+4
+
+321. Excel dasturi nima uchun mo’ljallangan?
+Jadvalli ma’lumotlarni qayta ishlaydigan dastur
+Foto tasvirlarni qayta ishlaydigan dastur
+Foto tasvirlarni qayta ishlaydigan dastur
+Matnli ma’lumotlarni qayta ishlaydigan dastur
+1
+
+322. .jpg kengaytmali fayl qanday axborotni saqlaydi?
+Faqat matnli
+Rasmlarni
+Jadvallarni
+Vidiofilmlarni
+2
+
+323. 1 Gbayt necha Mbaytga teng.
+1000
+2000
+1024
+512
+3
+
+324. 10 km va undan ortiq masofada joylashgan kompyuterlarni bog’lash qaysi bog’lanish turiga kiradi?
+Global
+Lokal
+Barchasi to’g’ri
+Mintaqaviy
+4
+
+325. 1024 bayt necha kbaytga teng?
+1
+4
+3
+2
+1
+
+326. 16 bit necha baytga teng,
+2
+3
+4
+5
+1
+
+327. WINDOWS operatsion tizimida klaviaturaning qaysi tugmalarini bir vaqtning o‘zida bosish orqali fayllardan nusxa ko‘chirish mumkin?
+Ctrl+V
+Ctrl+C
+Ctrl+Alt+Delete
+Shift+Enter
+2
+
+328. 2 bayt necha bitga teng?
+12
+24
+16
+8
+3
+
+329. 2 Gbayt necha Mbaytga teng.
+1000
+1024
+2000
+2048
+4
+
+330. 2 Kbayt necha bayt
+2048
+1000
+1024
+8
+1
+
+331. 24 bit necha baytga teng?
+2
+4
+6
+3
+4
+
+332. 3 bayt necha bitga teng?.
+12
+24
+16
+21
+2
+
+333. 32 bit necha baytga teng?
+6
+4
+3
+8
+2
+
+334. 4 bayt necha bitga teng?
+10
+16
+24
+32
+4
+
+335. 4 Gbayt necha Mbaytga teng?
+4000
+4096
+1024
+512
+2
+
+336. 40 bit necha baytga teng?
+3
+4
+8
+5
+4
+
+337. 48 bit necha baytga teng?
+3
+4
+6
+5
+3
+
+338. 5 bayt necha bitga teng?
+40
+20
+16
+48
+1
+
+339. Ctrl-P tugmalar birikmasi nimani anglatadi?
+Amallarni qaytarish
+Belgilangan qismlarni o’chirish
+Nusxa olish
+Faylni chop etish
+4
+
+340. Ctrl-X tugmalar birikmasi nimani anglatadi?
+Belgilangan qismni nusxa olish
+Belgilangan qismni o’chirish
+Belgilangan qismni qirqib olish
+Chop etish
+3
+
+341. Excel da darajaga ko’tarish operasiyasi belgisini ko’rsating?.
+^
+.
+v
+To’g’ri javob yo’q
+1
+
+342. Excelda sonlarni o’rtacha qiymati qaysi funksiya orqali hisoblanadi?
+SUMMESLI
+SCHYOTYESLI
+SRZNACH
+SRZANACHA
+3
+
+343. Excel dan chiqishda qaysi tugmachalar qatnashadi?
+Alt+F2
+Alt+F3
+Alt+F4
+Alt+F1
+3
+
+344. Page Down klavishasi qanday ishni bajaradi?
+Kursorni satr oxiriga o‘tkazish uchun ishlatiladi
+Kursorni bir sahifa pastga o‘tkazish uchun ishlatiladi
+Kursorni satr boshiga o‘tkazish uchun ishlatiladi
+Kursorni bir sahifa yuqoriga o‘tkazish uchun ishlatiladi
+2
+
+345. Fayl deb nimaga aytiladi?
+Katalogga
+Kengaytmaga
+Matnga
+Nomlangan sohaga
+4
+
+346. Excel-dasturida aktiv yacheyka nomi avtomatik ravishda qaysi qator da namoyon bo’ladi
+Menyular qator ida
+Uskunalar qator ida
+Formulalar qator ining chap tomonida
+Ishchi maydonda
+3
+
+347. Home klavishasi qanday ishni bajaradi?
+Kursorni satr oxiriga o‘tkazish uchun ishlatiladi
+Kursorni bir sahifa yuqoriga o‘tkazish uchun ishlatiladi
+Kursorni satr boshiga o‘tkazish uchun ishlatiladi
+Kursorni bir sahifa pastga o‘tkazish uchun ishlatiladi
+3
+
+348. Multimediya nima?
+Tugmali harakatlanuvchi maxsus dastadan iborat qurilma, asosan faqat o‘yin yoki mashq bajaruvchi dasturlarni boshqarishda qo‘llaniladi.
+Vinchesterdagi eng zarur axborotlarni buzmasdan asrash uchun, uning nusxasini ko‘chirib zaxirada saqlash uchun xizmat qiladigan qurilma
+Matn, tovushli ma’lumotlarni, tabiiy va grafik tasvirlarni birlashtiruvchi axborot texnologiyasi
+Chizmalarni qog‘ozga chiqarish uchun mo‘ljallangan, qog‘ozda tasvirlanadigan chizmalarni tushlangan pero bilan hosil qiladi. Odatda katta hajmdagi qog‘ozlarga chiqaradi.
+3
+
+349. Tab klavishasi qanday ishni bajaradi?
+Kursorni bir necha pozisiya o‘ngga siljitish uchun ishlatiladi.
+Belgining o‘rniga yozish yoki siljitib yozish rejimlarini o‘rnatish yoki olib tashlash uchun ishlatiladi.
+Kursodan o‘ng tomondagi belgini o‘chirish uchun ishlatiladi
+Kursorni bir sahifa pastga o‘tkazish uchun ishlatiladi
+1

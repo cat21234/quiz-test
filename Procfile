@@ -1,0 +1,1 @@
+worker: python hammafan1_mysql.py

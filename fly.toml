@@ -1,0 +1,20 @@
+# fly.toml - Fly.io konfiguratsiya fayli
+# "hammafan-bot" o'rniga o'z app nomingizni yozing
+
+app = "hammafan-bot"
+primary_region = "ams"   # Yaqin region: ams (Amsterdam) yoki fra (Frankfurt)
+
+[build]
+  dockerfile = "Dockerfile"
+
+# Bot polling ishlatadi, HTTP server kerak emas
+# Shuning uchun [[services]] bo'limi yo'q
+
+[env]
+  # Maxfiy bo'lmagan o'zgaruvchilar shu yerda (ixtiyoriy)
+  # Maxfiy ma'lumotlar (token, parol) fly secrets orqali kiritiladi
+
+[[vm]]
+  memory = "256mb"
+  cpu_kind = "shared"
+  cpus = 1

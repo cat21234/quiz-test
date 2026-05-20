@@ -1,0 +1,4186 @@
+1. Odamning bajarayotgan ishini o'lchashda qo'llaniladigan asbob
+ergometr
+Ampermetr
+Voltmeter
+Tanometr
+1
+
+2. Bo'g'imlar erkinlik darajalari soni ko'pi bilan
+3 ta
+2 ta
+1 ta
+5 ta
+1
+
+3. Bitta erkinlik darajasiga qaysi bo'g'in ega:
+yelka-tirsak
+kaft-bilak
+chanoq-son
+kurak-yelka
+1
+
+4. Ikkita erkinlik darajasiga quyidagi bo'g'in ega.
+kaft-bilak
+yelka-tirsak
+boldir-tovon, kurak-yelka
+tizza-son
+1
+
+5. Muskullarning izotonik qisqarishi ularning........
+uzunligini kamayishi
+uzunligining o'zgarmay qolishi
+uzunligining ortishi
+uzilishi
+1
+
+6. Muskullarning izometrik qisqarishi ularning.......
+uzunligini o'zgarmay qolishi
+uzunligini kamayishi
+uzunligini ortishi
+Uzilishi
+1
+
+7. Richaglarning qanday turlarini bilasiz?
+kuch richagi, tezlik richagi
+tezlanish richagi
+massa richagi
+quvvat richagi
+1
+
+8. Kuch richagida -
+kuchdan yutiladi
+tezlanish saqlanadi
+kuchishdan yutiladi
+kuchdan yutqaziladi
+1
+
+9. Tezlik richagida-
+ko`chishdan yutiladi, kuchdan yutqaziladi
+kuchishdan yutqaziladi
+kuchdan yutiladi
+kuchishdan yutqaziladi
+1
+
+10. Tezlik richagining misolini ko`rsating:
+pastki jag
+kurak-yelka
+oyoq barmoqlari uchida turilganda
+bosh suyagi
+1
+
+11. Odam organizmida bitta erkinlik darajasiga qaysi bug'im ega?
+yelka-tirsak
+bosh suyagi
+chanoq-son
+kurak-yelka
+1
+
+12. Odam organizmida ikkita erkinlik darajasiga qaysi bo`g'im ega?
+bilak-kaft
+oyoq panjasi
+chanoq-son
+qo`l panjasi
+1
+
+13. Uchta erkinlik darajasiga qaysi bo`g'im ega?
+chanoq-son, kurak-yelka
+oyoq panjasi
+qul panjasi
+bilak-kaft
+1
+
+14. Muskul ishining qanday turlarini bilasiz?
+izometrik
+Izobarik
+Izotermik
+Izoxorik
+1
+
+15. Muskul izometrik qisqarganda nima sodir bo'ladi?
+muskul uzunligi o`zgarmaydi
+muskul uzunligi ortadi
+muskul uzunligi kamayadi
+ish bajariladi
+1
+
+16. Muskul ishini o`lchash usuli va apparati qanday nomlanadi?
+ergometriya
+tanometriya
+audiometriya
+audiometr
+1
+
+17. Deformasiya bu, jism o'lchamlari va hajmining o'zgarishi bo'lib, u quyidagi ta'sir natijasida hosil bo'ladi.
+kuch
+egilish
+bosim
+temperature
+1
+
+18. Mexanik kuchlanish deb, perpendikulyar ravishda jismning ko'ndalang kesimi birlik yuzasiga ta'sir qiluvchi ... aytiladi.
+kuchga
+bosimga
+nisbiy deformasiyaga
+elastiklik moduliga
+1
+
+19. Elastiklik chegarasi nima?
+elastik xususiyatni saqlab qolishdagi eng katta kuchlanish
+eng katta deformasiyalovchi kuch
+eng katta deformasiyalovchi kuchlanish
+buzilish holatidagi ta'sir etuvchi kuch
+1
+
+20. Mustahkamlik chegarasi bu:
+buzilish nuqtasiga to'g'ri keladigan kuchlanish
+buzilish nuqtasiga to'g'ri keladigan kuch
+jismni buzilishga olib keladigan kuch
+jismni buzilishiga sabab bo'ladigan kuchlanish
+1
+
+21. Agar kuch ta'siri to'xtagandan so'ng qattiq jismda qoldiq deformasiya bo'lmasa, u ... deyiladi.
+elastik deformasiya
+plastik deformasiya
+yopishqoqlik
+oquvchanlik
+1
+
+22. Ergometriya-bu........
+muskul ishining xarakteristikalarini o'lchash va qayd qilish
+ish xarakteristikalarini o'lchash va qayd qilish
+yugurishdagi ishni o'lchash
+har xil muskul guruhlarining harakatini yozib olish
+1
+
+23. Elastik jismlarda nisbiy deformasiya
+mexanik kuchlanishga to'g'ri proporsional
+mexanik kuchlanishga bog'liq emas
+kuchning ta'sir etish vaqtiga bog'liq
+yopishqoqlik koeffisiyentiga bog'liq
+1
+
+24. Qattiq jismlar quyidagi mexanik xossalarga ega:
+elastiklik, plastiklik, mo'rtlik
+faqat elastiklik
+elastiklik va mo'rtlik
+elastiklik va plastiklik
+1
+
+25. Yung modulining birligini ko'rsating:
+N/m2
+Puaz
+N*m
+N/m
+1
+
+26. Jism uzunligini ikki marta uzaytirish uchun zarur kuchlanishga son jihatdan teng kattalik......
+yung moduli
+kuch
+nisbiy deformasiya
+mustahkamlik chegarasi
+1
+
+27. Nisbiy deformasiyaning o'lchov birligi:
+o'lchovsiz kattalik
+metr
+Pa
+N/m
+1
+
+28. Bir marta to'liq tebranish uchun ketgan vaqtga miqdor jihatdan teng kattalik......
+tebranish davri
+tebranish chastotasi
+to'lqin uzunligi
+amplituda
+1
+
+29. Vaqt birligidagi tebranishlar soniga teng bo'lgan kattalik:
+tebranish chastotasi
+tebranish davri
+to'lqin uzunligi
+fazalar farqi
+1
+
+30. Tovush qanday to'lqin:
+bo'ylama
+ko'ndalang
+garmonik
+yuguruvchi
+1
+
+31. (⍴*ʋ) kupaytma nima deyiladi:
+akustik impedans
+tovush tezligi
+tovush kuchi
+tovush bosimi
+1
+
+32. Garmonik tebranma harakatda siljish quyidagicha o'zgaradi.............
+sin va cos qonuni bo'yicha
+eksponensial
+har-xil
+bir xil davrda
+1
+
+33. Tovush intensivligi yoki tovush kuchi tovush to'lqini bosimining...........
+kvadratiga to'g'ri proporsional
+o'zgarishiga teskari proporsional
+kubiga proporsional
+kvadratiga teskari proporsional
+1
+
+34. Temperatura oshishi bilan tovush tezligi......
+ortadi
+kamayadi
+o'zgarmaydi
+eksponensial ko'rinishda ortadi
+1
+
+35. Qanday to'lqinlar havoda kamroq yutiladi?
+infratovush
+ultratovush
+20 kHz li tovushlar
+200 Hz li tovushlar
+1
+
+36. Quyidagi to'lqinlarning qaysi biri havoda kuchliroq yutiladi?
+ultratovush
+Infratovush
+20 kHz li tovushlar
+200 Hz li tovushlar
+1
+
+37. Ultratovush bu-chastotasi quyidagiga teng bo'lgan bo'ylama mexanik to'lqindir..........
+20 kHz dan katta
+20 kHz dan kichik
+20 Hz dan kichik
+16 Hz dan 20 kHz gacha
+1
+
+38. Infratovush bu-chastotasi quyidagiga teng bo'lgan mexanik bo'ylama to'lqindir........
+16 Hz dan kichik
+20 Hz dan katta
+20 kHz dan katta
+16 Hz dan 20 kHz gacha
+1
+
+39. Tebranish chastotasi 16 Hz bo'lsa, 1 s dagi tebranishlar sonini aniqlang?
+16 ta
+1 ta
+160 ta
+2 ta
+1
+
+40. Tebranish shakliga ko'ra to'lqinlar quyidagicha bo'ladi:
+bo'ylama, ko'ndalang
+elastik, plastik
+elastik
+plastik
+1
+
+41. Tembr-bu eshitish sezgisining sifat xarakteristikasi bo'lib, asosan tovushning quyidagi sifati bilan xarakterlanadi...........
+garmonik spektri
+davriy tebranish
+yuqori garmonikasi
+past garmonikasi
+1
+
+42. Veber-Fexnerning psixofizikaviy qonuni:
+E = klg (I/I0)
+E=kln(I0/I)
+E=ln(I0/I)
+E=log(I/I0)
+1
+
+43. Tovush balandligi bu eshitishni.............
+sezish darajasi
+adaptasiyasi
+qo'zg'atish darajasi
+diapozoni
+1
+
+44. Bel bu shunday kattalikki, bunda har bir oldingi tovush intensivligi darajasi, undan keyingi intensivlik darajasidan...........
+10 marta kattta
+200 marta katta
+1 marta katta
+100 marta katta
+1
+
+45. Tovush to'lqini - bu zarralarning bo'ylama tebranishlarini elastik muhitda quyidagi chastota bilan tebranishidir.
+16 Hz dan 20 kHz gacha
+20 kHz dan katta
+16 Hz dan kichik
+16 Hz dan katta
+1
+
+46. Yumshoq to'qimalarda tovushning tarqalish tezligi nimaga teng......
+1500 m/s
+0, 3-0, 5 m/s
+340 m/s
+2000 m/s
+1
+
+47. Tovush intensivligi darajasining o'lchov birligi.......
+Bel
+Hz
+J/m
+Vt
+1
+
+48. Eshitish o'tkirligini aniqlash usuli......
+audiometriya
+perkussiya
+auskulttasiya
+fonokardiografiya
+1
+
+49. Auskultasiya - bu ... hosil bo'lgan tovushlarni eshitish.
+a'zolarda
+Yurakda
+o'pkada
+o'pkada va ichakda
+1
+
+50. Ichki a'zolar holatini va topografiyasini qanday tekshirish usuli bilan aniqlanadi?
+perkussiya
+reografiya
+fonokardiografiya
+audiometriya
+1
+
+51. Quyidagi chastotalar diapazonining qaysi biri infratovushga mos keladi?
+0-16 Hz
+16-20000 Hz
+20-200 kHz
+30-300 MHz
+1
+
+52. Infratovush muhitda kam yutiladi va havoda................
+katta masofaga tarqaladi
+kichik masofaga tarqaladi
+bir necha metrga tarqaladi
+bir necha santimetrga tarqaladi
+1
+
+53. Vestibulyar apparat odamning quyidagi qobiliyatini ta'minlaydi......
+fazodagi oriyentasiyasini
+eshitish
+ko'rish
+ta'm bilish
+1
+
+54. Odam tanasida vestibulyar apparat qaysi a'zoda joylashgan:
+ichki quloqda
+o'rta quloqda
+tashqi quloqda
+miyachada
+1
+
+55. Odam qulog'ining akustik rezonans chastotasi nechaga teng?
+1 kHz
+3 Hz
+30 Hz
+20 Hz
+1
+
+56. Tovush intensivligining o'lchov birligini ko'rsating?
+Vt/m2
+Vt*m2
+J/m2
+J*m
+1
+
+57. Audiometriya - ................. aniqlash usulidir.
+eshitish o'tkirligini
+tovush tembrini
+tovush chastotasini
+tovush intensivligini
+1
+
+58. Agar tovush manbasi qo'zg'almas kuzatuvchidan uzoqlashsa, qabul qilinayotgan signal qanday bo'ladi?
+chastotasi kamayadi
+yuqoriroq chastotali
+past amplitudali
+yuqori amplitudali
+1
+
+59. Eshitish a'zosining qaysi qismi bolg'achani o'z ichiga oladi?
+o'rta quloq
+tashqi quloq
+ichki quloq
+chig'anoq
+1
+
+60. Quloqning qaysi qismi sandonchani o'z ichiga oladi?
+o'rta quloq
+tashqi quloq
+ichki quloq
+quloq suprasi
+1
+
+61. Quloqning qaysi qismi uzangini o'z ichiga oladi?
+o'rta quloq
+tashqi quloq
+ichki quloq
+quloq suprasi
+1
+
+62. Quloqning qaysi qismi tolali hujayralarni o'z ichiga oladi?
+ichki quloq
+o'rta quloq
+tashqi quloq
+quloq suprasi
+1
+
+63. Eshituv sezgisi bo'sag'asi intensivligi (Vt/m2 da) (1kHz uchun)nechaga teng:
+10-12
+10
+1
+100
+1
+
+64. Og'riq sezish bo'sag'asi intensivligi (Vt/m2 da) (1kHz uchun) nechaga teng?
+10
+1
+100
+1000
+1
+
+65. Tibbiyotda Doppler effektidan nimani aniqlash uchun foydalaniladi?
+qon oqimi tezligini
+organlar o'lchamini
+nafas chiqarishdagi havoning hajmini
+nafas olish chastotasini
+1
+
+66. Quyidagi tovush chastotalaridan qaysilarini inson qulog'i qabul qilmaydi?
+105  5Hz
+5^3 Hz
+100 Hz
+1000 Hz
+1
+
+67. Havoning temperaturasi 10 0C ga oshsa, tovush tezligi qanday o'zgaradi?
+0,5 m/s ga ortadi
+0,5 m/s ga kamayadi
+o'zgarmaydi
+0,5 sm/s ga ortadi
+1
+
+68. Tovush tembri nima bilan xarakterlanadi?
+garmonik spektr
+intensivlik
+balandlik
+qattiqlik
+1
+
+69. Tovush qattiqligini aniqlash formulasini to'ldiring: E=klg(...)
+I/Io
+Io^2
+Io
+I
+1
+
+70. Eshitish sezgisi darajasi nima bilan xarakterlanadi?
+qattiqlik
+tembr
+Balandlik
+oberton
+1
+
+71. Muhitning akustik qarshiligi deb, tovush tezligini (...) ko'paytmasiga aytiladi.
+muhit zichligiga
+chastotaga
+tovush bosimiga
+intensivlikka
+1
+
+72. Qattiqlik darajasi shkalasini yaratish asosida qaysi qonun yotadi?
+Veber-Fexner
+Nyuton
+Mozli
+Kirxgoff
+1
+
+73. Tovush qattiqligi..............
+tovush intensivligi darajasi logarifmiga proporsional
+tovush intensivligi darajasi logarifmiga teskari proporsional
+intensivlikka bog'liq emas
+muxit xossalariga bog'liq
+1
+
+74. Odam eshitish a'zosining tovush qabul qiluvchi qismi..............
+ichki quloq
+quloq suprasi va tovush yo'li
+o'rta quloq
+nog`ora parda
+1
+
+75. A'zolardagi tovushlarni eshitish uchun qullaniladigan asboblarni kursating:
+fonendoskop, stetoskop
+psixrometr
+stalagmometr
+viskozimetr
+1
+
+76. Yopishqoqlik deb, suyuqlik katlamlarining................
+bir-biriga urinma kuch bilan ta'sir etishiga aytiladi
+aralashmasdan oqishiga aytiladi
+aralashib oqishiga aytiladi
+perpendikulyar kuch bilan ta'sir etishiga aytiladi
+1
+
+77. Yopishqoq suyuqlik uchun Nyuton tenglamasida dv/dx nimani bildiradi?
+tezlik gradiyentini
+bosim gradiyentini
+tezlanishni
+qatlamlar tezligini
+1
+
+78. Kapillyar viskozimetr asbobi yordamida nima aniqlanadi?
+suyuqlikning yopishqoqligi
+suyuqlikning oquvchanligi
+suyuqlikning sirt taranglik koeffisiyenti
+yung moduli
+1
+
+79. Agar suyuqlikning yopishqoqligi tezlik gradiyentiga bog'liq bo'lsa, ... suyuqlik deyiladi.
+nonyuton
+nyuton
+ideal
+past molekulali
+1
+
+80. Yopishqoqlik uchun Nyuton tenglamasida proporsionallik koeffisiyenti qanday nomlanadi?
+yopishqoqlik koeffisiyenti
+sirt taranglik koeffisiyenti
+kinematik yopishqoqlik
+tezlik gradiyenti
+1
+
+81. Fizikaviy kattalik gradiyenti nimani xarakterlaydi?
+kattalikning o'zgarish tezligini
+kattalikning o'zgarishini
+kattalikning ortishini
+kattalikning kamayishini
+1
+
+82. Nyuton tenglamasiga asosan ishqalanish kuchi
+tezlik gradiyentiga to'g'ri proporsional
+tezlik gradiyentiga teskari proporsional
+bosim gradiyentiga teskari proporsional
+bosim gradiyentiga to'g'ri proporsional
+1
+
+83. Qachon yopishqoqlik koeffisiyenti son jixatdan ichki ishqalanishga teng bo'ladi?
+dv/dx=1 va S=1
+v/dx=1
+dv/dx=0 va S=0
+dv/dx=F va S=F
+1
+
+84. Tibbiyotda yopishqoqlikni aniqlash uchun ishlatiladigan asbob
+viskozimetr
+ampermetr
+galvanometer
+kalorimetr
+1
+
+85. Qonning qaysi shakliy elementlari uning yopishqoqligini ta'minlaydi?
+eritrositlar
+leykositlar
+trombositlar
+eritrositlar va leykositlar
+1
+
+86. 1 Pa*s necha puazga teng:
+10
+1
+0, 1
+100
+1
+
+87. Nonyuton suyuqliklar - bu yuqori molekulali, bir jinsli bo'lmagan suyuqliklar bo'lib, ularning yopishqoqligi......
+tezlik gradiyentiga bog'liq
+bosim gradiyentiga bog'liq
+bosim gradiyentiga bog'liq emas
+ishqalanish kuchiga bog'liq
+1
+
+88. Laminar oqimda suyuqlik qatlam-qatlam bo'lib oqadi va qatlamlar.........
+aralashmaydi
+aralashib ketadi
+harakati tezlashadi
+harakati sekinlashadi
+1
+
+89. Suyuqlikning turbulent oqimi uyurmali bo'lib, bunda...........
+shovqin hosil bo'ladi
+suyuqlik tezligi ortadi
+suyuqlik oqimi stasionar bo'ladi
+Reynolds soni nolga teng
+1
+
+90. Reynolds soni uning kritik qiymatidan katta bo'lsa, suyuqlik oqimi......
+turbulent bo'ladi
+laminar bo'ladi
+stasionar bo'ladi
+o'zgarmas bo'ladi
+1
+
+91. Qanday suyuqliklar anomal hisoblanadi?
+nonyuton
+nyuton
+nyuton va nonyuton
+immersion
+1
+
+92. Qonning arteriya bo'ylab normal holdagi oqimi..........
+laminar
+turbulent
+sekinlanuvchan
+uyurmali
+1
+
+93. Eritrositlarning cho'kish reaksiyasi (?OE), qon plazmasining yopishqoqligiga bog'liq bo'lib qonning normadagi yopishqoqligi......
+(4-5)*10-3 Pa*s
+(3-5)*10-2 Pa*s
+(2-3)*10-5 Pa*s
+(6-7) Pa*s
+1
+
+94. Naydan oqayotgan suyuqlik qatlamlari tezligining eng katta qiymati qayerda kuzatiladi?
+nay markazida
+nay uchlarida
+nay devorlari yaqinida
+nay oxirida
+1
+
+95. Suyuqlikning yopishqoqlik koeffisiyenti temperatura ortishi bilan........
+eksponensial kamayadi
+kvadratik kamayadi
+kvadratik ortadi
+eksponensial ortadi
+1
+
+96. Konsentrasiya ortishi bilan moddaning yopishqoqligi........
+ortadi
+eksponensial kamayadi
+logarifmik kamayadi
+o'zgarmaydi
+1
+
+97. Suyuqlikning temperaturasi ortishi bilan uning yopishqoqligini o'zgarishiga sabab?
+molekulalararo kuchlarni o'zgarishi
+bosim gradiyentini o'zgarishi
+suyuqlik tarkibini o'zgarishi
+tezlik gradiyentining o'zgarishi
+1
+
+98. Qonning yopishqoqligi oshishi bilan......
+tomirlarning gidravlik qarshiligi oshadi
+tomirlarning gidravlik qarshiligi kamayadi
+gidravlik qarshilik uzgarmaydi
+suyuqlik qatlamlari orasidagi tezlik gradiyenti oshadi
+1
+
+99. Suyuqlik yopishqoqligi mavjudligiga sabab
+molekulyar qatlamlar orasidagi ishqalanish kuchi
+gidrodinamik bosim mavjudligi
+gidrostatik bosim mavjudligi
+undagi tezlik gradiyenti
+1
+
+100. Yopishqoqlik koeffisiyentining birliklari:
+Pa*s, Pz
+N, dina
+Pa, din/sm2
+erg, sm/s2
+1
+
+101. Gagen-Puazeyl qonuniga ko'ra, naydan oqayotgan suyuqlikning o'rtacha tezligi bosim gradiyentiga to'g'ri proporsional va (...) teskari proporsional.
+yopishqoqlik koeffisiyentiga
+sirt taranglik koeffisiyentiga
+suyuqlikning zichligiga
+gidravlik qarshilikka
+1
+
+102. Viskozimetrning ishlash prinsipi qaysi qonunga asoslangan?
+Puazeyl
+Stoks
+Reynolds
+Nyuton
+1
+
+103. Yopishqoq jismning nisbiy deformasiyasi kuchning ta'sir etish vaqtiga qanday bog'liq:
+to'g'ri proporsional
+teskari proporsional
+kvadratik bog'liq
+eksponensial bog'liq
+1
+
+104. Yopishqoqlik koeffisiyenti son jixatdan ichki ishkalanish kuchiga teng buladi, Qachonki
+dv/dx=1, S=1
+S=5
+S=0
+S=F bulsa
+1
+
+105. Yopishqoq jismlarda nisbiy deformasiya faqat mexanik kuchlanishga, balki...
+kuchni ta'sir etish vaqtiga ham bog'liq
+temperaturaga ham bog'liq
+tezlik gradiyentiga bog'liq
+bosimga xam bog'liq
+1
+
+106. Yopishqoqlik koeffisiyentini SI sistemadagi o'lchov birliklari:
+Pa*s
+N*sm /m^2
+dn*s/sm^2
+N
+1
+
+107. Yopishqoqlik koeffisiyentini SGS sistemadagi o'lchov birliklari:
+puaz
+dn*?/sm^2
+kg/m^3
+g/sm^3
+1
+
+108. Temperatura ortishi bilan yopishqoqlik koeffisiyenti ...
+eksponensial kamayadi
+o'zgarmaydi
+chizikli ortadi
+ortadi
+1
+
+109. Reynolds soni qanday belgilanadi va uning kritik qiymati nechaga teng?
+Re=2300
+Re=32000
+Re=32000
+Re=23000
+1
+
+110. Yopishqoq jismlarda nisbiy deformasiya to'g'ri proporsional:
+mexanik kuchlanishga, kuchni ta'sir etish vaqtiga
+sirt taranglikga
+yopishqoqlik koeffisiyentiga
+massaga
+1
+
+111. Suyak to`qimasi qanday mexanik xarakteristikalarga ega?
+qattiqlik, mustahkamlik
+sirt taranglik
+yopishqoqlik
+oquvchanlik
+1
+
+112. Konsentrasiya ortishi bilan yopishqoqlik koeffisiyenti ortadi,chunki
+molekulalar orasidagi masofa kamayadi, tortishish kuchlari ortadi
+tortishish kuchlari o'zgarmaydi
+molekulalar orasidagi masofa ortadi
+tortishish kuchlari susayadi
+1
+
+113. Yopishqoqlik koeffisiyenti nimaga bog'liq?
+temperaturaga, konsentrasiyaga
+idish devoriga
+truba radiusiga
+sirt tranglik koeffisiyentiga
+1
+
+114. Kinematik yopishqoqlikning o'lchov birligini ko'rsating:
+m^2/c
+Pa*s
+Pa/s
+Pa
+1
+
+115. Perkussiya qanday fizikaviy xodisalarga asoslangan?
+Tovush intensivligining o'zgarishiga
+Tovush bosimiga, suyaklardan qaydishiga
+Tovush tarqalish tezligiga
+Yumshoq to'qimalarda tovush yutilishiga
+1
+
+116. Laminar oqimning o'rtacha tezligi to'g'ri proporsional
+bosim gradiyentiga
+truba uzunligi kvadratiga
+yopishqoqlik koeffisiyentiga
+zichlikka
+1
+
+117. Yopishqoqlik uchun Nyuton tenglamasiga kirmaydigan kattaliklarni ko'rsating:
+massa, bosim
+Yuza
+tezlik gradiyenti
+yopishqoqlik koeffisiyenti
+1
+
+118. Suyuqlikning oqishiga qarshilik:
+laminar oqimda kichik
+tezlikga bog'liq emas
+laminar oqimda kata
+turbulent oqimda kichik
+1
+
+119. Turbulent oqim:
+qo`shimcha energiya sarflash bilan kechadi
+yurakning qo`shimcha ish bajarmaydi
+qo`shimcha energiya sarflash bilan kechmaydi
+yurakning qo`shimcha ish bajarishiga olib kelmaydi
+1
+
+120. Arteriyalarda qonning oqimi:
+normada laminar
+ba'zi kasalliklarda normada
+normada turbulent
+ba'zi kasalliklarda laminar
+1
+
+121. Burun bo`shlig`ida havoning oqishi:
+normada laminar
+ba'zi kasalliklarda konsranta
+normada turbulent
+ba'zi kasalliklarda laminar
+1
+
+122. Qonning tomirlardan oqishi:
+qon xossalariga va qon tomirlari xossalariga bog'liq
+Vaqtga
+qon xossalariga bog'liq emas
+qon tomirlari xossalariga bog'liq emas
+1
+
+123. Qonning qovushqoqligi uning oqish tezligiga bog'liq:
+qovushqoqligi katta bo'lsa oqish tezligi kichik
+qovushqoqligi kichik bo'lsa oqish tezligi kichik
+kichik tezliklarda qovushqqoqik past
+yuqori tezliklarda qovushqoqlik yuqori
+1
+
+124. Qon qovushqoqligi:
+past - venoz kon uchun
+konstanta- venoz kon uchun
+yuqori - kapilyardagi kon uchun
+past - arteriayadagi qon uchun
+1
+
+125. Sirt taranglik koeffisiyentining SGS sistemadagi o'lchov birligi.......
+dn/sm
+N/m
+g/sm3
+Pa*s
+1
+
+126. Sirt taranglik koeffisiyentining SI sistemadagi o'lchov birligi........
+N/m
+dn/sm
+g/sm3
+Pa*s
+1
+
+127. Ingichka naylarda suyuqlik sathini qo'shimcha bosim ta'sirida ko'tarilishi yoki pasayishi ... deyiladi.
+kapillyarlik
+ho'llash
+ho'llamaslik
+diffuziya
+1
+
+128. Ho'llaydigan suyuqlikka kapillyar nay tushirilsa, undagi suyuqlik sathi.........
+ko'tariladi
+pastga tushadi
+o'zgarmaydi
+ko'tarilishi ham, pastga tushishi ham mumkin
+1
+
+129. Ho'llamaydigan suyuqlikka kapillyar nay tushirilsa, undagi suyuqlik sathi
+pastga tushadi
+ko'tariladi
+o'zgarmaydi
+ko'tarilishi ham, pastga tushishi ham mumkin
+1
+
+130. Kapillyarlarda botiq menisk qachon hosil bo'ladi.......
+xo'llashda
+xo'llamaslikda
+to'la xo'llashda
+chegaraviy burchak birga teng bo'lganda
+1
+
+131. Kapillyarda qavariq menisk qachon hosil bo'ladi.....
+xo'llamaslikda
+xo'llashda
+to'la xo'llashda
+chegaraviy burchak kosinusi birga teng bo'lsa
+1
+
+132. Sirt taranglik koeffisiyenti qanday ifodalanadi?
+F/l
+F*l
+F/S
+q/l
+1
+
+133. Sirt taranglik koeffisiyentining ifodasini ko'rsating.
+A/S
+F*l
+F/m
+q/l
+1
+
+134. Laplas formulasiga ko'ra qo'shimcha bosim ... ga bog'liq.
+s va r
+? va r
+s va ?
+F
+1
+
+135. Menisk ostidagi qo'shimcha bosim ... ga to'g'ri proporsional.
+sirt taranglik koeffisiyentiga
+suyuqlik zichligiga
+yopishqoqlik koeffisiyentiga
+tezlik gradiyentiga
+1
+
+136. Menisk ostidagi qo'shimcha bosim formulasini to'ldiring ?r=2*(...)/R:
+s
+d
+v
+r
+1
+
+137. Suyuqlikning sirt taranglik koeffisiyenti temperatura ortishi bilan
+kamayadi
+ortadi
+o'zgarmaydi
+chiziqli ortadi
+1
+
+138. Sirt-aktiv moddalar sirt taranglikni..........
+kamaytiradi
+orttiradi
+o'zgartirmaydi
+hosil qiladi
+1
+
+139. Sirtni ho'llamaydigan suyuqliklar uchun chegaraviy burchak..........
+o'tmas
+o'tkir
+nolga teng
+90 gradus
+1
+
+140. Suyuqlikning sirt taranglik koeffisiyenti bu sirt energiyasini.........
+sirt yuzasiga nisbati
+zichlikka nisbati
+kontur uzunligiga ko'paytmasi
+sirt yuzasiga ko'paytmasi
+1
+
+141. Zichlik nima?
+hajm birligidagi massa
+ichki ishqalanish
+yuza birligiga ta'sir etuvchi kuch
+inertlik o'lchovi
+1
+
+142. Zichlik temperaturaga qanday bog'liq (metallar uchun)?
+teskari proporsional
+to'g'ri proporsional
+temperatura kvadratiga proporsional
+temperatura kvadratiga teskari proporsional
+1
+
+143. Gaz emboliyasi-shunday hodisaki, bunda.......
+mayda qon tomirlarida gaz pufakchalarining tiqilishi
+naydagi suyuqlik oqimini to'xtab qolishi
+bosim pasayishi natijasida tomirlarning yorilishi
+yirik qon tomirlarida qonning to'xtashi natijasida yopishqoqlikning ortishi
+1
+
+144. Qachon suyuqlik kapillyarda kutariladi?
+ho`llashda botiq meniskda
+o'zgarmaydi
+ho`llamaslikda
+qavariq meniskda
+1
+
+145. Qachon suyuqlik kapillyarda pasayadi?
+xo'llamaslikda qavariq meniskda
+o'zgarmaydi
+xo'llashda
+botiq meniskda
+1
+
+146. Laplas formulasi buyicha aniqlanadi:
+suyuqlikning kutarilish va pasayish balandligi
+harotatni
+qo'shimcha bosim
+zichlik
+1
+
+147. Laplas formulasiga ko'ra qo`shimcha bosim qanday kattaliklarga bog'liq?
+sirt taranglik koeffisiyentiga, menisk radiusiga
+vaqtga
+yopishqoqlik koeffisiyentiga
+erkin tushish tezlanishiga
+1
+
+148. Ho`llovchi suyuqlik uchun chegaraviy burchak
+90 gradusdan kichik o`tkir burchak
+360 gradus
+90 gradusdan katta
+o`tmas
+1
+
+149. Ho`llamaydigan suyuqlik uchun chegaraviy burchak
+90 gradusdan katta o`tmas
+360 gradus
+90 gradusdan kichik
+o`tkir
+1
+
+150. Qon bosimini o`lchashda qanday asboblar qo`llaniladi?
+sfigmomanometr, fonendoskop
+viskozimetr
+psixrometr
+audiometr
+1
+
+151. Bitta sikl davomida yurak qorinchasidan otilib chiqadigan qonning hajmi ... deyiladi.
+zarb hajm
+sistola
+diastola
+puls to'lqini
+1
+
+152. Sistola davrida yuzaga keladigan yuqori bosimli to'lqinga ... deyiladi.
+puls to`lqini
+puls tezligi
+tomir zo'riqishi
+puls kuchi
+1
+
+153. Qon aylanishining ekvivalent elektrik modelida kuchlanish manbai nimaga o'xshash?
+yurakka
+buyrakka
+o'pkaga
+klapanga
+1
+
+154. Qon aylanishining ekvivalent elektrik sxemasida to'g'rilagich nima vazifasini bajaradi?
+yurak klapani
+yurak
+aorta
+arteriya
+1
+
+155. Qon aylanishining ekvivalent elektrik sxemasida rezistor nimani o'rnini egallaydi?
+qon tomir sistemasi
+arteriya
+vena
+aorta
+1
+
+156. Tinch holatda yurakning bir marta qisqarishida bajargan ishi son jihatdan necha Joul?
+1
+0,5
+1,5
+2
+1
+
+157. Yurakning bir marta qisqarishidagi quvvati necha vattga teng:
+3,3
+1,1
+1,3
+5
+1
+
+158. Yurak o'ng qorinchasining ishi, chap qorincha ishining necha qismiga teng?
+0,2
+0,5
+1,5
+2,5
+1
+
+159. Qonning sistolik bosimi qachon yuzaga keladi?
+yurak muskullarining qisqarishida
+yurak muskullarining tebranishida
+yurak muskullarining cho'zilishida
+barcha javoblar to'g'ri
+1
+
+160. Yurakning quvvati quyidagi formula bilan hisoblanadi:
+N=A/t
+N=F*l
+N=A*t
+N=F/l
+1
+
+161. Yurak t=0,3 s vaqtda A=1J ga teng ish bajarsa, yurakning quvvatini aniqlang:
+N=A/t 3,3 Vt
+33 Vt
+N=A*t
+0,3 Vt
+1
+
+162. Qon bosimini aniqlashda qanday belgilar muhim hisoblanadi va ulchashning asosida yotadi?
+shovqin turbulent oqim
+sirt taranglik
+enrgiya
+yopishqoqlik
+1
+
+163. Doplerografiya usulida qonda ........ ni aniqlash mumkin?
+eritrositlarnng tezligi
+oqsil tezligi
+yurak elastikligi
+qon tomirini qalinligi
+1
+
+164. Yurak quyidagi ishlarni bajaradi:
+qonni aortadagi bosimga qarshi xaydash, konga kinetik energiya berish
+aorta qismida - maksimal
+qonni qorinchadagi bosimga qarshi xaydash
+qonga impuls berish
+1
+
+165. Qon oqimi tezligi:
+0,5 m/s aortada
+0,3 - 0,5 m/s kapillyarlarda
+0,8 m/s kapillyarlarda
+0,0003 - 0,0005 m/s aortada
+1
+
+166. To`rt ketma-ket bog'langan trubalarning gidravlik qarshiligi:
+hamma trubalar qarshiliklari yig'indisiga teng
+aloxida olingan xar bir truba qarshiligi o'zgarmas
+aloxida olingan xar bir truba qarshiligidan kichik
+xamma trubalar qarshiliklari yig'indisiga teng emas
+1
+
+167. Norma xolatida inson qon bosimi quyidagilarga teng:
+16 kPa - sistolik, 11 kPa - diastolic
+20 kPa - diastolik
+11 kPa - sistolik
+16 kPa - diastolik
+1
+
+168. Yurakning bajargan ishi nimalarga sarf bo'ladi?
+bosim kuchini yengishga va qonga kinetik energiya berishga sarf bo'ladi
+qonning zichligi va tezligining oshirishga sarf bo'ladi
+chap qorinchaning qisqarishida bajariladigan ishga sarf bo'ladi
+o'ng qorinchaning bajaradigan ishiga sarf bo'ladi
+1
+
+169. Odamda qon bosimi me'yorda qancha bo'lishi kerak?
+120/80
+160/90
+100/60
+90/70
+1
+
+170. Entropiya-bu fizik kattalik bo'lib, sistema holatining ..........
+tartibsizligini bildiradi
+to'liq energiyasiga aytiladi
+erkin energiyasiga aytiladi
+ichki energiyasiga aytiladi
+1
+
+171. Qattiq jismlarning zichligi temperaturaga qanday bog'liq?
+temperatura oshishi bilan zichlik kamayadi
+temperatura kamayishi bilan zichlik kamayadi
+temperatura uzgarmas bulsa, zichlik 0 ga teng
+zichlik uzgarmas bulsa, temperatura 0 ga teng
+1
+
+172. Sistemaning stasionar xolatida:
+vaqt utishi bilan termodinamik paramertlar uzgarmaydi
+atrof-muxit bilan energiya almashinmaydi
+atrof -muxit bilan energiya va modda almashinuvi bulmaydi
+sistema izolyasiyalangan xolatda buladi
+1
+
+173. Gazlar bajargan ishlar miqdori bog'liq bo'ladi:
+gazning bosimiga, Gaz xajmining uzgarishiga
+gaz bosimiga dog'liq emas
+gaz xajmining uzgarishiga bog'liq emas
+gaz xajmining va bosimning uzgarishiga bog'liq emas
+1
+
+174. Organizmni xalokatga olib kelishi mumkin:
+agar organizm tashqi sharoitlarning uzgarishida uzining stasionar xolatini saqlay olmasa
+tashqi muxit sharoitlari uzgarganda uzining stasionar xolatini saqlay olsa
+tashqi muxit xolati uzgarganda u tezda stasionar xolatiga qaytganda
+tashqi muxit xolati uzgarmaganda u tezda stasionar xolatiga qytganda
+1
+
+175. Keltirilgan issiqlik miqdorlarining sistema entropiyasi bilan bog'liqligi.
+qaytmas jarayonlarda keltirilgan issiqlik miqdorlarining yig'indisi entropiyaning o`zgarishidan kichik
+kaytuvchan jarayonlarda keltirilgan issiqlik miqdorlarining yig'indisi entropiyaning o'zgarishiga teng emas
+keltirilgan issiqlik miqdorlarining yig'indisi xamma vaqt entropiyaning uzgarishidan kata
+keltirilgan issiqlik miqdorlari yig'indisi bilan entropiyaning uzgarishi orasida bog'lanish yuq
+1
+
+176. Agar jarayon izolyasiyalangan sistemada o`tsa, u xolda:
+qaytuvchan jarayonda entropiya o`zgarmaydi, qaytmas jarayonda entropiya oshadi
+qaytuvchan jarayonda entropiya minimumligi ortib boradi
+entropiyaning uzgarishi jarayonning kaytuvchan va kaytmas bulishiga bog'liq emas
+qaytuvchan jarayonda entropiya maksimumgacha ortib boradi
+1
+
+177. Yopiq sistemaning atrof-muxitdagi jismlar bilan o`zaro ta'sirlashishida ular orasida energiya almashinuvi amalga oshishi mumkin bo'lgan jarayonlarni ko'rsating.
+ish bajarish orqali, issiqlik almashinuvi orqali
+ish bajarilmasligi orqali
+modda almashinuvi
+sistemada xech qanday jarayonlar yuz bermaydi
+1
+
+178. Gazning bajargan ishi:
+gaz kengayganda bajarilgan ish musbat va 0 dan katta, Gazni siqilishda bajarilgan ish manfiy va 0 dan kichik
+gazni siqilishda bajarilgan ish manfiy va 0 dan katta
+gazning bajargan ishi jarayonning o`tishiga bog'liq bo`lmaydi
+gazning bajargan ishi xamma jarayonlarda musbat
+1
+
+179. Termodinimikaning 1-qonuni ko`rsatadi: Sistemaga berilgan issiqlik miqdori
+sistema ichki energiyasini o`zgartirish uchun sarflanadi va sistema tomonidan ish bajarish uchun sarf bo'ladi
+sistema tomonidan ish bajarish uchun sarf bo'lmaydi
+sistemaning massasini uzgartirish uchun
+sistemaning strukturasini uzgartirish uchun
+1
+
+180. Xamma tashqi kuchlarning gaz ustidan bajargan ishi:
+gaz kengayishida bajarilgan ish manfiy, gaz siqilishida bajarilgan ish musbat
+gaz siqilishida bajarilgan ish manfiy
+gazni kengayishida bajarilgan ish 0 dan kata
+gazni siqilishida bajarilgan ish 0 dan kichik
+1
+
+181. Quyida ko'rsatilgan javoblardan qaysilari termodinamikaning 2-qonunini ifodalaydi?
+issiqlik miqdori uz-uzidan temperaturasi kichik bo'lgan jismdan temperaturasi yuqori bo'lgan jismga utmaydi
+bir jismni sovushi xisobiga olingan issiqlik miqdorini tula ishga aylantirib bo'ladi
+issiqlik miqdori uz-uzicha xarorati past jismdan xarorati yuqori jismga utadi
+issiqlik miqdorini tula ishga aylantirish real issiqlik mashinalarida amalga oshiriladi
+1
+
+182. Ideal issiqlik mashinasi (2-tur abadiy dvigateli) asosan tuzilgan:
+isitgichdan, 2-tur dvigatelidan
+issiqlik miqdorini sovutgichga oluvchi sistemadan
+sovutgichdan
+issiqlik miqdorini sovutgichga utkazuvchi sistemadan
+1
+
+183. Ochiq sistema atrof muxit bilan:
+modda almashinadi va energiya almashinadi
+issiqlik almashinmaydi
+molekula almashinadi
+jism almashinadi
+1
+
+184. Yopiq sistema atrof muxit bilan:
+modda almashinmaydi
+energiya almashinadi, modda almashinadi
+modda almashinadi
+energiya almashinmaydi
+1
+
+185. Izolyasiyalangan sistema atrof muxit bilan:
+modda almashinmaydi va energiya almashinmaydi
+energiya almashinmaydi va modda almashinadi
+energiya almashinadi
+modda almashinadi
+1
+
+186. Temperatura oshishi bilan qovushqoqlik:
+suyuqliklar uchun kamayadi
+gazlar uchun o'zgarmaydi
+suyuqliklar uchun ortadi
+gazlar uchun kamayadi
+1
+
+187. Termometriya - bu...
+haroratni o'lchash
+harorat o'zgarishini grafik qayd etish usuli
+issiqlik energiyasini elektr energiyasiga aylantirish hodisasi
+issiqlik yoki sovuqqa yuqori sezuvchanlik
+1
+
+188. Haroratning oshishi bilan elektrolit eritmalarining qarshiligi:
+kamayadi
+ortadi
+avval kamayadi, keyin ortadi
+avval ortadi, keyin kamayadi
+1
+
+189. Erkin energiya - bu ichki energiyaning shunday qismiki, uni...........
+ishga aylantirib bo'ladi
+energiyaga aylantirib bo'ladi
+ishga aylantirib bo'lmaydi
+ishga qisman aylantirib bo'lmaydi
+1
+
+190. Adiabatik jarayon deb, shunday jarayonga aytiladiki bunda sistema......
+tashqi muhit bilan issiqlik almashmaydi
+harorat o'zgarmaydi
+temperaturasi o'zgaradi
+doimiy bosimda bo'ladi
+1
+
+191. Termodinamikaning ikkinchi asosi - yopiq sistemada entropiyaning umumiy o'zgarishi doimo...........
+musbat
+manfiy
+nolga teng
+birga teng
+1
+
+192. Adiabatik jarayon uchun Puasson tenglamasi:
+PV? =const
+PV? =0
+PV = RT
+PV = const
+1
+
+193. Termodinamik Sistemasi uchun FIK formulasi
+?=(Q1+Q2)/Q1
+?=(Q1-Q2)/Q2
+?=(Q1*Q2)/Q1
+?=(Q1+Q2)*Q1
+1
+
+194. Adiabatik jarayonda gazning kengayishi va siqilishida bajariladigan ish nimaning o'zgarishi hisobiga sodir bo'ladi?
+ichki energiyaning
+bosimning
+hajmning
+temperaturaning
+1
+
+195. Adiabatik siqilishda nima kuzatiladi?
+temperatura ortadi, tashqi kuchlar ish bajaradi
+temperatura pasayadi
+gaz ish bajaradi
+gazning ishi musbat
+1
+
+196. Adiabatik kengayishda nima kuzatiladi?
+temperatura pasayadi, ichki energiya kamayadi
+temperatura ortadi
+gazning ishi nol
+ichki energiya ortadi
+1
+
+197. Adiabatik sovushda ...
+gaz kengayadi, temperatura pasayadi
+gazning ishi nolga teng
+gaz siqiladi
+gaz ustida ish bajariladi
+1
+
+198. Adiabatik isishda ...
+gaz siqiladi, temperatura ortadi
+gaz kengayadi
+gaz ish bajaradi
+ish nolga teng
+1
+
+199. Izolyasiyalangan termodinamik sistemalar tashqi muxit bilan...
+modda, energiya almashmaydi
+issiqlik almashinadi
+impuls saqlanadi
+modda, energiya almashinadi
+1
+
+200. Fizikaviy termoregulyasiyada issiqlik almashinuvi qanday usullarda amalga oshadi?
+issiqlik o'tkazuvchanlik, issiqlik nurlanishi
+qaynash, issiqlik nurlanishi
+yutilish, issiqlik o'tkazuvchanlik
+sochilish, issiqlik nurlanishi
+1
+
+201. Real jarayonda entropiyaning ortishi shuni ko'rsatadiki, issiqlikning bir qismi ...
+ishga aylanmaydi, fazoda sochiladi
+ishga aylanadi
+fazoda sochilmaydi
+nolga teng
+1
+
+202. Stasionar xolatning termodinamik kriteriysini qaysi kattaliklar xarakterlaydi?
+organizmning entropiya maxsuloti, tashqi muxitga entropiya maxsuloti
+ichki energiyaning ortishi
+ichki energiyaning kamayishi
+temperaturaning kamayishi
+1
+
+203. Solishtirma bug'lanish issiqligi bilan solishtirma kondensatsiya issiqligi orasidagi munosabatni ko'rsating.
+rb = rk
+rb>> rk
+rb> rk
+rb< rk
+1
+
+204. Bug'lanishga teskari jarayon qaysi javobda berilgan?
+kondensatsiya
+rekombinatsiya
+korroziya
+sublimatsiya
+1
+
+205. Qaynash temperaturasida 10 kg suv bug'i olish uchun necha joul issiqlik miqdori kerak? Suvning solishtirma bug'lanish issiqligi 2,2*10^5J/kg.
+2,2*10^6
+2,2*10^5
+10*10^5
+2,2*10^4
+1
+
+206. Qaynash temperaturasida 300 g ruxni bug'ga aylantirishda qancha issiqlik miqdori (kJ) sarflanadi? Ruxning solishtirma bug'lanish issiqligi 1,8*106 J/kg.
+540
+57000
+5700
+60
+1
+
+207. To'yigan bug' bosimi bilan hajmi orasida qanday bog'lanish borligini aniqlang.
+bosim hajmga bog'liq emas
+bosim hajmga to'g'ri mutanosib
+bosim hajmga teskari mutanosib
+hajmning kvadratiga teskari mutanosib
+1
+
+208. Berk idishda faqat to'yingan suv bug'i bor (suv yo'q). Idish isitilganda, bug' molekulalarining konsentratsiyasi qanday o'zgarishini toping.
+o'zgarmaydi
+orgishi ham, kamayishi ham mumkin
+ortadi
+kamayadi
+1
+
+209. Qanday holda gazlarni suyuqlikka aylantirish mumkin bo'ladi?
+kritik temperaturadan past temperaturalarda
+har qanday temperaturada
+faqat kritik temperaturada
+kritik temperaturadan past temperaturada.
+1
+
+210. Kritik temperatura nima?
+gazni (bug'ni) siqish yo'li bilan suyuqlikka aylantirib bo'lmaydigan eng past temperatura
+bug'lanish temperaturasi
+qaynash temperaturasi
+bug' zichligi suyuqlik zichligidan katta bo'la boshlaydigan temperatura
+1
+
+211. Laboratoriyada 1-yopiq idishda suv va suv bug'i bor, 2-idishda esa faqat to'yingan suv bug'i bor. Harorat ortganda, bu idishlardagi bosim qanday o'zgarishini aniqlang.
+1-idishda ko'proq ortadi
+2-idishda ko'proq ortadi
+ikkalasida bir xil ortadi
+1-idishda o'zgarmaydi, 2-idishda ortadi
+1
+
+212. Termodinamik ehtimollik ortishi bilan entropiya qanday o'zgaradi:
+logarifmik ortadi
+kamayadi
+eksponensial ortadi
+chiziqli ortadi
+1
+
+213. Cp nima?
+o'zgarmas bosimdagi solishtirma issiqlik sig'imi
+o'zgarmas hajmdagi issiqlik sig'imi
+doimiy koeffisiyent
+molyar issiqlik sig'imi
+1
+
+214. Cv nima?
+o'zgarmas hajmdagi solishtirma issiqlik sig'imi
+o'zgarmas bosimdagi issiqlik sig'imi
+issiqlik miqdori
+issiqlik hajmi
+1
+
+215. Gomeostaz oliy rivojlangan jonzotlar organizmining stasionar holati bo'lib u......
+fizikaviy termoregulyasiya bilan ushlab turiladi
+ximiyaviy termoregulyasiya bilan ushlab turiladi
+dorivor moddalar bilan ushlab turiladi
+bioximiyaviy termoregulyasiya bilan ushlab turiladi
+1
+
+216. Tirik organizm nima uchun ochiq sistema deyiladi?
+ionlar almashinuvi
+energiya va modda almashinuvi
+tuzlar almashinuvi
+molekulalar almashinuvi
+1
+
+217. FIK tenglamasi membranadagi qanday jarayonni bildiradi?
+molekulalar harakatin
+konsentrasiyaning doimiyligini
+oddiy diffuziyani
+konsentrasiya oqimini
+1
+
+218. Ekologik sistema nima?
+tirik mavjudotlar jamoalarini o'z ichiga oladigan funksional Sistema
+tirik mavjudotlar jamoalari va ularning yashash muhitlarini o'z ichiga oladigan funksional Sistema
+tirik mavjudotlar jamoalarini va ularning yashash va yashay olmaslik muhitlarini o'z ichiga oladigan funksional Sistema
+tirik mavjudotlar jamoalari va tevarak atrofdagi tabiiy muhit bilan birgalikda o'zini-o'zi saqlab turadigan sistema
+1
+
+219. Ta'rifni davom ettiring: "Havodagi suv bug'ining parsial bosimi qaralayotgan hajmda - ...
+... boshqa gazlar bo'lmaganda suv bug'i berishi mumkin bo'lgan bosim"
+... suv bug'i to'yinganda hosil qiladigan bosim"
+. ..suv bug'ining kritik temperaturadagi bosimi"
+... havoniig barometr ko'rsatadigan bosimi
+1
+
+220. Moddaga tegishli bo'lgan kritik temperaturadan yuqori temperaturalarda u qanday agregat holatda bo'ladi?
+gaz
+gaz va suyuq
+qattiq
+to'yingan bug'
+1
+
+221. Qanday holatda jismning zichligi harorat ortishi bilan ortadi?
+to'yinmagan bug' holatida
+suyuq holatda
+qattiq holatda
+to'yingan bug' holatidagi
+1
+
+222. Quyidagi jumlalarning qaysi biri noto'g'ri ekanligini aniqlang.
+to'yingan bug' Mendeleev-Klapeyron qonuniga bo'ysinadi.
+to'yingan bug'ning elastikligi o'zgarmas temperaturada bug' egallab turgan hajmga bog'liq emas.
+temperatura qancha yuqori bo'lsa to'yingan bug'ning elastikligi shuncha katta bo'ladi.
+O'zining suyuqligi bilan dinamik muvozanatda bo'lgan bug' to'yingan bug' deyiladi.
+1
+
+223. Nisbiy namlikni o`lchash asbobini ko`rsating
+psixrometr, soch gigrometri
+psixrometr, amrepmetr
+soch gigrometri, vizkozometr
+ampermetr, vizkozometr
+1
+
+224. O'zgarmas tashqi bosimda qaynash boshlanib, suv qaynab tamom bo'lguncha uning harorati qanday o'zgaradi?
+o'zgarmaydi
+ortadi
+kamayadi
+avval ortadi, so'ngra pasayadi
+1
+
+225. Germetik berk idishdagi suv 104°C da qaynadi. Buning sababi nima?
+idishdagi bosim normal atmosfera bosimidan yuqori.
+idishdagi bosim normal atmosfera bosimidan past.
+suv juda sekin isitilgan.
+suv juda tez isitilgan.
+1
+
+226. Usti ochiq idishdagi suv 96°C temperaturada qaynadi. Buning sababi nimada ekanligini aniqlang.
+havo bosimi normal atmosfera bosimidan kichik
+havo bosimi normal atmosfera bosimidan kata
+suv sekin isitilgan
+suv tez isitilgan
+1
+
+227. Pallali taroziga ikkita bir xil idish qo'yilgan. Bir xil bosim va bir xil haroratda idishlardan biri quruq ikkinchisi nam (to'yingan suv bug'i) havo bilan to'ldirilgan. Idishlardan qaysi biri og'ir? Havoning molyar massasi 29•10^3 kg/mol suvning molyar massasi 18•10^3 kg/mol ga teng.
+quruq havoli idish
+idishlar bir xil ogirlikga ega
+nam xavoli idish
+ma'lumotlar yetarli emas
+1
+
+228. 1 m3 havoda 15 g suv bo'lsa, uzunligi 50 m, eni 5 m va balandligi 4 m bo'lgan maktab koridorida qancha (kg) namlik bor?
+15
+29,4
+28,6
+39,2
+1
+
+229. Shudring nuqtasi deb nimaga aytiladi?
+havodagi suv bug'larining to'yingan holga o'tadigan temperaturasi
+havodagi suv bug'larining to'yinmagan holga o'tadigan temperaturasi
+1 m3 havodagi suv bug'larining to'yinmagan holga o'tadigan temperaturasi
+1 m havodagi suv bug'larining to'yingan holga o'tadigan temperaturasi
+1
+
+230. Agar havo harorati keskin pasaysa u holda bug' ............ aylanadi
+to'yingan bug'ga
+to'yingan suyuqlikka
+shudring nuqtasiga
+o'zgarish bo'lmaydi
+1
+
+231. Agar psixrometrning ikkala termometri bir xil qiymatni ko'rsatsa havoning nisbiy namligi qanday bo'ladi?
+100 %, yomg'ir yog'ayotganda
+90 % bulutli havoda
+80 % siyrak tumanda
+barcha javoblar to'g'ri
+1
+
+232. Temperatura ortishi bilan havoning absolyut va nisbiy namligi qanday o'zgarishini aniqlang.
+absolyut namlik o'zgarmaydi, nisbiy namlik esa kamayadi
+absolyut namlik ortadi, nisbiy namlik kamayadi
+ikkala namlik ham ortadi
+ikkala namlik ham kamayadi
+1
+
+233. Keltirilgan fikrlarning qaysi biri noto'g'ri? 1.Shudring nuqtasida havoning nisbiy namligi 100% oshadi. 2. Suv bug'i to'yinadigan holdagi temperatura shudring nuqtasi deb ataladi. 3. Havo shudring nuqtasigacha sovisa, bug' kondensatsiyalana boshlaydi: tuman hosil bo'ladi, shudring tushadi. 4. Inson kayfiyati yaxshi bo'ladigan nisbiy namlik miqdori 40-60 %.
+1
+2
+3
+4
+1
+
+234. Havodagi suv bug'ining g/m3 ?'lchanadigan zichligiga yoki suv bug'ining mm.sm.ustinida ?'lchanadigan bosimi (elastikligi) ga miqdor jihatidan teng bo'lgan kattalikka ............... namlik deyiladi.
+Absolut
+Nisbiy
+Elastiklik
+Plastiklik
+1
+
+235. ??'lum bir temperaturadagi suv bug'i shu temperaturadagi havoni to'yintiradigan suv bug'i bosimiga nisbatiga ...........namlik deyiladi.
+Nisbiy
+Absolut
+Elastiklik
+Plastiklik
+1
+
+236. Nisbiy namlikning ifodasini ko`rsating.
+B=Pa/Pt*100%
+B=Pt/Pa*100%
+B=S2/S1
+B=S2/S1*100%
+1
+
+237. Namligi ma'lum miqdorda b?'lgan havo; sovitilsa, ma'lum bir temperaturaga yetganda havodagi suv bug'i ............ aylanadi.
+To'yingan bug'ga
+Shudring nuqtasiga
+Namlikga
+To`la suvga
+1
+
+238. Nisbiy namlikni katta aniqlikda .............psixrometri yordamida aniqlash mumkin.
+Avgust
+Soch gigrometri
+Termometr
+Barometr
+1
+
+239. Psixrometr so`zining ma`nosi to`g`ri keltirilgan qatorni ko`rsating.
+psixria- sovuq, metr-?'lchash
+psixria- issiq, metr-?'lchash
+psixria- namlik, metr-?'lchash
+psixria- bug`, metr-?'lchash
+1
+
+240. Nisbiy namlikni avgust psixrometri yordamida aniqlash mumkin, bu ?sbob nimadan iborat.
+Ikkita bir xil simobli termometrdan
+Ikkita bir xil simobli barometrdan
+Ikkita bir xil spirtli termometrdan
+Ikkita bir xil simobli manometrdan
+1
+
+241. ??'1 va quruq termometrlar ko'rsatgichi ?'rtasidagi farqga qarab maxsus........... jadvaldan foydalanib havoning nisbiy namligini tezda topish mumkin.
+Psixometrik
+Termometrik
+Barometrik
+Taxometrik
+1
+
+242. Namlikning ?'zgarishi Yerdagi ..................hayotida alohida ahamiyatga ega.
+Flora v? fauna
+Inson
+Jonzotlar
+O`simliklar
+1
+
+243. Atmosferada boshqa gazlar b?'lmasdan faqat suv bug'lari b?'lganda?, ??'ni parsial bosimiga suv bug'ining.............. deb ham ??tiladi.
+Elastikligi
+Plastikligi
+Absolyut namligi
+Nisbiy namligi
+1
+
+244. Quyidagi to'qimalardan qaysi biri eng katta elektr o'tkazuvchanlikka ega?
+muskul
+teri
+Suyak
+yog'
+1
+
+245. Solishtirma qarshiligi eng katta bo'lgan to'qimani ko'rsating?
+pardasisiz suyak
+muskul
+teri
+yog'
+1
+
+246. Quyida keltirilgan to'qima va biosuyuqliklardan qaysi biri eng kichik solishtirma qarshilikka ega?
+qon
+muskul
+teri
+yog' to'qimasi
+1
+
+247. O'zgaruvchan tok chastotasi ortishi bilan to'qimalar impedansi...........
+kamayadi
+ortadi
+o'zgarmaydi
+ortishi ham, kamayishi ham mumkin
+1
+
+248. Tok kuchi va kuchlanish birliklarini ko`rsating:
+Amper,Volt
+Gers
+Om
+Genri
+1
+
+249. Doimiy tok qo'llaniladigan fizioterapevtik usullarni tanlang:
+galvanizasiya, elektroforez
+franrlinizatsiya
+induktotermiya
+elektrokardiografiya
+1
+
+250. Yalliglanish jarayonida xujayralar shishganda:
+ularning birlashmalarining kesimi kamayadi
+elektrik qarshilik o'zgarmaydi
+ularning birlashmalarining kesimi ortadi
+elektrik qarshilik kamayadi
+1
+
+251. Organizm tuqimalari impedansi quyidagi qarshiliklar bilan aniqlanadi:
+omik, sigim
+Optic
+Induktiv
+Mexanik
+1
+
+252. Yurak faoliyati davrida tuqimalar impedansini ulchashga asoslangan diagnostik usul:
+impedans-pletizmografiya, reografiya deyiladi
+barcha javoblar to'g'ri
+impedansografiya deyiladi
+elektroreografiya deyiladi
+1
+
+253. O`lik to`qimada:
+Ibduktiv qarshiligi bo'lmaydi, omik qarshilik bo'ladi
+barcha javoblar to'g'ri
+sigim qarshiligi bo`ladi
+omik qarshilik bo`lmaydi
+1
+
+254. Suvni xavoda purkaganda quyidagi zaryadlangan zarrachalar xosil bo'ladi:
+musbat - yirik zarrachalar, manfiy - mayda zarrachalar
+barcha javoblar to'g'ri
+manfiy - yirik zarrachalar
+musbat - mayda zarrachalar
+1
+
+255. Aeroionlarni shartli ravishda quyidagicha bo'lishadi:
+yengil (gaz ionlari)
+ogir (muallaq zaryadlanmagan zarrachalar)
+ogir (gaz ionlari)
+yengil (muallak zaryadlangan zarrachalar, changlar, tutun va nam zarrachalari)
+1
+
+256. Aeroionlar organizmga quyidagicha ta'sir etadilar:
+ijobiy - yengillari, salbiy - ogirlari
+salbiy - ogirlari va yengillari
+salbiy - yengillari
+ijobiy - ogirlari
+1
+
+257. Uzgaruvchan tok zanjirida kuchlanish rezonansida:
+I=max, Z=R
+Z=Q
+I=min
+Z=X(C)
+1
+
+258. Reaktiv qarshiliklar qanday ifodalanadi?
+X(C)=1/wC, X(L)=wL
+barcha javoblar to'g'ri
+X(C)=1/wL
+X(L)=wC
+1
+
+259. Zanjirdagi tok kuchi qanday asbob yordamida o'lchanadi?
+ampermetrda
+voltmetrda
+kilovoltda
+qarshilik
+1
+
+260. Tok kuchi qaysi harf bilan belgilanadi?
+I
+A
+V
+R
+1
+
+261. Ampermetr elektr zanjirdagi tok kuchi o'lchanadigan iste'molchi bilan qanday ulanadi?
+ketma - ket
+parallel
+uzib - ulab
+yo'l-yo'l
+1
+
+262. Elektr xossasini ifodalovchi kattalik nima deb ataladi?
+Solishtirma qarshilik
+elektr qarshilik
+rezistor
+qarshilik
+1
+
+263. Elektor zanjiridagi kuchlanishni rostlash, o'zgartirish uchun qo'llaniladigan elektr asbob qanday asbob?
+potensiometr
+voltmeter
+ampermetr
+resistor
+1
+
+264. Elektr qarshilik qanday harf bilan belgilanadi?
+R
+I
+V
+A
+1
+
+265. Zaryadli zarralarning tartibli harakati, ya'ni oqimi nima deb ataladi?
+elektr tok
+elektr maydon
+sim
+qarshilik
+1
+
+266. Qarshiligi 440 ? bo'lgan elektr lampochka 0,5 A li tokda yonmoqda, Lompochka qisqichlaridagi kuchlanish qancha?
+220 V
+20 V
+550 V
+200V
+1
+
+267. Zarytni qaysi harif bilan belgilaymiz?
+q
+I
+U
+R
+1
+
+268. Zaryad birligini ko'rsating
+Kl
+A
+Vatt
+Om
+1
+
+269. Tokli konturning magnit momenti qaysi kattaliklar orqali ifodalanadi?
+Pm
+S
+B
+L
+1
+
+270. Elektrodlarga qo'yilgan talablardan qaysi biri to'g'ri?
+Elektrodlar tez olinishi, elektr tokini yaxshi o'tkazishi kerak
+Elektrodlarda elektr kattaliklari yuqori darajada barqaror bo'lishi
+Elektrodlar tez maxkamlanishi va olinishi, elektr kattaliklari yuqori darajada barqaror bo'lishi, mustaxkam, xalaqit bermaydigan, bioto'qimalarni qo'zg'atmasligi kerak
+Elektrodlar mustaxkam, xalaqit bermaydigan, elektrodlar biologik to'qimalarni qo'zg'atmasligi kerak
+1
+
+271. Yuqori chastotali elektr va magnit maydonlari bilan davolash usullarini ko'rsating
+UYuCh-terapiya, induktotermiya
+Galvanizasiya
+Diatermiya
+Darsonvalizasiya
+1
+
+272. Tibbiy-biologik ma'lumotlarni olish qurilmasiga qaysilari kiradi?
+elektrodlar, datchiklar
+barcha javoblar to'g'ri
+kuchaytirgich
+To`g`rlagich
+1
+
+273. Magnetizmning qanday turi barcha moddalarga xos?
+diamagnetizm
+paramagnetizm
+ferromagnetism
+paramagnetizm va ferromagnetizm
+1
+
+274. Diamagnetiklar tashqi magnit maydonini............
+susaytiradi
+kuchaytiradilar
+104 marta kuchaytiradilar
+o'zgartirmaydilar
+1
+
+275. Paramagnetiklar tashqi magnit maydonini.............
+oz miqdorda kuchaytiradi
+susaytiradilar
+104 marta kuchaytiradilar
+o'zgartirmaydilar
+1
+
+276. Ferromagnetiklar tashqi magnit maydonini...............
+juda kuchaytiradi
+Susaytiradilar
+Kuchaytiradilar
+o'zgartirmaydilar
+1
+
+277. Quyidagi to'qimalardan qaysi biri eng katta elektr o'tkazuvchanlikka ega?
+muskul
+teri
+suyak
+yog'
+1
+
+278. Quyida keltirilgan to'qima va biosuyuqliklardan qaysi biri eng kichik solishtirma qarshilikka ega?
+qon
+muskul
+teri
+yog' to'qimasi
+1
+
+279. Ranglarni uch komponentli ko'rish nazariyasiga asosan qaysi rangdagi nurlar qo'shilishidan rang ko'rish hosil bo'ladi?
+Ko'k, yashil, qizil
+Sariq, xavorang, ultrabinafsha
+Ko'k, sariq, qizil
+Qizil, binafsha, sariq
+1
+
+280. Organizm quyidagi magnit xususiyatlarga ega:
+diamagnit, paramagnet
+barcha javoblar to'g'ri
+metamagnit
+ortomagnit
+1
+
+281. Magnit oqimi birligi SI sistemasida, mos ravishda:
+veber (Vb)
+om (Om)
+milliom (mOm)
+milliveber (mVb)
+1
+
+282. Magnit induksiyasi birligi SI sistemasida, mos ravishda:
+tesla (Tl)
+genri (Gn)
+millitesla (mTl)
+milligenri (mGn)
+1
+
+283. Solishtirma issiqlik sigimi va o'lchov birligi si sistemasida:
+djoul taqsim kilogramm-kelvinga (Dj/kg*K)
+djoul kelvinga (Dj/K)
+kaloriya gramm-selsiyga (kal/g*S)
+kaloriya selsiyga (kal/SK)
+1
+
+284. Tirik sistemalar doimo quyidagi magnit maydonida joylashgan:
+elektrlashtirilgan texnik vositalar, Yer
+barcha javolblar to'g'ri
+mexanizasiya vositalari
+magnitlangan jismlar
+1
+
+285. Magnit maydoni organizmga quyidagicha ta'sir kursatadi:
+ijobiy, salbiy
+barcha javolblar to'g'ri
+musbat
+manfiy
+1
+
+286. Odam organizmida o'zgaruvchan tokka nisbatan qaysi qarshilik bo'lmaydi?
+induktiv
+sigim
+aktiv
+reaktiv
+1
+
+287. To'qimalarning solishtirma qarshiliklari ortsa, ularning elektr o'tkazuvchanligi.........
+kamayadi
+ortadi
+o'zgarmaydi
+eksponensial ortadi
+1
+
+288. To'qimalarning sig'im qarshiliklari uchun Xc=1/ωC  formulada, ω- nimani bildiradi?
+doiraviy chastotani
+o'zgarmas tok chastotasini
+energiyani
+Umov - Poynting vektorini
+1
+
+289. Xc=1/ωC  formulada C nimani ifodalaydi?
+sig'imni
+qarshilikni
+induktivlikni
+konsentrasiyani
+1
+
+290. XL= ωL  - induktiv qarshilik formulasida, L-nimani bildiradi?
+g'altak induktivligini
+sig'imni
+qarshilikni
+EYuK ni
+1
+
+291. Yuqori chastotali elektr maydon bilan davolash usullarini ko`rsatib bering
+mikroto`lqinli terapiya, desimetrli to`lqin terapiya
+barcha javoblar to'g'ri
+diatermiya
+darsonvalizasiya
+1
+
+292. UYuCh terapiyada to`qimalarda xosil bo'ladi:
+o`tkazuvchanlik toklari, siljish toklari
+doimiy toklari
+uyurmali toklar
+impulsli toklar
+1
+
+293. Qonning shaklli elementlaridan eritrosit va leykositlar normada 1 mm3 hajmda qancha?
+4, 5ч5 mln 6ч8 ming
+4 mln 4ч6 ming
+6 mln 6ч7 ming
+5, 5 mln 7 ming
+1
+
+294. Quyidagi davolash usullaridan tuqimalarni quzgatish effektiga asoslanganlarini ko`rsating:
+elektr uyqu, elektrogimnastika
+Termozisistor
+Fotoelement
+Termo para
+1
+
+295. Yuqori va past chastotali elektromagnit tebranishlarga xos omillarni ko`rsating:
+to`qimalarni qizdirish, to`qimalarni qo`zg`atish
+to`qimalarni tinchlantirish
+mitozlarni stimullash
+to`qimalarni sovitish
+1
+
+296. Dorivor moddalarni doimiy tok yordamida kiritishda, ularni qaysi qutbdan kiritiladi?
+dori ioniga mos kelgan qutbdan
+dori ioniga mos kelmagan qutbdan
+ixtiyoriy qutbdan
+faqat (-) qutbdan
+1
+
+297. Mahalliy darsonvalizasiyada ta'sir etuvchi asosiy faktor nima?
+Yuqori chastotali tok
+doimiy magnit maydoni
+elektromagnit maydon
+YuCh elektr maydoni
+1
+
+298. Elektr davolash usullarining qaysi birida( 30-80)V kuchlanish ishlatiladi:
+galvanizatsiya
+O`YuCh-terapiya
+Induktotermiya
+o'ta yuqori chastotali-terapiya
+1
+
+299. Qaysi davolash usulida tok zichligi 0,1 mA/sm2 bo'lgan doimiy tok qo'llaniladi?
+galvanizatsiya
+O`YuCh-terapiya
+Induktotermiya
+o'ta yuqori chastota-terapiya
+1
+
+300. Diatermiya qaysi chastotada o'tkaziladi?
+1 MHz
+100-400 kHz
+13,56 MHz
+40,68 MHz
+1
+
+301. UYuCh-terapiya qanday chastotada o'tkaziladi?
+40, 68 MHz
+100-400 kHz
+1 MHz
+13, 56 MHz
+1
+
+302. Darsonvalizasiya qanday chastotada amalga oshiriladi?
+100-400 kHz
+1 MHz
+13,56 MHz
+40,68 MHz
+1
+
+303. Induktotermiya qanday chastotada o'tkaziladi?
+13,56 MHz
+100-400 kHz
+1 MHz
+40,68 kHz
+1
+
+304. O'ta yuqori chastotali terapiyada qaysi to'qimalar ko'proq qiziydi?
+tarkibida suv bo'lgan
+yog'li
+suyak
+dielektrik xossali to'qimalar
+1
+
+305. Darsonvalizasiyada qo'llaniladigan tok qiymatini ko'rsating?
+10-15 mA
+bir necha A
+1 A
+bir necha o'n A
+1
+
+306. Suyak to'qimasini qizdirish zarur bo'lsa, Siz qaysi usuldan foydalanasiz?
+UYuCh-terapiya
+induktotermiya
+darsonvalizasiya
+past chastotali tebranishlar
+1
+
+307. Galvanizasiyada o'zgarmas tok kuchlanishi ko'rsating:
+60-80 V
+60-80 mV
+60-80 kV
+100-300 kV
+1
+
+308. UYuCh terapiyada to'qimalarda hosil bo'ladi:
+o'tkazuvchanlik toklari, siljish toklari
+o'zgarmas tok
+uyurmali toklar
+impulsli toklar
+1
+
+309. Organizmdagi suv nurlanish natijasida radiolizlanadi va H2 O2 murakkab birikma hosil bo'ladi. Bu birikma qanday funksiyani bajaradi?
+Oksidlaydi va oksidlamaydi
+Ximiyaviy reaksiyani tezlashtiradi
+Ximiyaviy reaksiyani susaytiradi
+Kuchli oksidlaydi
+1
+
+310. To`qimalarning impedansini o'lchash usuli va o'lchash chastotasi:
+reografiya
+EEG
+EKG
+30 MHz
+1
+
+311. O'tkazgichning qarshiligi birligini ko'rsating va temperatura ortishi bilan u qanday uzgaradi?
+Om, ortadi
+A/ V, ortadi
+Amper, ortadi
+Volt, ortadi
+1
+
+312. Tok kuchi birliklarini ko'rsating:
+Amper
+Volt
+Om
+Genri
+1
+
+313. Tok kuchlanish birliklarini kursating:
+Volt
+Amper
+Om
+Genri
+1
+
+314. Quyidagi usullar ichidan davolash usullarini tanlab bering:
+Induktotermiya galvanizasiya
+EMG
+Reografiya
+Spondilografiya
+1
+
+315. Elektrik potensiallarning generasiyasi va tarqalishi quyidagi jarayonlar asosida yotadi:
+xujayralarning qo`zg`aluvchanligi
+xujayralarning tinch xolati
+xujayralararo jarayonlarning regulyasiyasi
+ovqat xazm kilish sistemasi ishi
+1
+
+316. Qaysi to'qimalarning solishtirma qarshiligi eng kata
+suyak, quruq teri
+orqa miya suyuqligi, quruq teri
+orqa miya suyuqligi, suyak
+qon, suyak
+1
+
+317. Galvanizasiyada o'zgarmas tok kuchlanishi va tok zichligini ko'rsating:
+60-80 V, 0,1 mA/sm^2
+120-150 V, 0,1 mA/sm^2
+60-80 kV , 1 mA/sm^2
+200-220 V, 0,1 mA/m^2
+1
+
+318. O'zgaruvchan tok zanjirida kuchlanish rezonansida:
+I=max Z=R
+U=max, Z=R
+I=min Z=R
+Z=X(C)
+1
+
+319. Organizm to'qimalari elektr jixatidan qanday xususiyatga ega?
+Omik va sig'im xususiyatiga
+Induktiv va omik xususiyatiga
+Induktiv va sig'im xususiyatiga
+Faqat sig'im xususiyatiga
+1
+
+320. Aeroionoterapiyada davolash maqsadida qanday ionlardan foydalaniladi?
+Yengil va asosan manfiy aeroionlardan
+Yengil va asosan musbat aeroionlardan
+Og'ir va zaryadli aeroionlardan
+Og'ir, zaryadiga bog'liq bo'lmagan aeroionlardan
+1
+
+321. O'tkazgichning qarshiligi birligini ko'rsating va temperatura ortishi bilan u qanday o'zgaradi?
+Om ortadi
+Volt, ortadi
+Amper, kamayadi
+Om, o`zgarmaydi
+1
+
+322. Barcha tibbiyot apparatlaridagi terapevtik kontur nima uchun ishlatiladi?
+Bemorni tok tasiridan himoyalash va asosiy generator bilan induktiv, sig'imli, qarshilikli aloqa o'rnatish uchun
+Asosiy generator bilan sig'imli, induktiv aloqa o'rnatish uchun
+Asosiy generator bilan yuqori chastotada rezonanslash uchun
+Bemorni yuqori kuchlanishli tok tasiridan himoyalash va asosiy generator bilan induktiv aloqa o'rnatish uchun
+1
+
+323. Tok kuchi va kuchlanish birliklarini kursating:
+Amper va Volt
+Amper va Teslo
+Volt va Om
+Genri va Om
+1
+
+324. Doimiy tok qo'llaniladigan usulni tanlang:
+galvanizasiya
+induktotermiya
+elektrokardiografiya
+elektromiografiya
+1
+
+325. Magnitoterapiya apparati qaysi chastotada davolashga asoslangan?
+O'ta yuqori chastotali magnit maydoni tasirida
+Past chastota ya'ni 20 Hz atrofida
+O'rta chastota 200ч500 kHz diapazonida
+Yuqori chastota 30ч300 MHz atrofida
+1
+
+326. EKG da I standart tarmoqni ko'rsating:
+O'Q-ChQ
+(O'Q-ChQ)
+(O'Q-ChQ)
+(O'Q-ChQ)
+1
+
+327. EKG da II standart tarmoqni ko`rsating:
+(O'Q-ChO)
+(O'Q-ChQ)
+(O'Q-ChO)
+(O'O-ChK)
+1
+
+328. EKG da III standart tarmokni kursating:
+(ChQ-ChO)
+(O'K-ChK)
+(O'O-ChO)
+(O'O-ChK)
+1
+
+329. EKG da xammasi bo'lib nechta tarmoq bor?
+12 ta
+6 ta
+9 ta
+3 ta
+1
+
+330. EKG da nechta ko`krak tarmoqlari bor?
+6 ta
+3 ta
+12 ta
+5 ta
+1
+
+331. "Elektrod-teri" oralig'i qarshiligini kamaytiruvchi omillar:
+elektr o`tkazuvchi pastalar, gidrofil qistirmalar
+matoli qistirmalar
+dielektriklar
+kogoz salfetkalar
+1
+
+332. Qon aylanishining elektr modelida yurak, yurak klapanlari va aorta-arteriyalarning analoglarini ko'rsating
+EYuK manbai, to'g'rilagich, kondensator
+Transistor
+R
+induktiv g'altak
+1
+
+333. Qon aylanishining elektr modelida yurak, aorta va periferik qon tomirlarining analoglarini ko'rsating
+EYuK manbai, kondensator, R
+Transistor
+induktiv g'altak
+to'g'rilagich
+1
+
+334. Elektrografiyaning quyidagi turi mavjud:
+elektrokardiografiya
+elektrourografiya
+elektronefrografiya
+elektrosplanxnografiya
+1
+
+335. Organizm ichida tok asosan quyidagilar orqali tarqaladi:
+qon tomirlari, limfa
+teri
+ichki organlar
+yog' kletchatkasi
+1
+
+336. Yurakning qaysi qorinchasi intensivroq ishlaydi va necha marta ko'p ish bajaradi?
+chap 5 marta
+o`ng 5 marta
+o`ng 1 marta
+chap 10 marta
+1
+
+337. Arterial bosimni ulchashda nimalar kerak?
+Fonendoskop Sfigmomanometr
+Sfigmomanometr yoki sfigmotonometr
+Patok-1
+Rezina nokcha
+1
+
+338. Arterial qon bosimini o`lchash usullarini ko`rsating:
+Korotkov
+Rebinder
+Stoks
+UZI
+1
+
+339. Fonokardiografiya tibbiyotda qanday maqsadda ishlatiladi?
+Yurakning faoliyatini tekshirishda
+Nafas olishni tekshirishda
+Oshqozondagi shovqinni yozishda
+Bosh miya faoliyatini yozib olishda
+1
+
+340. Qon bosimini o`lchashda qanday asboblar qo'llaniladi?
+sfigmomanometr
+audiometr
+stalagmometr
+psixrometr
+1
+
+341. Fonokardiografiya nimani faoliyatini o'rganish usuli?
+yurak faoliyatini
+miya faoliyatini
+ichki organlar
+qon aylanishni
+1
+
+342. Laminar oqimda-
+qatlamlar aralashmaydi, katlamlarning tezligi trubaning markaziga tomon ortadi
+qatlamlar aralashadi, katlamlarning tezligi trubaning markaziga tomon ortadi
+uyurmalar xosil buladi
+katlamlar aralashadi
+1
+
+343. Trubaning radiusi ortsa?
+gidravlik qarshilik kamayadi
+suyuqlikning o'zgarmaydi
+gidravlik qarshilik ortadi
+suyuqlikning miqdori kamayadi
+1
+
+344. Laminar oqimda ishqalanish kuchi ...... to'gri proporsional
+tezlik gradiyentiga
+truba radiusiga
+yopishqoqlik koeffisiyentiga
+Zichlikka
+1
+
+345. Laminar oqimning o'rtacha tezligi ..... teskari proporsional:
+truba uzunligiga va yopishqoqlik koeffisiyentiga
+barcha javoblar to'g'ri
+Radiusga
+bosim gradiyentiga
+1
+
+346. EKG asbobining eng asosiy qismlari qaysi qurilmalardan iborat?
+Kirish kuchaytirgich, oziqlantirish bloki, chiqaruvchi qism
+Oziqlantirish bloki, uzatkich, yozish lentasi
+Kirish generatori, rezonans generatori, yozish qurilmasi
+Hamma javoblar ichida to'g'risi yo'q
+1
+
+347. Tibbiyot apparatlari bilan ishlaganda qanday texnik xavfsizlik qoidalariga rioya qilish kerak?
+Bemor va tabobat xodimi uchun elektr xavfsizligini taminlash
+Apparatning ishdan chiqmasligini kuzatish
+Tok va kuchlanishning oshib ketishiga yo'l qo'ymaslik
+Apparatning qizib ketishiga yo'l qo'ymaslik, yerga ulash
+1
+
+348. Magnit moment birligi ko'rsating
+A•M2
+A•M
+A/M
+(A•M)2
+1
+
+349. Atom Bor magnetoni ko'rsating
+0.927*10-23 A•M2
+0.568*10-23 A•M2
+0.727*10-23 A•M2
+0.505*10-23 A•M2
+1
+
+350. Yadroviy Bor magnetoni ko'rsating
+0.505*10-23 A•M2
+0.568*10-23 A•M2
+0.727*10-23 A•M2
+0.927*10-23 A•M2
+1
+
+351. Magnit induksiya birligi ko'rsating
+Teslo
+A•M2
+Vebur
+Jaul
+1
+
+352. Magnit oqimining o'lchov birligini ko'rsating
+Veber
+Teslo
+Jaul
+Tl*m
+1
+
+353. Magnit maydoni tomonidan tok o'tkazgichga ta'sir qiluvchi kuchni ko'rsating
+F-kIBsinβdl
+F – Bsinβdl
+F-qvBsinβdl
+F-qBsinβdl
+1
+
+354. Yurakning magnit maydoni induksiyasining vaqtga bog'liqligini yurak biotoklarining qayd qilish asosidagi diagnostika usulini ko'rsating
+magnitokardiografiya
+elektrokordiografiya
+exokordiografiya
+fonokordiografiya
+1
+
+355. Magnit maydoni deb nimaga aytiladi?
+Maydonga joylashtirilgan harakatlanuvchi elektr zaryadlariga va magnit momentiga ega bo'lgan boshqa qismlarga kuch ta'sir etadi.
+Maydonga joylashtirilgan harakatlanuvchi neytral bo'lgan zarrachalar kuch ta'sir etadi.
+Faqatgina harakatlanuvchi elektr zaryadlariga kuch ta'sir etuvchi maydonga aytiladi.
+Maydonga joylashtirilgan harakatlanuvchi elektr zaryadlariga va magnit momentiga ega bo'lgan boshqa qismlarga kuch ta'sir etmaydi.
+1
+
+356. Magnit moment qanday kattalik?
+Vektor kattalik
+Skalyar kattalik
+O'lchov birliksiz kattalik
+Barcha javoblar tugri
+1
+
+357. 1 Tesla nimaga teng?
+1TL-1N/(A*m)
+1TL-1(N*A)/m
+1TL-1N/(A*m)2
+1TL-1J/(A*m2)
+1
+
+358. Magnit oqimning o'lchov birligi ko'rsating
+1Vb-1Tl*m2
+1Vb-1Tl/m2
+1Vb-1(N*A)/m
+1Vb-1N/(A*m)
+1
+
+359. MRT (magnit-rezonansli tomografiya) - bu
+Noinvaziv (ichki aralashuvsiz) tadqiqot usuli bo'lib, insonning ichki organlarining xolati va strukturasi to'g'risida axborot olish imkoniyatini beradi
+Invaziv usuli bo'lib, insonning ichki organlarining xolati va strukturasi to'g'risida axborot olish imkoniyatini beradi
+Noinvaziv (ichki aralashuvsiz) tadqiqot usuli bo'lib, insonning ichki organlarining xolati va strukturasi to'g'risida axborot olish imkoniyatini yaratib bera olmaydi
+Noinvaziv (ichki aralashuvsiz) tadqiqot usuli bo'lib, organizmdagi biopotensiallarni qayd qilish imkoniyatini beradi
+1
+
+360. Tomografiya nima?
+Tananing ko'rinmas qismi tasvirini yozib olish
+Tananing tasvirini yaqqol ko'rsatish
+Tananing qatlamma-qatlam tasvirini yozib olish
+Tana tasvirini kattalashtirib berish
+1
+
+361. Erkin elektromagnit tebranishlar deb nimaga aytiladi?
+Uzluksiz beriladigan energiya hisobiga sodir bo'ladigan tebranishlarga
+Tashqi tasir natijasida sodir bo'ladigan tebranishlarga
+Tashqi tasirsiz dastlabki to'plangan energiya hisobiga bo'ladigan tebranishlarga
+Past kuchlanishda hosil bo'ladigan tebranishlarga
+1
+
+362. Elektromagnit tebranishlar qayerda hosil bo'ladi?
+Induktiv g'altakda
+Tebranish konturida
+Kondensatorda
+Generatorda
+1
+
+363. UYuCh terapiya apparatlarida qanday chastotani ishlatish qabul qilingan?
+45,68 MHz
+38,68 MHz
+50,68 MHz
+40,68 MHz
+1
+
+364. Mikroto'lqinli terapiyada qanday chastota va to'lqin uzunlikli to'lqinlar qo'l¬laniladi?
+2265 MHz va 10,5 sm
+2296 MHz va 12,6 sm
+2375 MHz va 12,6 sm
+2400 MHz va 10,5 sm
+1
+
+365. UYuCh-terapiyada to'qimaga qaysi fizik faktor tasir etadi?
+Yuqori chastotali uchqunli tok
+Yuqori chastotali elektr maydoni
+Yuqori chastotali magnit maydoni
+Yuqori chastotali kuchlanish
+1
+
+366. UYuCh-terapiya apparati qayerlarda ishlatiladi?
+Diagnostikada, stimulyasiyalashda, profilaktik ishlarda, tok bilan davolashda
+Kam kuchli o'zgaruvchan elektr toki va tebranishlari maydoni bilan davolashda,
+Yuqori chastotali, o'zgaruvchan elektr tebranishlari maydoni bilan davolashda
+Tibbiy profilaktik ishlarda, kam kuchli elektr toki bilan davolashda
+1
+
+367. UYuCh- terapiyada qaysi to'qimalar tez, yaxshi isiydi?
+Elektrolitli
+Dielektriklar
+Barcha to'qimalar
+Teri qatlami
+1
+
+368. Yuqori chastotali terapiya usullarini ko'rsatib bering?
+UYuCh-terapiya, induktotermiya, diatermiya, elektrostimulyasiya, darsonvalizasiya
+Diatermiya, UYuCh-terapiya, galvanizasiya, induktotermiya, darsonvalzasiya
+Darsonvalizasiya, induktotermiya, diatermiya, UYuCh-terapiya, galvanizasiya
+Mikroto'lkinli terapiya, UYuCh-terapiya, galvanizasiya, diatermiya,
+1
+
+369. Jismning temperaturasiga bog'liq bo'lgan holda, nurlanishning .........o'zgaradi.
+Intensivlik va spectral tarkibi
+To`lqin uzunligi va chastotasi
+Chastota va tebranish davri
+Chastota va amplitudasi
+1
+
+370. Yorug'lik tebranishlari davridan ancha kattaroq bo'lgan vaqt davomidagi nurlanishning o'rtacha quvvati ..............................deb qabul qilinadi.
+Nurlanish oqimi
+Magnit oqimi
+Magnit induksiya vektori
+Energetik yorituvchanlik
+1
+
+371. 1 m2 sirtdan chiqayotgan nurlanish oqimiga .................nima deyiladi.
+Energetik yorituvchanlik
+Nurlanish oqimi
+Magnit oqimi
+Magnit induksiya vektori
+1
+
+372. Energetik yorituvchanlikning SI sistemasidagi o'lchov birligi.
+Vt/m2
+Cd
+ZV
+Bk
+1
+
+373. Energetik yorituvchanlik spektral zichligining to'lqin uzunligi bilan bog'lanishiga jismning .................deyiladi.
+Nurlanish spektri
+Spektr
+Issiqlik nurlanish
+Spektral zichlik
+1
+
+374. Jismning nurlanish energiyasining yutish qobiliyati ..........bilan xarakterlanadi.
+Yutish koeffitsiyenti
+Energetik yorituvchanlik
+Nurlanish spektri
+Spektral zichlik
+1
+
+375. Yutilish koeffitsiyenti nimaga bog'liq?
+To'lqin uzunligiga
+Amplitudaga
+Siklik chastotaga
+Zichlikga
+1
+
+376. Barcha chastotalar uchun yutilish koeffitsiyenti birga teng bo'lgan jismlarga ................ jismlar deyiladi.
+Qora
+Kulrang
+Oq
+IQ
+1
+
+377. Qora jism ustiga tushgan nurlarining hammasini ...............
+Yutadi
+Qaytaradi
+Qisman yutadi
+Nurlanishga bog`liq emas
+1
+
+378. Yutilish koeffitsiyenti birdan kichik va ustiga tushuvchi yorug'lik to'lqinining uzunligiga bog'liq bo'lmagan jism .............. jism deyiladi.
+Kulrang
+Qora
+Oq
+Binafsha
+1
+
+379. Nurlanish bilan yutilish orasidagi miqdoriy bog'lanishni kim aniqlagan.
+G.Kirxgof
+Plank
+Stefan-Boltsman
+Vinn
+1
+
+380. Kirxgof qonuni tog`ri keltirilgan javobni ko`rsating.
+Bir xil temperaturada energetik yorituvchanlik spektral zichligining monoxromatik yutilish koeffitsiyentiga nisbati istalgan jismlar uchun, shular qatorida absolyut qora jism uchun ham bir xildir.
+Bir xil temperaturada energetik yorituvchanlik spektral zichligining monoxromatik yutilish koeffitsiyentiga nisbati istalgan jismlar uchun, shular qatorida absolyut qora jism uchun har xildir.
+Har xil temperaturada energetik yorituvchanlik spektral zichligining monoxromatik yutilish koeffitsiyentiga nisbati istalgan jismlar uchun, shular qatorida absolyut kulrang jism uchun ham bir xildir.
+Har xil temperaturada energetik yorituvchanlik spektral zichligining monoxromatik yutilish koeffitsiyentiga nisbati istalgan jismlar uchun, shular qatorida absolyut kulrang jism uchun har xildir.
+1
+
+381. Istalgan jism energetik yorituvchanlik spektral zichligining uning mos monoxromatik yutish koeffitsiyentiga nisbati shu temperaturadagi Absolyut qora jism energetik yorituvchanligi .....................teng:
+Spektral zichligiga
+To`lqin uzunligiga
+Energetik yorituvchanlikga
+Nurlanish spektriga
+1
+
+382. Absolyut qora jismning nurlanishi ..........spektrga ega.
+Tutash
+Uzlukli
+Yo`l-yo`l
+Polasasimon
+1
+
+383. Energetik yorituvchanlik spektral zichligining maksimumi mavjud bo'lib, temperaturaning ortishi bilan u ...........tomon siljiydi.
+Qisqa to'lqinlar
+Katta to`lqinlar
+O`zgarmaydi
+Qisqa chastota
+1
+
+384. Absolyut qora jism energetik yorituvchanligining spektral zichligini-to'lqin uzunligi va temperaturaga bog'lanishini eksperiment qiymatiga mos keluvchi nazariya kimga tegishli.
+Plank
+G.Kirxgof
+Stefan-Boltsman
+Vinn
+1
+
+385. Kim absolyut qora jism energiyani uzluksiz emas, balki diskret (uzlukli) portsiyalarda kvantlarda nurlatadi va yutadi, degan farazni bayon etdi.
+Plank
+G.Kirxgof
+Stefan-Boltsman
+Vinn
+1
+
+386. Stefan-Boltsman doimiysining SI sistemasidagi birligi qaysi qatorda to`g`ri berilgan.
+Vt/(m3/K4)
+Vt/(m2/K3)
+Vt/(m/K)
+Vt/(sm2/K2)
+1
+
+387. Vin doimiysi qaysi qatorda to`g`ri keltirilgan.
+b- 0,28978 • 10-2
+b- 0,28978 • 102
+b- 0,28978 • 10-1
+b- 0,26678 • 10-2
+1
+
+388. Vin doimiysining SI sistemasidagi birligi qaysi qatorda to`g`ri berilgan.
+m·K
+m2·K3
+m·K
+sm·K2
+1
+
+389. Vin qonun absolyut qora jismdan tashqar qaysi jismlar uchun ham bajariladi.
+Kulrang
+Qizil
+Oq
+Yashil
+1
+
+390. Stefan-Boltsman va Vin qonunlari jismlar nurlanishini o'lchash bilan ularning .............. aniqlashga imkon beradi.
+Haroratini
+Namligini
+Qovushqoqligini
+Zichligini
+1
+
+391. Stefan-Boltsman va Vin qonunlari jismlar nurlanishini o'lchash bilan ularning haroratini aniqlashga imkon beradi bu usulning nomini ko`rsating.
+optik pirometriya
+Fotokolorimetriya
+Endoskopiya
+Spektroskopiya
+1
+
+392. Nurlanish bilan yutilish orasidagi miqdoriy bog'lanishni G.Kirxgof qachon aniqlagan?
+1859- yilda
+1869-yilda
+1858-yilda
+1958-yilda
+1
+
+393. Kulrang jism yutilishi koeffisenti alfa uchun keltirilganlardan qaysi biri to'g'ri?
+a < 1
+a +1
+a teng 1
+a > 1
+1
+
+394. Absolyut qora jism yutilish koeffisiyenti uchun keltirilganlardan qaysi biri to'g'ri?
+a teng 1
+a < 1
+a > 1
+a + 1
+1
+
+395. Ko'z sistemasida ikki tomonlama qavariq linzaga o'xshash shaffof va elastik jism........
+gavhar
+muguz parda
+shishasimon jism
+sklera
+1
+
+396. Rang ajratish qobiliyatini yo'qolishi nimaga bog'liq?
+yodopsin sintezining buzilishiga
+rodopsin sintezining buzilishiga
+fotoreseptorlar sonining kamayishiga
+tayoqchalar sonining ortishi va kolbachalar sonining kamayishiga
+1
+
+397. Elektron mikroskopda buyum to'g'risidagi axborotni tashuvchi nima?
+Elektronlar
+Protonlar
+Neytronlar
+Gaz ionlari
+1
+
+398. Yorug'likning kvant tabiatini qaysi xodisalar tasdiqlaydi?
+fotoeffekt, lyuminessensiya
+Sinishi
+Interferensiya
+difraksiya
+1
+
+399. Ko'zdagi kolbachalarning soni qancha?
+7 mln
+9 mln
+7, 5 mln
+8 mln
+1
+
+400. Reograf nima?
+Organizm to'qimalari qismlaridagi aktiv qarshilikni yozib olish usuliga
+To'qimalar qarshiligini o'zgarishini qayd qilishga asoslangan diagnostik usulga
+To'qimalarni impedansini o'lchash va qayd qilish usuliga
+Organizm to'qimalarining tuzilishini aniqlash usuliga
+1
+
+401. Kuz tur pardasidagi fotoreseptorlar qanday nomlanadi?
+kolbachalar, tayokchalar
+Suyuqlik
+Neyronlar
+nerv xujayralari
+1
+
+402. Linza optik kuchining o'lchov birliklari:
+1/m, dioptriya
+Hz
+o'lchovsiz kattalik
+Sm
+1
+
+403. Uzoqdagi jismlarni yaxshi ko'ra olmaslik bilan bog'liq ko'z kamchiligi:
+miopiya
+Slepoy
+Astigmatism
+daltonizm
+1
+
+404. Yaqindagi jismlarni yaxshi ko'ra olmaslik bilan bog'liq ko'z kamchiligi:
+gipermetropiya
+Slepoy
+Miopiya
+yakindan ko'rarlik
+1
+
+405. Otolit nima?
+Uglekisliy kalsiyning mayda kristallardan iborat studenistik massadir
+Faqat oddiy studenistik massa va karbanat kristalchalaridan iborat
+Fosfor kalsiyaning mayda kristallardan iborat studenistik massadir
+Kalsiy fosfat va kalsiy karbanat kristalchalaridan iborat.
+1
+
+406. Ko'zdagi tayoqchalar soni qancha?
+130 mln
+120 mln
+135 mln
+140 mln
+1
+
+407. Tur pardaning periferik kismida joylashgan fotoreseptorlar qanday nomlanadi va ularning umumiy soni nechaga teng?
+tayoqchalar~130*10^6 kolbachalar 7*10^6
+10^6 *130 kolbachalar
+tayoqchalar 10^10 *130
+130*10^8 kolbachalar
+1
+
+408. Qaysi fotoreseptorlar tur pardaning markaziy qismida joylashgan va ularning umumiy soni nechaga teng?
+kolbachalar7*10^6
+tayokchalar 7*10^10
+kolbachalar7*10^10
+tayokchalar 7*10^6
+1
+
+409. Astigmatizm nima?
+ko'rish kamchiligi
+ko'rish yutuqlari
+ko'zning optik kuchi
+fokus masofasi
+1
+
+410. Akkomodasiya bu -
+kuzning moslashishi
+yaqindagi jismlarni aniq ko'rish
+ko'rish kamchiligi
+yaqinda joylashgan jismlarni aniq ko'ra olmaslik
+1
+
+411. Ko'zning tashqi qobig'i qanday nomlanadi?
+sklera
+muguz parda
+to'r parda
+ko'rish nervi
+1
+
+412. Linzalarning qanday turlarini bilasiz?
+yiguvchi, sochuvchi
+barcha javoblar to'g'ri
+Utkazuvchi
+Yutuvchi
+1
+
+413. Linzaning optik kuchi qanday belgilanadi va u nimaga teng?
+D= 1/F
+D= 5/F
+D= 5+F
+D=f/F
+1
+
+414. Normal ko'z uchun eng yaxshi kurish masofasi va minimal kurish burchagi nimaga teng?
+25 sm, 1 minut
+1m, 2 minut
+2,5 sm, 1 minut
+25 m, 2 minut
+1
+
+415. Gavharning o'rtacha ulchami va sindirish ko'rsatkichi qanday?
+2-8 mm, 1,4
+8-10 mm, 1,33
+24 mm, 1.5
+1mm, 1.2
+1
+
+416. Optik zichlikning formulasi: D= ?
+lg(1/ t)
+lg(I/Id)
+lg(Id/Io)
+Io/Id
+1
+
+417. Mikroskop ishlatiladigan klinik usullarni kursating:
+qonning shaklliy elementlarini sanash
+Elektrografiya
+Induktotermiya
+Viskozimetriya
+1
+
+418. Sindirish ko'rsatkichining fizik ma'nosi nima?
+Vakuumdagi yorug'lik tezligining muhitdagi yorug'lik tezligiga nisbatan qancha farqlanishini ko'rsatadi
+Bu tekshirilayotgan jismning optik zichligi havoning optik zichligiga nisbati bilan o'lchanadi
+Tekshirilayotgan muhitning optik zichligini aniqlaydi
+Tekshirilayotgan muhitning to'lqin uzunligini aniqlaydi
+1
+
+419. Tulqin uzunligi 760 dan 380 nm gacha bo'lgan nurlanish nima deyiladi?
+kurinadigan nurlanish
+ultratovush
+rentgen nurlanish
+UB-nurlanish
+1
+
+420. Eng kichik ko'rish burchagi 1 minut bo'lganda nuqtalar orasidagi masofa qanchaga teng bo'lishi kerak?
+70 mkm
+90 mkm
+80 mkm
+72-80 mkm
+1
+
+421. Interferension maksimum kuzatilganda tulqinlarning yo'l farqi nimaga teng bo'ladi?
+yarim tulqin uzunligini juft soniga
+tulqinlarning yarim soniga
+yarim tulkin uzunligini tok soniga
+tulkin uzunligining yarmiga
+1
+
+422. Yorug'lik dispersiyasi qanday kattaliklarning bog'liqlik xodisasi?
+sindirish kursatkichi, tulkin uzunligi
+tulqinlarni turli tomonga tarqalishi
+utkazish koeffisiyenti
+konsentrasiya
+1
+
+423. Difraksion panjarada qushni tirkishlar markazlari orasidagi masofa ... deyiladi.
+panjara davri, panjara doimiysi
+Qaytarish
+sindirish kursatkichi
+shaffoflik
+1
+
+424. Difraksion panjara formulasiga ko'ra tulqin uzunligi to'g'ri proporsional:
+panjara doimiysiga, difraksiya burchagi sinusiga
+difraksiya burchagi tangensiga
+Intensivlikka
+maksimumlar tartibiga
+1
+
+425. Agar tulqinlarning yul farqi yarim tulqin uzunligini juft soniga teng bo'lsa, nima ko'zatiladi?
+interferension maksimum
+sindirish kursatkichi
+interferension minimum
+korong'u chiziq
+1
+
+426. Golografiya - qanday usul?
+tasvirni kayta tiklash, yozib olish usuli
+tulkinlarning pasayishi
+tulkinlarning kushilishi
+tulkinlarning kuchayishi
+1
+
+427. Quyidagi xodisalardan qaysinisi murakkab oq yorug'likni spektrga ajratishga imkon beradi?
+dispersiya, interferensiya
+Sinishi
+yorug'likning yutilishi
+kutblanish
+1
+
+428. Yorug'lik difraksiyasi bu -
+to'lqinni to'g'ri chiziqli yo'nalishdan og'ishi, to'lqinni to'siqni aylanib o'tish hodisasi
+to'lqinni to'g'ri chiziqli yo'nalishda tarqalishi
+kogerent to'lqinlarning ko'shilishi
+n ni lyambdaga bog'liqlik xodisasi
+1
+
+429. To'lqin uzunligi 760 dan 380 nm gacha bo'lgan nurlanish nima deyiladi?
+ko'rinadigan yorug'lik nurlanish
+UZI
+rentgen nurlanish
+UB-nurlanish
+1
+
+430. Yorug'lik bir muhitda ikkinchi muhitga o'tganda qaysi kattaliklari o'zharadi?
+To'lqin uzunligi va tezligi
+To'lqin uzunligi va chastotasi
+Chastota va amplitudasi
+Zichligi va amplitudasi
+1
+
+431. To'lqin uzunligi bir xil bo'lgan to'lqinlar (................) deyiladi.
+monoxromatik
+Kogerent
+Qutblangan
+qutblanmagan
+1
+
+432. Interferensiya - bu kogerent tulqinlarning ustma-ust tushishi natijasida tulqinlarning
+kuchayishi, susayishi
+Qaytishi
+uzgarmasligi
+sunishi
+1
+
+433. Quyidagi hodisalardan qaysinisi murakkab oq yorug'likni spektrga ajratishga imkon beradi?
+dispersiya, interferensiya, difraksiya
+yorug'likning yutilishi, difraksiya
+sochilish, interferensiya
+qaytish, dispersiya
+1
+
+434. Yorug'likning dispersiyasi deb nimaga aytiladi?
+Sindirish ko'rsatkichining chastotaga bog'liqligi
+Optik tizim ta'minlaydigan tasvirning noaniqligi
+Tekshiruv yo'nalishiga qarab ayrim jismlarning ranglarini o'zgartirish xususiyati
+To'lqinlarning to'siqlarni aylanib o'tish
+1
+
+435. Sovun pardasining turli ranglarda tovlanishini qanday tushunasiz?
+Interfrensiya hodisasi
+Difraksiya hodisasi
+Tabiat hodisasi
+Dispersiya hodisasi
+1
+
+436. Difraksiya so'zi qanday ma'noni anglatadi ?
+Aylanib o'tish
+To`gridan-to`g `ri o`tish
+Yorug`likning o`tishi
+Sinib o`tish
+1
+
+437. Difraksion panjara bu ?
+shaffof bo'lmagan oriliqlar bilan ajratiladigan tirqishlar sistemasi.
+shaffof bo'lgan oriliqlar bilan ajratiladigan tirqishlar sistemasi.
+Tirqishlar orasidagi masofa.
+Tirqishlar orasidagi eng kichik masofa.
+1
+
+438. Difraksiya natijasida ...................... hosil bo'ladi
+rentgen nurlari
+Issiqlik nurlari
+Spektr nurlari
+IQ nurlari
+1
+
+439. Difraksion panjaralar spektral analiz asboblarida (spektrograflarda va spektrometrlarda) murakkab spektral nurlar dispersiyalab beruvchi ................ o'rnida ham ishlatiladi.
+Prizma
+Ko`zgu
+Linza
+Ko`z oynak
+1
+
+440. Yorug'likning to'g'ri chiziq bo'ylab tarqalish qonuni buzilishi yorug'lik ......................
+Difraksiyasi
+Interfrensiyasi
+Dispersiyasi
+Spektroskopiyasi
+1
+
+441. Difraksiya hodisasi .......................................prinsipi yordamida tushuntiriladi.
+Gyugens-Frenel
+Plank
+Bo`r
+Stefan-Boltsman
+1
+
+442. Gyugens-Frenel prinsipi quyidagicha ta'riflanadi
+To'lqin yetib borgan har qanday nuqta ikkilamchi to'lqin manbai bo'lib hisoblanadi. Bu manbalardan chiqqan yorug'lik nurlari kelib tushgan har bir nuqtada interferensiya hodisasi kuzatiladi.
+To'lqin yetib borgan har qanday nuqta ikkilamchi to'lqin manbai bo'lib hisoblanadi. Bu manbalardan chiqqan yorug'lik nurlari kelib tushgan har bir nuqtada dispersiya hodisasi kuzatiladi.
+To'lqin yetib borgan har qanday nuqta birlamchi to'lqin manbai bo'lib hisoblanadi. Bu manbalardan chiqqan yorug'lik nurlari kelib tushgan har bir nuqtada interferensiya hodisasi kuzatiladi.
+To'lqin yetib borgan har qanday nuqta birlamchi to'lqin manbai bo'lib hisoblanadi. Bu manbalardan chiqqan yorug'lik nurlari kelib tushgan har bir nuqtada dispersiya hodisasi kuzatiladi.
+1
+
+443. Difraksiya ................................ega ekanligini isbotlovchi hodisadir
+Yorug'lik to'lqin xossasiga
+Yorug'lik elektomagnit xossasiga
+Yorug'lik elektr xossasiga
+Yorug'lik sinish xossasiga
+1
+
+444. Qo'yidagi tekshirish metodlarining qaysi birini asosida yorug'likning sochilishi yotadi?
+yorug'likning sochilishi
+yorug'likning yutilishi
+to'la ichki qaytish
+yorug'likning sinishi
+1
+
+445. Qo'yidagi yorug'lik hodisalarining qaysi biri Reley qonunida tushuntiriladi?
+sochilish
+Difraksiya
+Qutblanish
+interferensiya
+1
+
+446. Qo'yidagi tekshirish metodlarining qaysi birini asosida yorug'likning sochilishi yotadi?
+nefelometriya
+Polyarimetriya
+Refraktometriya
+fotometriya
+1
+
+447. Refraktomertiya asosida qaysi hodisa yotadi?
+yorug'likning sinishi
+yorug'likning sochilishi
+yorug'likning yutilishi
+yorug'likning difraksiyasi
+1
+
+448. Yorug'lik moddadan o'tgan sari uning intensivligi .....................
+eksponensial kamayadi
+Kamayadi
+chiziqli kamayadi
+qalinligiga proporsional ortadi
+1
+
+449. Yutilish koeffisiyentining SI sistemasidagi birligini ko'rsating:
+O'lchov birligiga ega emas
+sm-1
+m-3
+O'lchov birligiga ega
+1
+
+450. Yorug'likning sochilishi nima va uning zaruriy shartini ko'rsating:
+barcha yo'nalishlarda tarqalishi, bir jinsli bo'lmagan muxitning bo'lmasligi
+barcha javoblar to'g'ri
+tulqinlarning qushilishi
+n ni ? daga bo'li'lik xodisasi
+1
+
+451. Quyidagi xodisalardan qaysinisi yorug'likning sochilishiga ta'luqli?
+xira muxitlarda sochilish, molekulyar sochilish
+molekulyar yutilish
+yorug'likni moddadan utishi
+aralashmalarda yutilish
+1
+
+452. Reley qonuniga ko'ra sochilgan yorugliq intensivligi?
+tulqin uzunligining turtinchi darajasiga teskari proporsional
+to'g'ri proporsional
+tulqin uzunligiga
+shaffoflikka
+1
+
+453. Signalizasiya maqsadida ....... nurlar qullaniladi, chunki .........
+qizil, sochilishi kichik
+sariq, sochilishi kichik
+sarik, sochilishi kata
+ko'k, sochilishi katta
+1
+
+454. Qutblangan yorug'likni oluvchi va analiz qiluvchi qurilma qanday nomlanadi?
+Polyarizator
+barcha javoblar to'g'ri
+Polyarimetr
+saxarimetr
+1
+
+455. Qanday moddalar qutblanish tekisligini aylantirish qobiliyatiga ega?
+optik aktiv moddalar, qand eritmalari
+kand eritmalari
+bo'yalgan eritmalar
+toza gazlar
+1
+
+456. Optik aktiv moddalarni qutblanish tekisligini aylantirish qobiliyatiga asoslangan usullar:
+Polyarimetriya, saxarimetriya
+barcha javoblar to'g'ri
+Kolorimetriya
+nefelometriya
+1
+
+457. Optik aktiv moddalarni qutblanish tekisligini aylantirish burchagi bog'liq:
+moddaning tabiatiga, konsentrasiyaga
+barcha javoblar to'g'ri
+eritma ustunining uzunligiga
+xajmga
+1
+
+458. Refraktometriya usuli yordamida aniqlanadi ...
+sindirish ko'rsatkichi, konsentrasiya
+xajm
+strukturalarning ulchami
+rang
+1
+
+459. Yorug'likni yutilish qonunlarini kursating:
+Buger-Lambert-Ber
+Vin
+Reley
+Malyus
+1
+
+460. Moddadan utgan yorug'lik intensivligi
+eksponensial, kamayadi
+o'zgarmaydi
+Ortadi
+chizikli
+1
+
+461. Konsentrasion kolorimetriya asosida qanday hodisa yotadi?
+yorug'likning yutilishi
+yorug'likning sinishi
+Difraksiya
+interferensiya,
+1
+
+462. Ber qonuni qanday kattaliklarning bog'liqligini ifodalaydi?
+yutilish koeffisiyenti, konsentrasiya
+Zichlik
+Massa
+optik zichlik
+1
+
+463. Utkazish koeffisiyenti bu...?
+I/Io
+I-Io
+Io/I
+Io*Id.
+1
+
+464. Optik zichlik to'g'ri proporsional
+konsentrasiyaga
+o'tkazish koeffisiyentiga
+Temperaturaga
+chastotaga
+1
+
+465. Yorug'lik intensivligining kamayishi qaysi qonunga bo'ysinadi?
+Eksponensial
+Eksponensialmas
+To'g'ri o'zgarish qonuniga
+Ekvipotensial
+1
+
+466. Yorug'lik intensivligini kamayishi qaysi xolda to'g'ri yozilgan?
+I=Io*EXP(-k*l)
+lnI+lnIo= - k*l
+lnI-lnIo= k*l
+lnIo+lnI= k*l
+1
+
+467. Suyuqlikning yorug'lik nurini o'tkazish koeffisenti qaysi xolda to'g'ri yozilgan?
+t=I/Io
+t=Io/I
+t=I*Io
+t=I-Io
+1
+
+468. Suyuqlik moddasining optik zichligi qanday hisoblanadi?
+D=lg(1/t)
+D=lgt2
+D=1/t
+D=lgt
+1
+
+469. Moddaning konsentrasiyasi uning qalinligiga qanday bog'liq?
+To'g'ri proporsional
+Teskari proporsional
+Eksponensial
+Ekvipotensial
+1
+
+470. Monoxromatik yutilish koeffisiyenti nimalarga bog'liq?
+Konsentrasiyasiga
+Chastota ? ga
+Tebranish davri T ga
+Moddaning xossasiga
+1
+
+471. Agar vakuumdagi yorug'lik tezligi c = 3 • 10^8m/s bo'lsa, sindirish ko'rsatkichi n = 1,2 bo'lgan muhitda yorug'lik tezligini toping
+2,5 • 10^8 m / s
+2.7 • 10^8 m / s
+2.3 • 10^8 m / s
+2.1 • 10^8 m / s
+1
+
+472. Plunger kolorimetrida optik kyuvetalar uzunliklari nisbati lct/lx=1,5 agar standart eritmaning konsentratsiyasi Cct = 10% bo'lsa, o'rganilayotgan eritmaning kontsentratsiyasi qanday?
+15%
+14%
+14,5%
+13%
+1
+
+473. Moddaning yorug'likni yutishi uning atomlari (molekulalari) ... o'tgandan keyin sodir bo'ladi
+Energiyasi kamroq bo'lgan energy holatidan ko'proq energiya holatiga
+Energiyasi ko'proq bo'lgan energy holatidan kamroq energiya holatiga
+Yorug'likning yutilishi atomlardagi (molekulalardagi) jarayonlar bilan bog'liq emas
+Asosiy holatda
+1
+
+474. Atomlar va molekulalar ma'lum bir vaqt statsionar holatda bo'lishlari mumkin
+Ular doimiy intensivlik bilan energiya chiqaradilar
+Bir xil chastotadagi fotonlar shaklida energiya chiqaradilar
+Energiya chiqarmaydilar ham, yutmaydilar ham
+Qisman energiya yutadilar
+1
+
+475. Elektron muvozanat sharoitida 1 rentgenning ta'sir qilish dozasi nechi radga teng?
+0,877 radga.
+0,977 radga
+0,777 radga
+0,677 radga
+1
+
+476. Odam uchu xafli nurlanish dozasi qancha?
+5 ber.
+60 ber.
+125 ber.
+500 ber.
+1
+
+477. Radiatsiadan ximoyalanishning qanday turlari bor?
+Masofadan
+Material yordamida.
+Vaqt
+Xammasi to'g'ri.
+1
+
+478. Geriy nimaning o'lchov birligi?
+Nurlanishning yutulgan dozasi?
+Nurlanish dozasi quvvati.
+Yutulgan doza.
+Ekispzotsion doza.
+1
+
+479. Zivert nimaning o'lchov birligi?
+Yutulgan doza.
+Ekispozitsion doza.
+Ekvolent doza.
+Nurlanish dozasi.
+1
+
+480. Tirik organizimga bir xil energiya miqdorni olib kelayotgan nurlarning aysi biri kuchli xisoblanadi?
+a
+Я
+?
+l
+1
+
+481. Sog'lom shaxslarni rentgenologik profilaktik tibbiy va ilmiy tadqiqotlar o'tkazishda yillik samarali doz necha meV dan oshmasligi kerak.
+1 meV.
+2 meV.
+3 meV.
+meV.
+1
+
+482. Avtoradiografiya nima?
+Ionlashtiruvchi nurlanishning azolardagi taqsimotini aniq o'lchovchi usul
+Gamma tomografga o'xshash gamma terapiya nurlovchi usul
+Ionlashtiruvchi nurlanish biiologik to'qimalarni aniq nurlovchi usul
+Barcha javoblar to`g`ri
+1
+
+483. Birinchi Nobel mukofoti kimga takdim etilgan?
+Rentgen V.K.
+Mak-Kormak
+Xaunsfild G.
+Volitsin V
+1
+
+484. Quyosh radiatsiyasi aktivligini o'lchaydigan qurilma nomi?
+Aktinometr
+Polyarimetr
+Saharimetr
+Pirometriya
+1
+
+485. Qattiq rentgen nurlanishi deb nimaga aytiladi?
+Qisqa to'lqinli rentgen nurlanishlariga
+Uzun to'lqinli rentgen nurlanishlariga
+Qaytgan nurlanishlarga
+Yutilgan nurlanishlarga
+1
+
+486. Yumshoq rentgen nurlanishi deb nimaga aytiladi?
+Uzun to'lqinli nurlanishlarga
+Qisqa to'lqinli nurlanishlarga
+Moddadan o'tgan nurlanishlarga
+Yutilgan nurlanishlarga
+1
+
+487. Rentgenodiagnostika uchun qanday energiyali fotonlardan foydalaniladi?
+(60ч120) keV
+(70ч100) keV
+(60ч130) keV
+(80ч110) keV
+1
+
+488. Tomografiya nima?
+Tananing qatlamma-qatlam tasvirini yozib olish
+Tananing tasvirini yaqqol ko'rsatish
+Tananing ko'rinmas qismi tasvirini yozib olish
+Tana tasvirini kattalashtirib beris
+1
+
+489. Rentgenografiyada nima qilinadi?
+Tasvir rentgenoplenkaga tushiriladi
+Fotoplenkaga tasvir tushiriladi
+Plastinkaga tasvir tushiriladi
+Tasvir plenka orqali ekranda kuzatiladi
+1
+
+490. Angiografiya- bu....
+Qon tomirlarini kontrastli rentgenologik tekshirish usuli.
+Bosh miya kontrastli rentgenologik tekshirish usuli.
+Muskullar kontrastli rentgenologik tekshirish usuli.
+Opka kontrastli rentgenologik tekshirish usuli.
+1
+
+491. Rentgen suyagi- bu...
+Artikulyar sistema jarohatlar, ortopedik kasalliklar diagnostikasi, suyak tizimidagi nuqsonlarni tuzatish uchun ishlatiladi.
+Muskullar sistema jarohatlar, ortopedik kasalliklar diagnostikasi, suyak tizimidagi nuqsonlarni tuzatish uchun ishlatiladi.
+Bosh miya sistema jarohatlar, ortopedik kasalliklar diagnostikasi, suyak tizimidagi nuqsonlarni tuzatish uchun ishlatiladi.
+Qon tomir sistema jarohatlar, ortopedik kasalliklar diagnostikasi, suyak tizimidagi nuqsonlarni tuzatish uchun ishlatiladi.
+1
+
+492. Ko'krak qafasining rentgenologik diagnostikasi uchun doz
+0,04-0,09,
+0,03-0,09,
+0,04-0,08,
+0,02-0,09,
+1
+
+493. Rentgen nuri nima?
+To'lqin uzunligi 400nm dan 760 nm gacha bo'lgan elektromagnit to'lqindir
+Elektronlar oqimi
+To'lqin uzunligi 80 nm dan 10-6 nm gacha bo'lgan elektromagnit to'lqinlar.
+Chastatasi n20kHz yuqori bo'lgan elektromagnit to'lqin.
+1
+
+494. Rentgen nurlarning qanday turlari mavjud?
+Xaraktristik qattiq.
+Xaraktristik oq.
+Oq va yumshoq.
+Qattiq
+1
+
+495. Jigarning kompyuter tomografiyasi qay xollarda amalga oshiriladi?
+Jigarda o'sma, siroz, xo'ppoz, kistalar, shuningdek, sariqlik paydo bo'lishi, jigarning kattalashishi, jarohatlar mavjudligiga shubha qilingan taqdirda amalga oshiriladi.
+Jigarda o'sma, jarohatlar mavjudligiga shubha qilingan taqdirda amalga oshiriladi.
+Sariqlik paydo bo'lishi, jarohatlar mavjudligiga shubha qilingan taqdirda amalga oshiriladi.
+Jarohatlar mavjudligiga shubha qilingan taqdirda amalga oshiriladi.
+1
+
+496. KT skanerlarining asosiy afzalligi nimalardan iborat bo'ladi?
+Ular sog'lom va kasal to'qimalarni, hatto nurlarning yutilishidagi minimal farq bilan ham aniq ajrata oladi.
+Ular kasal to'qimalarni, hatto nurlarning yutilishidagi minimal farq bilan ham aniq ajrata oladi.
+Ular faqat sog'lom to'qimalarni, hatto nurlarning yutilishidagi minimal farq bilan ham aniq ajrata oladi.
+KT ning avzaliklari yo'q.
+1
+
+497. 2D rekonstruksiya- bu......
+Ma'lumotlar birinchi bo'lib sinogrammalarga aylantiriladi, ular bir-biridan mustaqil hisoblangan va tizim o'qiga perpendikulyar bo'lgan kesmalarning proeksiyasi haqidagi ma'lumotlardir.
+Ma'lumotlar birinchi bo'lib sinogrammalarga aylantrolmaydi, ular bir-biridan mustaqil hisoblangan va tizim o'qiga perpendikulyar bo'lgan kesmalarning proeksiyasi haqidagi ma'lumotlardir.
+Ma'lumotlar birinchi bo'lib sinogrammalarga aylantiriladi,
+Ular bir-biridan mustaqil hisoblangan va tizim o'qiga perpendikulyar bo'lgan kesmalarning proeksiyasi haqidagi ma'lumotlardir.
+1
+
+498. 3D rekonstruksiya usuli bu....
+Javob chiziqlarining tizim o'qiga perpendikulyar bo'lishini talab qilmaydigan qayta qurish usulidir.
+Perpendikulyar bo'lishini talab qilmaydigan qayta qurish usulidir.
+Javob chiziqlarining tizim o'qiga perpendikulyar bo'lishini talab qiladigan qayta qurish usulidir.
+Javob chiziqlarining tizim o'qiga parallel bo'lishini talab qilmaydigan qayta qurish usulidir.
+1
+
+499. Sinogramma -bu....
+Obyekt tilimning barcha bir o'lchovli proeksiyalarini proeksiya burchagi funksiyasi sifatida ikki o'lchovli tasvirlash.
+Obyekt tilimning barcha bir o'lchovli proeksiyalarini proeksiya burchagi funksiyasi sifatida bir o'lchovli tasvirlash.
+Obyekt tilimning barcha bir o'lchovli proeksiyalarini proeksiya burchagi funksiyasi sifatida ikki o'lchovli tasvirlash.
+Obyekt tilimning barcha bir o'lchovli proeksiyalarini proeksiya burchagi funksiyasi sifatida Bir o o'lchovli tasvirlash.
+1
+
+500. Rentgen nurlanishi deb nimaga aytiladi?
+Rentgen nurlanishi deb uzunligi (80ч10-5 ) nm gacha bo'lgan elektromagnit to'lqinlarga
+Rentgen nurlanishi deb uzunligi (80ч10-8) nm gacha bo'lgan elektromagnit to'lqinlarga
+Rentgen nurlanishi deb uzunligi 10-9 nm dan katta bo'lgan elektromagnit to'lqinlarga
+Rentgen nurlanishi deb uzunligi 10-10 nm dan kichik bo'lgan elektromagnit to'lqinlarga
+1
+
+501. Rentgenodiagnostika uchun qanday energiyali fotonlardan foydalaniladi?
+(60ч120) keV
+(70ч100) keV
+(60ч130) keV
+(80ч110) keV
+1
+
+502. Termografiya qanday usul?
+Odam tanasi turli qismlari nurlanishini qayd qilish va haroratini aniqlash, tashxis usuli
+Axoli tanasi turli qismlari nurlanishini qayd qilish va haroratini ommaviy ko'zdan kechirish usuli
+Axolini ommoviy salomatligini ko'zdan kechirish va diagnostika usuli
+Axolini ommaviy tekshirishda zararsiz diagnostika usuli
+1
+
+503. Komp'yutorli rentgen-tomografiyani kimlar kashf etgan?
+Xaunsfild va Mak-Kormak
+Mak-kormak va Tomson
+Rentgen va Mak-kormak
+Xaunsfild va Rrentgen
+1
+
+504. Rentgenografiyada nima qilinadi?
+Tasvir rentgenoplenkaga tushiriladi
+Fotoplenkaga tasvir tushiriladi
+Plastinkaga tasvir tushiriladi
+Tasvir plenka orqali ekranda kuzatiladi
+1
+
+505. Lazerning ixtirochilari kimlar?
+Basov, Proxorov, Tauns
+Basov, Bor, Tauns
+Nyuton, Proxorov
+Stoletov, Eynshteyn
+1
+
+506. Lazerlarning tibbiyotda qullanishini ko'rsatib bering?
+Terapiyada, jarrohlikda, stamotologiyada, oftolmologiyada
+Jarrohlikda, oftolmologiyada, terapiyada, urologiyada
+Stamotologiyada, oftolmologiyada, terapiyada, urologiyada
+Oftolmologiyada, terapiyada, urologiyada, ginekologiyada
+1
+
+507. Lazer nurlanishi qanday sodir bo'ladi?
+Induksiyalangan nurlanishda
+Induksiyalanmagan nurlanishda
+Uyg'onmagan atomlarda
+Qutblangan nurlanishlarda
+1
+
+508. Lazer nurlanishining xususiyati qanday?
+Monoxromatik va kogerent
+Nurlanish quvvati past, qutblangan
+Monoxromatik va kogerent emas
+Kogerent emas, qutblanmagan
+1
+
+509. Chiqish yorug'lik oqimini hosil qiladigan qurilma:
+Optik resonator
+Qattiq jismli muhit
+Nakachka tizimi
+Faol muhit
+1
+
+510. Kogerentlik - bu ...
+To'lqinning chastota, fazaviy va qutblanish xarakteristikalarini saqlash xususiyati
+Dori vositalarining organizmga ta'siridan kelib chiqadigan murakkab reaktsiyalarto'plamidagi asosiy bosqich
+Yorug'likni aks ettirish hodisasi
+Ko'ndalang to'lqinda qo'zg'alish taqsimlanishi simmetriyasining buzilish hodisasi
+1
+
+511. Lazer nurlanishining (LI) biologik ob'ektga bo'lgan issiqlik ta'siri quyidagilar bilan birga kechadi:
+Qon tomirlarining buzilishi
+Haroratning pasayishi
+To'qima koagulyatsiyasi
+Harorat ko'tarilishi
+1
+
+512. Lazerli terapevtik protsedura davomiyligi ...
+5-10 min
+4-7 min
+1-2 min
+20-30 min
+1
+
+513. Lazer nurlanishi dermatologiyada quyidagi kasalliklarni davolashda qo'llaniladi:
+Qalqonsimon bezning xavfli bo'lmagan o'smalarida
+Terining xavfli bo'lmagan o'smalarida
+Yiringli granulemalarda
+So'gal
+1
+
+514. Lazer generatsiyasi yo'nalishini hosil qilish uchun lazer elementidan foydalaniladi -
+Optik resonator
+Botiq ko'zgu
+Yassi ko'zgu
+Razryad trubkasi
+1
+
+515. Hujayra yadrosi ishtirokida yadro generatorining gipotezasi:
+"Yagron" gipotezasi
+"Kloto" gipotezasi
+"NELVA" gipotezasi
+"EPKY" gipotezasi
+1
+
+516. Birinchi kvant generatori qanday nomlangan?
+Mazer
+Lazer
+Yagron
+Yatagan - 1
+1
+
+517. Birinchi gaz lazeri nima asosida yaratilgan?
+Neon asosida
+Geliy va neon atomlarining aralashmasi asosida
+Geliy asosida
+Karbonat angidrid asosida
+1
+
+518. Tibbiy lazerlarning quvvat zichligi diapazoni:
+18 tartibli
+15 tartibli
+16 tartibli
+21 tartibli
+1
+
+519. Tibbiyotda ishlatiladigan lazerlarning vaqt oralig'i qanday?
+10 s; 1015 s
+109 s; 1016 s
+102 s; 104 s
+10 s; 1019 s
+1
+
+520. Lazer nurlanishining vaqt diapozoni qancha?
+19
+18
+17
+15
+1
+
+521. Oftalmologiyada lazer nurlarining birinchi qo'llanilishi quyidagilarga bog'liq edi:
+Tur pardaning siljishi
+Glaukomni davolash
+Kataraktani davolash
+Diabetik retinopatiyani davolash
+1
+
+522. Neyroxirurgiyada qo'llaniladigan asbob:
+Lazer "skalpel"
+Yoqut lazer
+Mis bug 'lazeri
+Argon lazer
+1
+
+523. Lazerli skalpellar qacho paydo bo'lgan:
+20-asrning 70-yillarida
+19-asr oxirida
+19-asr o'rtalari
+20-asr boshlarida
+1
+
+524. Lazer quvvatini oshirish uchun nay ichiga ... joylashtirilgan.
+Ko'zguli resonator
+Kuchaytirgich
+To'q rangli resonator
+Mis silindr
+1
+
+525. Kvant elektronikasi bu....
+kvant sistemalarining majburiy nurlanishlaridan foydalanib elektromagnit tebranishlarni kuchaytirish va generatsiyalash metodlarini o'rgatadi.
+kvant sistemalarining majburiy nurlanishlaridan foydalanib elektromagnit tebranishlarni kuchaytirish va generatsiyalash metodlarini o'rgatmaydi.
+kvant sistemalarining majburiy nurlanishlaridan foydalanish.
+elektromagnit tebranishlarni kuchaytirish va generatsiyalash metodlarini o'rgatadi
+1
+
+526. nechinchi yilda ko'rinuvchi diapazonda ishlovchi birinchi kvant generatori lazer yaratildi:
+1960- yilda
+1950- yilda
+1940- yilda
+1970- yilda
+1
+
+527. zangori-sariq lazer necha nm bo'ladi:
+532 nm
+810 nm
+632 nm
+460 nm
+1
+
+528. lazer nuri bu....
+fotonlar yordamida juda ko'p fotonlar hosil qilinadigan zanjir reaksiyasidir.
+fotonlar yordamida juda ko'p fotonlar hosil qilinadigan zanjir reaksiyasi emas.
+zanjir reaksiyasidir.
+fotonlar yordamidagi zanjir reaksiyasidir.
+1
+
+529. infraqizil lazeri necha nm bo'ladi:
+810 nm
+632 nm
+460 nm
+628 nm
+1
+
+530. onkologik kasalliklarni davolashda, YAG-lazerlar necha nm bo'ladi:
+1064nm
+532 nm
+810 nm
+632 nm
+1
+
+531. Klinik amaliyotda qanaqa lazerlar qo'llaniladi:
+neodimli va SO2-lazerlar
+yoqut lazer
+mis bug 'lazeri
+argon lazer
+1
+
+532. Lazer nurlanishi to'lqin uzunligi necha mkmli qanday nurlanish bo'ladi:
+0,2 ... 1000 mkm bo'lgan elektromagnit nurlanishdir:
+0,2....100 mkm bo'lgan elektromagnit nurlanishdir:
+0,2....2000 mkm bo'lgan elektromagnit nurlanishdir:
+0,2....500 mkm bo'lgan elektromagnit nurlanishdir:
+1
+
+533. OKG nima?
+Optik kavant gineratorlar
+Ossilyator kuchaytirgich generatsiyasi
+Olam koinot galaktika
+T.j. yo'q
+1
+
+534. Mazer bu-....
+yuqori yo'nalganlikka ega bo'lgan o'zgarmas aniq chastotada quvvatli kogerent elektromagnit nurlanish hosil qiluvchi qurilma
+nurlanishni o'lchaydigan asbob
+Kichik quvvatli to'lqin
+Nurlanish birligi
+1
+
+535. Sindirish ko'rsatkichining XBS dagi birligi nima?
+Birliksiz kattalik
+m/s
+Radian
+m/s2
+1
+
+536. Linza kattalashtirishining XBS dagi birligi nima?
+Birliksiz kattalik
+Metr
+Dioptriya
+1/m
+1
+
+537. Miopiya kassaligida qanaqa ko`z oynak tavsiya qilinadi?
+Sochuvchi
+Yig`uvchi
+Lupadan
+Silindrik
+1
+
+538. Gipermetropiya kassaligida qanaqa ko`z oynak tavsiya qilinadi?
+Yig`uvchi
+Lupadan
+Silindrik
+Sochuvchi
+1
+
+539. Zamonaviy mikroskoplarda u/2 burchakning maksimal qiymatini ko`rsating?
+700
+800
+900
+1000
+1
+
+540. Optikaning yorug`lik va tasvirni yorug`lik o`tkazgichlar bo`yicha uzatishini ko`rib chiquvchi bo`limiga ............optika deyiladi.
+Tolali
+Fizik
+Geometrik
+Kvant
+1
+
+541. Ultramikroskopiya qanaqa usul?
+Bu o`lchamlari mikroskopning ajrata olish chegarasidan tashqarida yotgan zarrachalarni payqash usuli.
+Bu o`lchamlari mikroskopning ajrata olish chegarasida bo`lgan zarrachalarni payqash usuli.
+Bu o`lchamlari teleskopning ajrata olish chegarasidan tashqarida yotgan zarrachalarni  payqash usuli.
+Bu o`lchamlari teleskopning ajrata olish chegarasida bo`lgan zarrachalarni payqash usuli.
+1
+
+542. Ultramikroskopiyada o`lchami qanchagacha bo`lgan zarrachalarni qayd etish imkoni mavjud?
+2mkm
+3mkm
+1mkm
+5mkm
+1
+
+543. Ultramikroskopiyadan sanitariya-gigiyenada nima maqsadlarda foydalaniladi?
+Havo tozaligini aniqlash uchun
+Namlik miqdorini aniqlash uchun
+Kislorod miqdorini aniqlash uchun
+Zarrachalar miqdorini aniqlash uchun
+1
+
+544. Ko`zning ajrata olish qobiliyatini tasvirlash uchun nimadan foydalaniladi?
+Eng kichik ko`rish burchagidan
+Akkomadatsiyadan
+Aberatsiyadan
+Astigmatizmdan
+1
+
+545. Interferensiya refroktometri nima mqsadda ishlatiladi?
+Zararli gazlar mavjudligini aniqlashda
+Suyuqliklarning sindirish ko`rsatgichini aniqlashda
+Chang zarrachalarining miqdorini aniqlashda
+Azot miqdorini aniqlashda
+1
+
+546. Interferometr yordamida Maykelson nimani isbotlagan?
+Yorug`likning tezligi Yer harakatiga bog`liq emasligini
+Yorug`likning tezligi Yer harakatiga bog`liqligini
+Yorug`likning tezligi Quyosh harakatiga bog`liq emasligini
+Yorug`likning tezligi Quyosh harakatiga bog`liqligini
+1
+
+547. D.Gabor tamonidan Golografiya g`oyasi dastlab qachon tavsiya etilgan?
+1948-yilda
+1949-yilda
+1947-yilda
+1946-yilda
+1
+
+548. Golografiya obyekt haqida, buyumdan sochilgan to`lqinlarning qaysi kattaliklari hisobga olingan holda to`laroq  ma`lumotlarni qayd etish va qaytadan tiklashga imkon beradi.
+Amplituda va fazalari
+Amplituda va to`lqin uzunligi
+Amplituda va chastota
+Amplituda va siklik chastota
+1
+
+549. Gologragiya maqsadlarida qanaqa to`lqindan foydalaniladi?
+Kogorent
+Nokogorent
+Monoxromatik
+Kogorent va monoxromatik
+1
+
+550. Difraksion panjaraga oq yorug`lik tushsa, danday jarayon kuzatiladi?
+Har bir bosh maksimum, markazdan boshqa spektrga ajraladi.
+Har bir bosh minimum, markazdan boshqa spektrga ajraladi.
+Har bir toq maksimum, markazdan boshqa spektrga ajraladi.
+Har bir juft maksimum, markazdan boshqa spektrga ajraladi.
+1
+
+551. Interferometrlar qaysi qonuniyatga asoslangan?
+Interferensiya
+Difraksiya
+Dispersiya
+Spektrofotometriya
+1
+
+552. Interferensiya yorug`lik energiyasining.................
+Qayta taqsimlanishidir
+Yutilishidir
+Sochilishidir
+Qayta taqsimlanmasligidir
+1
+
+553. Nurlanishning diskretligi kimning gipotezasi?
+Plank
+Maykelson
+Bor
+Frenel
+1
+
+554. Yorug`lik dualizmi kimning formulasida o`z aksini topadi?
+Plank
+Maykelson
+Bor
+Frenel
+1
+
+555. Yorug`likning yutilishi deb nimaga aytiladi?
+Yorig`likning yutilishi deb, uning istalgan muhit orqali o`tishida yorug`lik energiyasining boshqa turdagi energiyaga aylanishi natijasida zaiflanishiga aytiladi.
+Yorig`likning yutilishi deb, uning istalgan muhit orqali o`tishida yorug`lik energiyasining boshqa turdagi energiyaga aylanishi natijasida ortishiga aytiladi.
+Yorig`likning yutilishi deb, uning suyuq muhit orqali o`tishida yorug`lik energiyasining boshqa turdagi energiyaga aylanishi natijasida zaiflanishiga aytiladi.
+Yorig`likning yutilishi deb, uning qattiq muhit orqali o`tishida yorug`lik energiyasining boshqa turdagi energiyaga aylanishi natijasida ortishiga aytiladi.
+1
+
+556. Yorug`likning sochilishi deb nimaga aytiladi?
+Muhitda tarqalayotgan yorug`lik dastasining mumkin bo`lgan barcha tamonlarga og`ishi hodisasiga yorug`likning sochilishi deyiladi.
+Muhitda tarqalayotgan yorug`lik dastasining mumkin bo`lmagan barcha tamonlarga og`ishi hodisasiga yorug`likning sochilishi deyiladi.
+Muhitda yutilayotgan yorug`lik dastasining mumkin bo`lgan barcha tamonlarga og`ishi hodisasiga yorug`likning sochilishi deyiladi.
+Muhitda yutilayotgan yorug`lik dastasining mumkin bo`lmagan barcha tamonlarga og`ishi hodisasiga yorug`likning sochilishi deyiladi.
+1
+
+557. Qizil nurlarning kamroq sochilishidan nima maqsadlarda foydalaniladi?
+Signalizatsiyalarda
+Tibbiyotda
+Masofani o`lchashda
+Tezlikni o`lchashda
+1
+
+558. Reley qonunining ifodasini ko`rsating?
+I?1/?4
+I?1/?2
+I?1/?3
+I?1/?
+1
+
+559. Qo`zgatish usuliga qarab rentgen nurlanishi nechi xil bo`ladi?
+2
+1
+3
+4
+2
+
+560. Rentgen nurlanishining eng keng tarqalgan manbai nima?
+Rentgen nurlanishining eng keng tarqalgan manbai ikki elektrodli vakuumli asbob bo`lgan rentgen trubkasi hisoblanadi.
+Rentgen nurlanishining eng keng tarqalgan manbai bir elektrodli vakuumli asbob bo`lgan rentgen trubkasi hisoblanadi
+Rentgen nurlanishining eng keng tarqalgan manbai katodli vakuumli asbob bo`lgan rentgen trubkasi hisoblanadi.
+Rentgen nurlanishining eng keng tarqalgan manbai anodli vakuumli asbob bo`lgan rentgen trubkasi hisoblanadi.
+1
+
+561. Nokogerent sochilishni kim aniqlagan?
+Kompton.
+Rentgen.
+Plank.
+Eynshteyn.
+1
+
+562. Rentgen nurlanishining suvga ta`sir ko`rsatishi natijasida nima hosil bo`ladi?
+Vodorod peropksidi
+Kislorod peropksidi
+Vodorod va kislorod peroksid
+Hech qanday reaksiya kuzatilmaydi
+1
+
+563. Xaunofild va Mak-Kormak kompyuterli rentgen tomografiyani ishlab chiqqanlari uchun, ular nechinchi yili Nobel mukofotiga sozovor bo`lishgan?
+1979-yil
+1978-yil
+1977-yil
+1976-yil
+1
+
+564. Qanday to`lqin uzunlikdagi lazerlardan gloukomani davolashda foydalaniladi?
+50-100mkm
+60-120mkm
+50-150mkm
+60-180mkm
+1
+
+565. Geliy-neonli lazerning bosimi qanchaga teng?
+1GPa
+2GPa
+4GPa
+5GPa
+1
+
+566. Rubin lazerining to`lqin uzunligini ko`rsating.
+694,3nm
+693,3nm
+693,4nm
+694,4nm
+1
+
+567. Rubin lazerining impulsli quvvatini ko`rsating.
+1MVt
+1,5MVt
+1Vt
+1,5Vt
+1
+
+568. Gazli Geliy-neonli lazer qachon yaratilgan?
+1960yil
+1964yil
+1955yil
+1965yil
+1
+
+569. EKG uchun lotin harflarining ketma-ketligi qaysi variantda to'g'ri yozilgan?
+P Q R S T
+S P Q R T
+T Q P R S
+R T Q P S
+1
+
+570. Suniy qon aylanish apparati qanday asosiy qismlardan iborat?
+Nasoslar sistemasi va oksigeneratordan
+Oksigeneratordan,
+Qonni boshqaruv qismidan
+Nasoslar sistemasidan,
+ qonni boshqaruv qismidan
+1
+
+571. Yurakning umumiy bajaradigan ishi qaysi formula bilan hisoblanadi?
+Ayu=1,2 Achq
+Ayu=1,2(Ao'q+Achq)
+Ayu=1,3(Ao'q+Achq)
+Ayu=Vz(P+???2/2)
+1
+
+572. Qaysi xolda ko'z buyumning ikki nuqtasini ajrata oladi?
+agar nuqtalar orasidagi burchak 1 minut bo'lsa
+-----------------------------------------2 minut bo'lsa
+-----------------------------------------4 minut bo'lsa
+-------------------------------- faqat 3 minut bo'lsa
+1
+
+573. Yopishqoqlik koeffisentining o'lcham birligi BS (SI) sistemasida nimaga teng?
+Pa*s
+Pa*min
+mPa*s
+Puaz
+1
+
+574. Odam qulog'i normal xolda qaysi chastotalardagi tovushga yetarli sizgirlikka ega?
+2500ч3000 Hz
+2000ч2500 Hz
+1000ч2000 Hz
+1500ч2000 Hz
+1
+
+575. EKG apparati nima maqsadda ishlatiladi?
+Yurak qon-tomir sistemasining tashxisida
+Qon aylanish sistemasining diagnostikasida
+Yurak tonlarini yozib olishda, FKG-da
+Yurak urish diagnostikasida, BKG-da
+1
+
+576. Tarmoq nima?
+Biopotensiallar farqini yozib oluvchi elektrodlar
+Bog'lovchi o'tkazgichli sim plastinka
+O'tkazgich elektrod, qo'rg'oshin plastinkasi
+Eng oddiy sim o'tkazgich plastinka
+1
+
+577. Elektrokardiogramma nima?
+Biopotisiallarni qayd qilishdan hosil bo'lgan egri chiziq
+Yurak tebranishini yozishdagi egri chiziq
+Yurak tovushlarini yozishda hosil bo'lgan egri chiziq
+Biopoltinsiallar elektrogrammasi
+1
+
+578. EKG yozishda pasiyent qanday xolda bo'lishi kerak?
+Yotgan xolda
+O'tirgan xolda
+Bo'shashgan xolda
+Tik turgan xolda
+1
+
+579. EKG elektrodlari nima uchun ishlatiladi?
+Biopotensiallarni olish uchun
+Elektr maydoni hosil qilish uchun
+To'qimani qizdirish uchun
+Tokni yaxshi o'tkazish uchun
+1
+
+580. Odamning normal qulog'i qaysi diapozondagi tovush intensivliklarini qabul qila oladi?
+(10-12 ч10) Bt/m2
+(10-10ч20) Bt/m2
+(10-11ч30) Bt/m2
+(10-14ч40) Bt/m2
+1
+
+581. Biofizika nimani o'rgatadi?
+Tirik organizmdagi fizik va fizik-ximiyaviy jarayonlarni
+Organizmda bo'ladigan ximiyaviy jarayonlarni
+Organizmda bo'ladigan fizikaviy hodisalarni
+Molekulalarning fizikaviy xususiyatlarini
+1
+
+582. Yorug'lik qachon qutblangan bo'ladi?
+Agar E vektor H vektorga perpedikulyar bo'lsa
+Agar E va H vektorlar bitta tekislikda yotsa
+Agar H va E vektorlar bir-biriga parallel bo'lsa
+Agar E va H vektorlar turli xil tekislikda yotsa
+1
+
+583. Qanday tekislik qutblanish tekisligi deyiladi?
+E va H vektorlar orqali o'tuvchi tekislik
+H vektor orqali o'tadigan tekislik
+E vektor orqali o'tadigan tekislik
+Yorug'lik tarqalish yo'nalishidagi tekislik
+1
+
+584. Odam tanasi sirtidagi har xil qismlarning nurlanishini qayd qilish va ularning hararatini aniqlash usuli.......deb ataladi?
+Reografiya
+Kardiografiya
+Termografiya
+Golografiya
+1
+
+585. Sponton nurlanish nima?
+Atomlarning o'z-o'zidan nurlanishi
+Atomlarning majburiy nurlanishi
+Atomlarning majburiy va o'z-o'zidan nurlanishi
+Atomlarning induksiyalangan nurlanishi
+1
+
+586. Tomografiya nima?
+Tananing qatlamma-qatlam tasvirini yozib olish
+Tananing tasvirini yaqqol ko'rsatish
+Tananing ko'rinmas qismi tasvirini yozib olish
+Tana tasvirini kattalashtirib berish
+1
+
+587. Erkin elektromagnit tebranishlar deb nimaga aytiladi?
+Tashqi tasirsiz dastlabki to'plangan energiya hisobiga bo'ladigan tebranishlarga
+uzluksiz beriladigan energiya hisobiga sodir bo'ladigan tebranishlarga
+Tashqi tasir natijasida sodir bo'ladigan tebranishlarga
+Past kuchlanishda hosil bo'ladigan tebranishlarga
+1
+
+588. Elektromagnit tebranishlar qayerda hosil bo'ladi?
+Tebranish konturida
+Induktiv g'altakda
+Kondensatorda
+Generatorda
+1
+
+589. Tebranish konturi qanday qismlardan tarkib topgan?
+Induktiv g'altak va kondensator
+Elektron lampa va kondensator
+Induktiv g'altak va elektron lampa
+Kondensatorlar yig'indisidan
+1
+
+590. Tovush tebranishlarining chastotasining diapazonini ko'rsating?
+16Hzч20kHz
+20GHzч15kHz
+20Hzч20mHz
+16Hzч20gHz
+1
+
+591. Majburiy tebranish nima?
+Tashqi kuch tasirida sistemada hosil bo'ladigan tebranish
+Ichki kuch tasirida sistemada hosil bo'ladigan tebranish
+Ichki energiya hisobidan sistemada hosil bo'ladigan tebranish
+Zapas energiya hisobidan sistemada hosil bo'ladigan tebranish
+1
+
+592. Mexanik to'lqinlar nima?
+Fazoda tarqaluvchi va energiya tashuvchi mexanik g'alayonlardir
+Tarqaluvchi va energiya tashuvchi mexanikaviy g'alayonlardir
+Tashuvchi va fazoda tarqaluvchi mexanikaviy g'alayonlardir
+Energiya tashuvchi muhitda tarqaluvchi mexanik g'alayonlar
+1
+
+593. Bell nima?
+Ikki intensivlik nisbatining o'nli logarifmi
+Tovush intensivliginig logarifmi birligi
+Tovush kuchining logarifmi o'lchov birligi
+Tovush logarifmi intensivlik darajasi
+1
+
+594. Audiometriya nima?
+Eshitish sezgirligini o'lchash usili
+Eshitish o'tkirligini o'lchash usuli
+Eshitish intensivligini o'lchash usuli
+Eshitish kasalligini aniqlash usuli
+1
+
+595. Qon harakatini tekshirish usuliga .......... deb ataladi?
+Gemodinamika
+Bioreologiya
+Gemostatika
+Gidrodinamika
+1
+
+596. Past harorat nima maqsadda ishlatiladi?
+Organ va to'qimani transplantasiyasida davolash maqsadida ishlatiladi
+Organ va to'qimaning normal ishlab turishini ko'chirib saqlash maqsadida
+Organ va to'qimani konservasiyalab haroratini o'zgartirish maqsadida
+Organ va to'qimaning normal yashovchanligini uzoq saqlash maqsadida
+1
+
+597. Dipol elektr generatori nima?
+Tokning elektr zanjiriga oqib kirishi va undan oqib chiqishdan iborat bo'lgan ikki qutbli Sistema
+Kuchlanishning elektr zanjiriga oqib kirishi va undan oqib chiqishdan iborat bo'lgan ikki qutbli Sistema
+Elektr zanjiriga kirishi va undan oqib chiqishdan iborat bo'lgan qutblangan cistema
+Tokning ikki qutbli elektr zanjiridan oqib chiqishdan iborat bo'lgan qutblanmagan elektr sistema
+1
+
+598. Magnetiklar nechta sinfga bo'linadi?
+Paramagnetiklar, diamagnetiklar, ferromagnetiklar
+Paramagnetiklar, diamagnetiklar, gemodinamiklar
+Paramagnetiklar, feromagnetiklar, gidrodinamiklar
+Diamagnetiklar, ferromagnetiklar, reologiklar
+1
